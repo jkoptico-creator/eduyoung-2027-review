@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduYoung brand baseline board · 2026-12-10</title>
+<link rel="stylesheet" href="eduyoung-study.css">
+<style>
+  /* Board chrome only (review labels live outside the specimen frames). */
+  body { margin: 0; background: #F4F4F4; }
+  .board { width: 1440px; margin: 0 auto; padding: 56px 60px 72px; box-sizing: border-box; font-family: var(--ey-font-body); color: #242425; }
+  .board * { box-sizing: border-box; }
+  .top { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: end; padding-bottom: 28px; border-bottom: 1.5px solid #242425; }
+  .top h1 { font: 700 40px/1.2 var(--ey-font-heading); margin: 0; word-break: keep-all; }
+  .top p { margin: 10px 0 0; font-size: 15px; color: #555; max-width: 860px; line-height: 1.6; }
+  .legend { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; max-width: 420px; }
+  .legend div { font-size: 12.5px; color: #444; display: flex; gap: 8px; align-items: center; }
+  .tag { display: inline-block; font: 700 10.5px/1 var(--ey-font-body); letter-spacing: .08em; padding: 5px 8px 4px; border-radius: 3px; white-space: nowrap; }
+  .tag.v { background: #242425; color: #FCFCFC; border: 1.5px solid #242425; }
+  .tag.o { background: #fff; color: #242425; border: 1.5px solid #242425; }
+  .tag.p { background: #fff; color: #242425; border: 1.5px dashed #242425; }
+  .tag.x { background: #fff; color: #8a1c1c; border: 1.5px solid #8a1c1c; text-decoration: line-through; }
+  section { margin-top: 44px; }
+  section > h2 { font: 700 13px/1 var(--ey-font-body); letter-spacing: .14em; text-transform: uppercase; color: #242425; margin: 0 0 16px; display: flex; gap: 12px; align-items: center; }
+  section > h2::after { content: ""; flex: 1; height: 1px; background: #CFCFCF; }
+  .grid { display: grid; gap: 16px; }
+  .g3 { grid-template-columns: repeat(3, 1fr); } .g4 { grid-template-columns: repeat(4, 1fr); } .g2 { grid-template-columns: 1fr 1fr; } .g6 { grid-template-columns: repeat(6, 1fr); }
+  .tile { background: #fff; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+  .frame { flex: 1; display: flex; align-items: center; justify-content: center; padding: 28px; min-height: 200px; position: relative; }
+  .frame.dark { background: #242425; } .frame.alt { background: #EEEEEE; }
+  .cap { padding: 12px 14px 14px; border-top: 1px solid #E6E6E6; font-size: 12.5px; line-height: 1.55; color: #444; }
+  .cap b { color: #242425; } .cap code { font-size: 11.5px; background: #F2F2F2; padding: 1px 4px; border-radius: 3px; word-break: break-all; }
+  .cap .tag { margin-right: 6px; vertical-align: 1px; }
+  .span2 { grid-column: span 2; } .span3 { grid-column: span 3; }
+  /* clear-space diagram */
+  .cs { position: relative; display: inline-block; }
+  .cs img { display: block; width: 220px; }
+  .cs .box { position: absolute; inset: calc(220px * -0.05); border: 1.5px dashed #242425; }
+  .cs .art { position: absolute; left: 3.83%; top: 6.9%; width: 92.33%; height: 86.2%; outline: 1px solid rgba(45,184,188,.9); }
+  .cs .x { position: absolute; font-size: 11px; color: #242425; background: #fff; padding: 0 4px; }
+  .mins { display: flex; align-items: flex-end; gap: 26px; flex-wrap: wrap; }
+  .mins figure { margin: 0; text-align: center; font-size: 11px; color: #555; }
+  .mins img { display: block; margin: 0 auto 6px; }
+  /* swatches */
+  .sw { border-radius: 6px; overflow: hidden; background: #fff; }
+  .sw .chip { height: 86px; display: flex; align-items: flex-end; padding: 8px 10px; font: 700 12px/1 var(--ey-font-body); }
+  .sw .meta { padding: 9px 10px 11px; font-size: 11.5px; line-height: 1.5; color: #444; }
+  .sw .meta b { display: block; font-size: 12.5px; color: #242425; }
+  .cta-demo { display: flex; gap: 14px; flex-direction: column; align-items: flex-start; }
+  .obs-btn { display: inline-flex; align-items: center; min-height: 37px; padding: 5px 30px; border-radius: 30px; background: #2DB8BC; color: #FCFCFC; font: 700 16px/1.7 var(--ey-font-body); }
+  .ratio { font-size: 12px; color: #444; }
+  .bad-band { height: 54px; border-radius: 4px; background: linear-gradient(90deg, #00F48F, #00FCD5); display: flex; align-items: center; padding: 0 16px; font: 700 14px var(--ey-font-body); color: #242425; }
+  .bad-btn { display: inline-block; background: #008972; color: #fff; padding: 10px 30px; font: 600 16px var(--ey-font-body); }
+  /* type */
+  .spec { padding: 34px 36px; }
+  .ladder div { display: flex; align-items: baseline; gap: 18px; border-bottom: 1px solid #EEE; padding: 8px 0; }
+  .ladder span.k { width: 150px; flex: none; font-size: 11.5px; color: #666; font-family: var(--ey-font-body); }
+  /* photos */
+  .ph { position: relative; aspect-ratio: 4/5; overflow: hidden; background: #ddd; }
+  .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ph.wide { aspect-ratio: 16/10; }
+  /* mascot */
+  .bubble { background: #F2F2F2; border-radius: 16px 16px 16px 4px; padding: 12px 16px; font: 500 16px/1.6 var(--ey-font-body); color: #242425; max-width: 360px; }
+  .dark .bubble { background: #333335; color: #FCFCFC; }
+  .row { display: flex; gap: 18px; align-items: center; }
+  .quote { font: 500 19px/1.55 var(--ey-font-heading); color: #242425; margin: 0 0 12px; word-break: keep-all; }
+  .note { font-size: 12.5px; color: #555; line-height: 1.6; }
+  footer.foot { margin-top: 44px; padding-top: 18px; border-top: 1px solid #CFCFCF; font-size: 12px; color: #666; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="board">
+
+  <header class="top">
+    <div>
+      <h1>EduYoung brand baseline · 2027 review</h1>
+      <p>Brand owner, 2026-12-10. What the five corrective studies must share. Every element carries one label. VERIFIED means an approved asset or a documented decision. OBSERVED means it is on eduyoung.com today: LIVE capture 2026-12-10, or the 2026-12-09 extraction. PROPOSED means it is this review's recommendation. Details and evidence are in <b>BRAND-BASELINE.md</b>, and the tokens are in <b>eduyoung-study.css</b>.</p>
+    </div>
+    <div class="legend">
+      <div><span class="tag v">VERIFIED</span>approved asset / decision</div>
+      <div><span class="tag o">OBSERVED</span>live site, not mandatory</div>
+      <div><span class="tag p">PROPOSED</span>review recommendation</div>
+      <div><span class="tag x">EXCLUDED</span>observed, not carried forward</div>
+    </div>
+  </header>
+
+  <!-- 1. LOGOS -->
+  <section>
+    <h2>1 · Logo</h2>
+    <div class="grid g3">
+      <div class="tile span2">
+        <div class="frame" style="min-height:300px"><img src="logos/eduyoung-stacked-core-color.svg" alt="EduYoung stacked logo, colour" style="width:420px"></div>
+        <div class="cap"><span class="tag v">VERIFIED</span><b>Primary: stacked, gradient O</b> (user decision 2026-12-09). <code>P/07_brand-current-eduyoung-com/logos/master-2019/svg/eduyoung-stacked-core-color.svg</code> · viewBox 332.641 × 184.891 (1.80 : 1) · artwork 307.14 × 159.39 with 12.75-unit built-in padding. Letters #1D1D1B, dots #3CB8BB, O #6CBC88 → #3DB8BB.</div>
+      </div>
+      <div class="tile">
+        <div class="frame dark" style="min-height:300px"><img src="logos/eduyoung-stacked-core-reverse.svg" alt="EduYoung stacked logo, reverse" style="width:260px"></div>
+        <div class="cap"><span class="tag v">VERIFIED</span><b>Primary on dark</b>: <code>eduyoung-stacked-core-reverse.svg</code>. White letters; teal dots and gradient O unchanged. Use on charcoal #242425 or dark B&amp;W photos.</div>
+      </div>
+      <div class="tile span2">
+        <div class="frame"><img src="logos/eduyoung-inline-color.svg" alt="EduYoung inline logo, colour" style="width:440px"></div>
+        <div class="cap"><span class="tag v">VERIFIED</span><b>Secondary: inline</b> (header, sticky bar, footer). <code>…/svg/eduyoung-inline-color.svg</code> · viewBox 500.026 × 103.351 (4.84 : 1) · 10-unit padding. Built from the master's own letter paths; nothing redrawn.</div>
+      </div>
+      <div class="tile">
+        <div class="frame dark"><img src="logos/eduyoung-inline-reverse.svg" alt="EduYoung inline logo, reverse" style="width:300px"></div>
+        <div class="cap"><span class="tag v">VERIFIED</span><b>Secondary on dark</b>: <code>eduyoung-inline-reverse.svg</code>. Small sizes: <code>-solid-o</code> variants.</div>
+      </div>
+      <div class="tile">
+        <div class="frame" style="min-height:260px">
+          <div class="cs">
+            <span class="box"></span><span class="art"></span>
+            <img src="logos/eduyoung-stacked-core-color.svg" alt="">
+            <span class="x" style="top:-30px;left:0">clear space = ½ cap height</span>
+          </div>
+        </div>
+        <div class="cap"><span class="tag p">PROPOSED</span><b>Clear space</b>: half the letter cap height on every side, which is about 0.087 × the logo width. The teal outline is the artwork box. The dashed line is the clear-space boundary. No EduYoung rule exists yet.</div>
+      </div>
+      <div class="tile">
+        <div class="frame" style="min-height:260px">
+          <div class="mins">
+            <figure><img src="logos/eduyoung-stacked-core-color.svg" style="width:96px" alt="">stacked 96px</figure>
+            <figure><img src="logos/eduyoung-inline-color.svg" style="width:120px" alt="">inline 120px</figure>
+            <figure><img src="logos/eduyoung-inline-color-solid-o.svg" style="width:88px" alt="">solid-O 88px</figure>
+            <figure><img src="logos/eduyoung-symbol-u-color.svg" style="width:32px" alt="">Ü 32</figure>
+            <figure><img src="logos/eduyoung-symbol-u-color.svg" style="width:16px" alt="">Ü 16</figure>
+          </div>
+        </div>
+        <div class="cap"><span class="tag p">PROPOSED</span><b>Minimum sizes</b>. Below each size, step down: stacked → inline → Ü symbol. Shown at 1:1 CSS px.</div>
+      </div>
+      <div class="tile">
+        <div class="frame" style="min-height:260px; gap:28px">
+          <img src="logos/eduyoung-symbol-u-color.svg" alt="EduYoung Ü symbol" style="width:120px">
+          <div style="background:#242425;border-radius:8px;padding:6px"><img src="logos/eduyoung-symbol-u-reverse-DERIVED.svg" alt="EduYoung Ü symbol, reverse" style="width:108px;display:block"></div>
+        </div>
+        <div class="cap"><span class="tag v">VERIFIED</span><b>Ü symbol</b>, the exact master Ü (<code>eduyoung-symbol-u-color.svg</code>, 100 × 100), for the favicon, avatar and app icon. <span class="tag p">PROPOSED</span>The reverse version is our fill swap (<code>…-reverse-DERIVED.svg</code>).</div>
+      </div>
+      <div class="tile span3">
+        <div class="frame alt" style="flex-direction:column; gap:10px; padding:18px 18px">
+          <img src="board-assets/live-home-header-crop.png" alt="Live eduyoung.com home header" style="width:100%;border-radius:4px">
+          <img src="board-assets/live-study-migration-header-crop.png" alt="Live eduyoung.com study-migration header" style="width:100%;border-radius:4px">
+        </div>
+        <div class="cap"><span class="tag o">OBSERVED · LIVE 2026-12-10</span><b>What the site shows today.</b> Top: the home hero uses the inline <b>solid-O white PNG</b> (<code>Light_300.png</code>). The stacked primary appears nowhere on the live site. Bottom: <b>defect</b>. On <code>/study-migration/</code> the dark wordmark (<code>Dark_300.png</code>) sits on a black hero, so only the two teal dots show and the nav is barely legible. Same result after 12 s.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. COLOUR -->
+  <section>
+    <h2>2 · Colour</h2>
+    <div class="grid g6">
+      <div class="sw"><div class="chip" style="background:#1D1D1B;color:#fff">#1D1D1B</div><div class="meta"><b>Logo black</b><span class="tag v">VERIFIED</span> master K100. Logo only.</div></div>
+      <div class="sw"><div class="chip" style="background:#3CB8BB;color:#242425">#3CB8BB</div><div class="meta"><b>Logo teal (Ü dots)</b><span class="tag v">VERIFIED</span> master file.</div></div>
+      <div class="sw"><div class="chip" style="background:linear-gradient(90deg,#6CBC88,#3DB8BB);color:#242425">#6CBC88 → #3DB8BB</div><div class="meta"><b>Gradient O</b><span class="tag v">VERIFIED</span> inside the logo only. <span class="tag p">PROPOSED</span> never a UI fill.</div></div>
+      <div class="sw"><div class="chip" style="background:#2DB8BC;color:#242425">#2DB8BC</div><div class="meta"><b>Teal: the one primary action</b><span class="tag o">OBSERVED</span> Divi slot 3, LIVE home buttons.</div></div>
+      <div class="sw"><div class="chip" style="background:#208A8D;color:#FCFCFC">#208A8D</div><div class="meta"><b>Teal dark (hover)</b><span class="tag o">OBSERVED</span> Divi slot 4.</div></div>
+      <div class="sw"><div class="chip" style="background:#242425;color:#FCFCFC">#242425</div><div class="meta"><b>Charcoal</b><span class="tag o">OBSERVED</span> header bar, footer, headings.</div></div>
+      <div class="sw"><div class="chip" style="background:#FCFCFC;color:#242425;box-shadow:inset 0 0 0 1px #E3E3E3">#FCFCFC</div><div class="meta"><b>Off-white</b><span class="tag o">OBSERVED</span> text on dark, light bands.</div></div>
+      <div class="sw"><div class="chip" style="background:#333333;color:#fff">#333333</div><div class="meta"><b>Strong text</b><span class="tag o">OBSERVED</span> 12.6 : 1 on white.</div></div>
+      <div class="sw"><div class="chip" style="background:#666666;color:#fff">#666666</div><div class="meta"><b>Body grey</b><span class="tag o">OBSERVED</span> 5.74 : 1 on white.</div></div>
+      <div class="sw"><div class="chip" style="background:#6F6F73;color:#fff">#6F6F73</div><div class="meta"><b>Muted (lead)</b><span class="tag o">OBSERVED</span> 5.00 : 1 on white.</div></div>
+      <div class="sw"><div class="chip" style="background:#DDDDDD;color:#242425">#DDDDDD · #EEEEEE</div><div class="meta"><b>Border · band</b><span class="tag o">OBSERVED</span> decorative only.</div></div>
+      <div class="sw"><div class="chip" style="background:#17696C;color:#fff">#17696C · #BDBDBF</div><div class="meta"><b>Teal ink · on-dark muted</b><span class="tag p">PROPOSED</span> accessibility helpers, not brand colours.</div></div>
+    </div>
+    <div class="grid g3" style="margin-top:16px">
+      <div class="tile">
+        <div class="frame"><div class="cta-demo"><span class="obs-btn">문의하기</span><span class="ratio">#FCFCFC on #2DB8BC = <b>2.35 : 1</b>, fails WCAG AA</span></div></div>
+        <div class="cap"><span class="tag o">OBSERVED · LIVE</span><b>Today's CTA</b>: teal pill, off-white label, 5 px 30 px padding, radius 30 px.</div>
+      </div>
+      <div class="tile">
+        <div class="frame ey-study" style="gap:16px; flex-direction:column; align-items:flex-start"><a class="ey-btn" href="#">상담 예약하기</a><span class="ratio">#242425 on #2DB8BC = <b>6.42 : 1</b>, 44 px tall</span></div>
+        <div class="cap"><span class="tag p">PROPOSED</span><b>Study CTA</b> (<code>.ey-btn</code>): the same teal and pill, with a charcoal label. One per view.</div>
+      </div>
+      <div class="tile">
+        <div class="frame ey-study ey-band-dark" style="gap:16px; flex-direction:column; align-items:flex-start"><a class="ey-btn" href="#">상담 예약하기</a><a class="ey-btn ey-btn--ghost" href="#">여정표 저장</a></div>
+        <div class="cap"><span class="tag p">PROPOSED</span><b>On charcoal</b>: teal action (6.42 : 1 against the band) plus a ghost secondary. Nothing else is teal.</div>
+      </div>
+      <div class="tile span3">
+        <div class="frame" style="min-height:120px; gap:24px; justify-content:flex-start"><div class="bad-band" style="width:520px">나도 유학 후 이민을 계획할 수 있을까?</div><span class="bad-btn">문의하기</span><span class="note">Pixel-sampled #00F48F → #00FCD5 · square #008972 button, weight 600 · LIVE /study-migration/</span></div>
+        <div class="cap"><span class="tag x">EXCLUDED</span><span class="tag o">OBSERVED · LIVE</span>The inner pages break the home-page discipline with a neon gradient band and a square green button. We do not carry these forward. Also excluded: unused Divi slots #EDF000, #7CDA24, #0C71C3 and the leftover core-CSS blues and teals.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TYPE -->
+  <section>
+    <h2>3 · Typography</h2>
+    <div class="grid g2">
+      <div class="tile">
+        <div class="frame ey-study spec" style="justify-content:flex-start; align-items:flex-start; flex-direction:column">
+          <p class="ey-pair__ko" style="font-size:44px">유학 후 이민</p>
+          <p class="ey-pair__en" style="font-size:24px">Study &amp; Migration</p>
+          <p class="ey-pair__lead">호주 유학, 그 다음까지 함께 생각합니다.</p>
+        </div>
+        <div class="cap"><span class="tag o">OBSERVED · LIVE</span><b>The signature pairing</b>: bold Noto Serif KR title (41 px / 700 live) → light serif English subtitle (24 px / 300 on the home page; 700 on the /study-migration/ hero, which is inconsistent) → muted Noto Sans KR lead (18 px / 400, #6F6F73). The copy is live site copy.</div>
+      </div>
+      <div class="tile">
+        <div class="frame ey-study ey-band-dark spec" style="justify-content:flex-start; align-items:flex-start; flex-direction:column">
+          <p class="ey-pair__ko" style="font-size:44px">Your Australia Starts Here</p>
+          <p class="ey-tagline" style="color:#FCFCFC; margin:10px 0 0">호주에서 시작하는, 나다운 미래</p>
+          <p class="ey-pair__lead" style="margin-top:22px">누구랑 함께하느냐에 따라, 호주 유학의 다음이 달라집니다.</p>
+        </div>
+        <div class="cap"><span class="tag o">OBSERVED · LIVE</span><b>Hero line + Korean tagline</b> (Noto Serif KR 700 / 500) and a positioning line from the site. Loaded today: Noto Serif KR 300/500/700 and Noto Sans KR 400/500/700. <b>No typeface is documented as official.</b></div>
+      </div>
+      <div class="tile">
+        <div class="frame ey-study spec" style="align-items:flex-start; flex-direction:column; justify-content:flex-start">
+          <p style="margin:0 0 10px; font-size:16px; line-height:1.7; color:#666; max-width:560px">브리즈번과 골드코스트를 함께 놓고 비교해 볼게요. 첫해 예산 35,000호주달러에 생활비가 포함되는지 먼저 알려 주시면, 두 도시의 차이를 더 정확하게 보여 드릴 수 있어요. 영어 시험은 아직이라고 하셨으니, 점수가 필요한 단계는 따로 표시해 둘게요.</p>
+          <p style="margin:0; font-size:14px; line-height:1.7; color:#6F6F73">14px · meta text · 2027년 7월 개강 여부 확인 중</p>
+        </div>
+        <div class="cap"><span class="tag p">PROPOSED</span><b>Body 16 px</b> Noto Sans KR 500, line-height 1.7, <code>word-break: keep-all</code>. Observed body is 14 px / 500, which is kept for meta text. The sample is 유미 AI copy for the nursing test; it states no facts or fees.</div>
+      </div>
+      <div class="tile">
+        <div class="frame ey-study spec ladder" style="display:block">
+          <div><span class="k">H1 · 30→48 px · 700</span><span style="font:700 40px/1.2 var(--ey-font-heading);color:#242425">나의 브리즈번 유학 계획</span></div>
+          <div><span class="k">H2 · 24→34 px · 700</span><span style="font:700 28px/1.3 var(--ey-font-heading);color:#242425">확인할 것 3가지</span></div>
+          <div><span class="k">EN eyebrow · 18→24 · 300</span><span style="font:300 22px/1.3 var(--ey-font-heading);color:#242425">Your Plan</span></div>
+          <div><span class="k">Lead · 18 · 400</span><span style="font:400 18px/1.6 var(--ey-font-body);color:#6F6F73">상담사가 함께 확인해 드려요.</span></div>
+          <div><span class="k">Body · 16 · 500</span><span style="font:500 16px/1.7 var(--ey-font-body);color:#666">학비 확인 필요 · 7월 개강 여부 확인 중</span></div>
+        </div>
+        <div class="cap"><span class="tag p">PROPOSED</span><b>Study scale</b> (fluid). The observed fixed sizes 41 / 32 / 24 / 18 / 14 fall inside these ranges. Heading line-height 1.3 (live 1.0 clips two-line Hangul). No letter-spacing on Hangul.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PHOTOGRAPHY -->
+  <section>
+    <h2>4 · Photography mood</h2>
+    <div class="grid g6">
+      <div class="tile"><div class="ph"><img src="board-assets/bw-uni-stairs.jpg" alt="University staircase, black and white"></div><div class="cap"><span class="tag o">OBSERVED</span>home · 003-Uni</div></div>
+      <div class="tile"><div class="ph"><img src="board-assets/bw-early-learning.jpg" alt="Mother and children studying, black and white"></div><div class="cap"><span class="tag o">OBSERVED</span>home · 005-Early-Learning</div></div>
+      <div class="tile"><div class="ph"><img src="board-assets/bw-learn.jpg" alt="Friends at night, black and white"></div><div class="cap"><span class="tag o">OBSERVED</span>english-courses · 001-Learn</div></div>
+      <div class="tile"><div class="ph"><img src="board-assets/bw-health.jpg" alt="Children playing tug of war, black and white"></div><div class="cap"><span class="tag o">OBSERVED</span>school-education · 002-Health</div></div>
+      <div class="tile"><div class="ph"><img src="board-assets/bw-freedom.jpg" alt="Convertible on a desert road, black and white" style="object-position:40% 50%"></div><div class="cap"><span class="tag o">OBSERVED</span>working-holiday · 002-Freedom</div></div>
+      <div class="tile"><div class="ph"><img src="board-assets/bw-activity.jpg" alt="Snorkeller, black and white"></div><div class="cap"><span class="tag o">OBSERVED</span>english-courses · 002-1-Activity</div></div>
+    </div>
+    <div class="grid g3" style="margin-top:16px">
+      <div class="tile"><div class="ph wide"><img src="board-assets/colour-stock-consult.jpg" alt="Colour stock photo of a consultation"></div><div class="cap"><span class="tag o">OBSERVED</span><span class="tag x">EXCLUDED</span>About page: generic colour stock of a "consultation" with unidentified people. Never caption them as EduYoung advisers.</div></div>
+      <div class="tile"><div class="ph wide"><img src="board-assets/colour-goldcoast.jpg" alt="Gold Coast skyline in colour"></div><div class="cap"><span class="tag o">OBSERVED</span>University page, colour. <span class="tag p">PROPOSED</span>Colour is allowed only where it carries place information, in a factual card, and never in the same band as B&amp;W.</div></div>
+      <div class="tile"><div class="frame" style="align-items:flex-start; flex-direction:column; justify-content:center"><p class="quote">People first, Australia as context. Quiet, adult, monochrome.</p><p class="note">Source: <code>P/07_brand-current-eduyoung-com/imagery-samples/</code>. Prefer pre-treated files. Real staff appear only with their published names. A still image sets the mood only and proves no fact.</p></div><div class="cap"><span class="tag p">PROPOSED</span><b>Photo rule for 2027.</b> It follows the home page, the site's most consistent use (B&amp;W for every service).</div></div>
+    </div>
+  </section>
+
+  <!-- 5. MASCOT + VOICE + MOTION -->
+  <section>
+    <h2>5 · 유미 AI, voice and motion</h2>
+    <div class="grid g3">
+      <div class="tile span2">
+        <div class="frame" style="justify-content:space-around; gap:20px">
+          <div class="row"><img src="board-assets/eduyoung-agent-greeting.svg" alt="유미 AI greeting" style="width:112px"><div class="bubble">안녕하세요! 에듀영 AI 상담사 유미예요.</div></div>
+          <img src="board-assets/eduyoung-agent-idle.svg" alt="유미 AI idle" style="width:80px">
+          <img src="board-assets/eduyoung-agent-thinking.svg" alt="유미 AI thinking" style="width:80px">
+        </div>
+        <div class="frame dark" style="min-height:150px; justify-content:flex-start; gap:18px; padding-left:40px">
+          <img src="board-assets/eduyoung-agent-idle-on-dark.svg" alt="유미 AI on dark" style="width:56px"><div class="bubble">상담사와 직접 이야기하고 싶으시면 언제든 말씀해 주세요.</div>
+        </div>
+        <div class="cap"><span class="tag v">VERIFIED</span><b>Name 유미 AI and greeting</b> (decision 2026-12-09, testing stage, trademark search pending). <span class="tag v">VERIFIED</span>The avatar is the exact master Ü. <span class="tag p">PROPOSED</span>The 8 animated states (<code>P/08_ai-agent-mascot/</code>) are a project asset, not an approved brand animation. Use them only for the AI. None of the five prototypes uses it today. The still shows one frame.</div>
+      </div>
+      <div class="tile">
+        <div class="frame" style="flex-direction:column; align-items:flex-start; justify-content:flex-start; gap:6px">
+          <p class="quote">호주 유학, 그 다음까지 함께 생각합니다.</p>
+          <p class="quote" style="font-size:16px">좋은 유학은, 좋은 선택에서 시작됩니다.</p>
+          <p class="note" style="margin-top:8px"><span class="tag o">OBSERVED</span> Polite and warm. Short lines that turn on a comma. The site sells the relationship and the long view, not price.</p>
+          <p class="note"><span class="tag p">PROPOSED</span> Experienced · calm · specific · accompanying. Say what is known, who confirms the rest and what happens next. Use 해요체 in the workspace. No 데모 or 예시 language, and no "확정" before the event.</p>
+          <p class="note"><span class="tag p">PROPOSED</span> <b>Motion</b>: UI feedback only (160 / 280 ms ease-out) with reduced-motion parity. <b>EduYoung has no brand animation, and the studies must not invent one.</b></p>
+        </div>
+        <div class="cap"><b>Voice and motion.</b> Site timing was not measured; stills cannot establish it.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    Files: logos <code>R/brand/logos/</code> (byte copies of <code>P/07_brand-current-eduyoung-com/logos/master-2019/svg/</code>) · tokens <code>R/brand/eduyoung-study.css</code> · LIVE captures and computed styles <code>R/brand/captures/</code> (2026-12-10, headless Chromium; mobile = Chromium device emulation 390×844, touch) · photographs are EduYoung site assets from <code>imagery-samples/</code>, downscaled for this board. Contrast ratios use the WCAG 2.x relative-luminance formula. Board rendered by <code>R/brand/tools/brand-board.js</code>.
+  </footer>
+</div>
+</body>
+</html>

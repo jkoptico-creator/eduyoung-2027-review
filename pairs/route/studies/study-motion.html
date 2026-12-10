@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다시 계산 표시 · 에듀영 경로표</title>
+<link rel="stylesheet" href="../../../brand/eduyoung-study.css">
+<link rel="stylesheet" href="route-study.css">
+<style>
+/* page chrome outside the device frame (controls) */
+body{margin:0;background:#E9E9EA;font-family:var(--ey-font-body)}
+.controls{display:flex;align-items:center;gap:10px;justify-content:center;padding:14px 0 10px}
+.controls button{min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--ey-charcoal);background:#fff;color:var(--ey-charcoal);font:700 14px/1 var(--ey-font-body);cursor:pointer}
+.controls button[aria-pressed="true"]{background:var(--ey-charcoal);color:#fff}
+.controls label{display:flex;align-items:center;gap:6px;font:500 14px/1 var(--ey-font-body);color:var(--ey-charcoal);margin-left:10px}
+.controls .clock{font:500 13px/1 var(--ey-font-body);color:#555;min-width:120px;font-variant-numeric:tabular-nums}
+.controls :focus-visible{outline:2px solid var(--ey-charcoal);outline-offset:2px}
+/* device frame */
+.frame{width:1200px;height:700px;margin:0 auto 18px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #D0D0D2,0 18px 40px rgba(0,0,0,.12);position:relative}
+.f-bar{height:56px;display:flex;align-items:center;padding:0 24px;border-bottom:1px solid var(--g-line);gap:16px}
+.f-bar img{width:120px}
+.f-bar .ttl{font:700 15px/1 var(--ey-font-heading);color:var(--ink)}
+.f-bar .btn{margin-left:auto;min-height:38px;font-size:14px}
+.f-body{display:grid;grid-template-columns:330px 1fr;height:644px}
+.f-chat{border-right:1px solid var(--g-line);padding:16px 18px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.qbox{border:1px solid var(--ey-charcoal);border-radius:12px;padding:12px 14px}
+.qbox .q{font:700 14.5px/1.5 var(--ey-font-heading);color:var(--ink);margin:0 0 10px;word-break:keep-all}
+.answers{display:flex;flex-wrap:wrap;gap:6px}
+.ans{font:700 13px/1 var(--ey-font-body);border:1px solid var(--ey-charcoal);border-radius:22px;padding:9px 12px;color:var(--ink);background:#fff;transition:transform 160ms var(--ey-ease-out),opacity 160ms var(--ey-ease-out)}
+.ans.is-press{transform:scale(.97)}
+.ans.is-on{background:var(--ey-charcoal);color:#fff}
+.ans.is-dim{opacity:.6}
+.logline{font:400 12.5px/1.55 var(--ey-font-body);color:var(--ink-3);border-left:2px solid var(--g-line);padding-left:10px}
+.logline b{color:var(--ink)}
+.f-work{background:var(--g-ground);padding:14px 22px;position:relative;overflow:hidden}
+.condbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.condbar .lbl{font:700 13px/1 var(--ey-font-body);color:var(--ink);margin-right:2px}
+.cond{display:inline-flex;align-items:baseline;gap:6px;background:#fff;border:1px solid var(--g-line);border-radius:22px;padding:9px 12px;font:400 13px/1.2 var(--ey-font-body);color:var(--ink-3);transition:transform 160ms var(--ey-ease-out)}
+.cond b{color:var(--ink);font-weight:700}
+.cond.is-press{transform:scale(.97)}
+.cond.has-mark{border-color:var(--ey-charcoal)}
+.summary{margin:10px 0 12px;min-height:20px;font:500 13.5px/1.4 var(--ey-font-body);color:var(--ink)}
+.summary .t{color:var(--ink-3);font-weight:400;margin-left:8px}
+.slip{width:560px;padding:16px 22px 14px}
+.slip .ln{padding:5px 0}
+.tot .was{font-size:14px;font-weight:500}
+.tint{border-radius:6px}
+/* popover anchored to the 시작 chip */
+.pop{position:absolute;left:0;top:0;width:280px;background:#fff;border:1px solid var(--g-line);border-radius:10px;box-shadow:0 12px 32px rgba(36,36,37,.16);padding:12px;display:none;transform-origin:30px 0}
+.pop.is-open{display:block}
+.pop h4{margin:0 0 8px;font:700 13.5px/1.3 var(--ey-font-body);color:var(--ink)}
+.pop .yr{font:700 12px/1 var(--ey-font-body);color:var(--ink-3);margin:8px 0 6px}
+.pop .opts{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.pop .opt{font:500 13px/1 var(--ey-font-body);text-align:center;border:1px solid var(--g-line);border-radius:6px;padding:9px 0;color:var(--ink);transition:transform 160ms var(--ey-ease-out)}
+.pop .opt.is-on{background:var(--ey-charcoal);color:#fff;border-color:var(--ey-charcoal)}
+.pop .opt.is-press{transform:scale(.97)}
+.cursor{position:absolute;width:18px;height:18px;border-radius:50%;border:2px solid var(--ey-charcoal);background:rgba(255,255,255,.6);pointer-events:none;left:-40px;top:-40px;transition:left 420ms cubic-bezier(0.77,0,0.175,1),top 420ms cubic-bezier(0.77,0,0.175,1)}
+.reduced .cursor{transition:none}
+.caption{width:1200px;margin:0 auto 24px;font:400 13px/1.6 var(--ey-font-body);color:#444}
+</style>
+</head>
+<body class="ey-study">
+<div class="controls" role="toolbar" aria-label="재생 조절">
+  <button type="button" id="play">재생</button>
+  <button type="button" id="pause">일시정지</button>
+  <button type="button" id="replay">처음부터</button>
+  <label><input type="checkbox" id="rm"> 움직임 줄이기</label>
+  <span class="clock" id="clock" aria-live="off">0.0초 / 15.0초</span>
+</div>
+
+<div class="frame" id="frame">
+  <div class="f-bar"><img src="assets/eduyoung-inline-color.svg" alt="에듀영"><span class="ttl">나의 간호 유학 계획</span><span class="btn btn--ghost">상담사와 직접 이야기하기</span></div>
+  <div class="f-body">
+    <aside class="f-chat">
+      <div class="yumi"><img src="assets/eduyoung-symbol-u-color.svg" alt=""><div><div class="who">유미 AI</div><p>두 도시를 같은 조건으로 놓고 영어 과정부터 시작하는 길을 먼저 보여 드려요.</p></div></div>
+      <div class="qbox"><p class="q">35,000호주달러에 생활비도 포함인가요?</p>
+        <div class="answers"><span class="ans" id="a1">학비만이에요</span><span class="ans" id="a2">학비와 생활비 모두</span><span class="ans" id="a3">아직 모르겠어요</span></div></div>
+      <div id="log" style="display:flex;flex-direction:column;gap:10px"></div>
+    </aside>
+    <main class="f-work" id="work">
+      <div class="condbar">
+        <span class="lbl">계산에 쓴 조건</span>
+        <span class="cond">도시 <b>브리즈번 · 골드코스트</b></span>
+        <span class="cond" id="c-start">시작 <span data-was="start"></span><b class="tab" data-v="start"></b><span data-mk="start"></span></span>
+        <span class="cond" id="c-budget">첫해 예산 <b class="tab">A$35,000</b> <span data-v="basis"></span><span data-mk="basis"></span></span>
+        <span class="cond">영어 <b>시험 전</b></span>
+      </div>
+      <div class="summary" id="summary" role="status" aria-live="polite"></div>
+      <article class="slip">
+        <div class="head"><div class="issuer"><img src="assets/eduyoung-inline-color.svg" alt="에듀영">경로표</div><span class="badge badge--soft">상담사 확인 전</span></div>
+        <div class="ttl">영어 과정 먼저, 그다음 간호학 학사</div>
+        <ul class="lines">
+          <li class="ln"><i class="sq"></i><span class="l">오늘</span><span class="lead"></span><span class="v">2026.12</span></li>
+          <li class="ln tint" data-row="prep"><i></i><span class="l">준비 · 서류·영어 시험·지원</span><span class="lead"></span><span class="v"><span data-was="prep"></span><span data-v="prep"></span><span data-mk="prep"></span></span></li>
+          <li class="ln tint" data-row="start"><i></i><span class="l">시작 · 영어 과정<small data-v="startq"></small></span><span class="lead"></span><span class="v"><span data-was="start2"></span><span data-v="start2"></span></span></li>
+          <li class="ln"><i></i><span class="l">영어 과정</span><span class="lead"></span><span class="v">3–8개월</span></li>
+          <li class="ln"><i></i><span class="l">간호학 학사<small>입학 기준 학교 확인</small></span><span class="lead"></span><span class="v">36개월</span></li>
+        </ul>
+        <div class="tot">
+          <div class="row tint" data-row="total"><span>총 기간 · 오늘부터</span><b><span data-was="total"></span><span data-v="total"></span></b></div>
+          <div class="row tint" data-row="end"><span>과정 끝 · 예상</span><b><span data-was="end"></span><span data-v="end"></span></b></div>
+          <div class="row tint" data-row="basis2"><span>예산 A$35,000과 비교</span><span class="pending"><span data-v="basis2"></span><span data-mk="basis2"></span></span></div>
+        </div>
+      </article>
+      <div class="pop" id="pop" role="dialog" aria-label="시작 시기 고르기">
+        <h4>시작 시기</h4>
+        <div class="yr">2027</div><div class="opts"><span class="opt">7월</span><span class="opt">8월</span><span class="opt">9월</span><span class="opt">10월</span><span class="opt">11월</span><span class="opt">12월</span></div>
+        <div class="yr">2028</div><div class="opts"><span class="opt">1월</span><span class="opt">2월</span><span class="opt">3월</span><span class="opt">4월</span><span class="opt">5월</span><span class="opt">7월</span></div>
+      </div>
+    </main>
+  </div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+</div>
+<p class="caption">시작 시기를 바꾸면 값은 바로 바뀌고, 바뀐 줄만 옅게 표시돼요. 바꾸기 전 값과 "다시 계산됨" 표시는 다음에 같은 조건을 바꿀 때까지 남아요. 1.2초 안에 연달아 고르면 한 번 바꾼 것으로 보고, 처음 값과 마지막 값만 보여 드려요.</p>
+
+<script>
+(function(){
+  var D=document, $=function(s,r){return (r||D).querySelector(s)}, $$=function(s,r){return [].slice.call((r||D).querySelectorAll(s))};
+  var DUR=15000, MARK_HOLD=600, MARK_FADE=900;
+  // data per start month: prep months from 2026.12, total = prep + 39–44 (route engine output for 2027.07 and 2028.02; others by the same arithmetic)
+  var PLAN={'2027.07':{prep:'7개월',total:'46–51개월',end:'2030.10–2031.03'},
+            '2028.02':{prep:'14개월',total:'53–58개월',end:'2031.05–2031.10'},
+            '2028.03':{prep:'15개월',total:'54–59개월',end:'2031.06–2031.11'},
+            '2028.07':{prep:'19개월',total:'58–63개월',end:'2031.10–2032.03'}};
+  var S, marks, settled, lastEditAt;
+  function reduced(){return $('#rm').checked || matchMedia('(prefers-reduced-motion: reduce)').matches;}
+  function reset(){
+    S={start:'2027.07',basis:''}; settled={start:'2027.07',basis:''}; marks={}; lastEditAt=-1e9;
+    $('#log').innerHTML=''; $('#summary').textContent=''; $$('.ans').forEach(function(a){a.className='ans';});
+    $('#pop').classList.remove('is-open'); $('#cursor').style.left='-40px'; $('#cursor').style.top='-40px';
+    D.getAnimations().forEach(function(a){a.cancel();}); render([]);
+  }
+  function v(k,txt){$$('[data-v="'+k+'"]').forEach(function(e){e.textContent=txt;});}
+  function was(k,txt){$$('[data-was="'+k+'"]').forEach(function(e){e.textContent=txt||'';e.className=txt?'was':'';});}
+  function mk(k,txt){$$('[data-mk="'+k+'"]').forEach(function(e){e.textContent=txt||'';e.className=txt?'mark':'';});}
+  function render(changedRows){
+    var p=PLAN[S.start], p0=marks.start?PLAN[marks.start.from]:null;
+    v('start',S.start); v('start2',S.start); v('startq',(S.start.slice(5)==='07'?'7':String(+S.start.slice(5)))+'월 개강 여부 확인 중');
+    v('prep',p.prep); v('total',p.total); v('end',p.end);
+    v('basis',S.basis?'· '+(S.basis==='all'?'학비+생활비 기준':'학비 기준'):'· 생활비 포함 여부 확인 중');
+    v('basis2',S.basis==='all'?'학비+생활비 기준으로 견적 확인 후':'견적 확인 후');
+    // marks persist per condition until that condition is edited again
+    if(marks.start){was('start',marks.start.from); was('start2',marks.start.from); was('prep',p0.prep); was('total',p0.total); was('end',p0.end); mk('start','변경함'); mk('prep','다시 계산됨');}
+    else{['start','start2','prep','total','end'].forEach(function(k){was(k,'');}); mk('start',''); mk('prep','');}
+    if(marks.basis){mk('basis','반영됨'); mk('basis2','다시 계산됨');} else {mk('basis',''); mk('basis2','');}
+    $('#c-start').classList.toggle('has-mark',!!marks.start); $('#c-budget').classList.toggle('has-mark',!!marks.basis);
+    // tint only the rows that changed in THIS edit
+    changedRows.forEach(function(r){
+      var el=$('[data-row="'+r+'"]'); if(!el) return;
+      el.getAnimations().forEach(function(a){a.cancel();});
+      if(reduced()){ el.style.background='var(--g-mark)'; return; }
+      el.style.background='';
+      el.animate([{background:'#EEEEEE'},{background:'#EEEEEE',offset:MARK_HOLD/(MARK_HOLD+MARK_FADE)},{background:'rgba(238,238,238,0)'}],{duration:MARK_HOLD+MARK_FADE,easing:'linear',fill:'forwards'});
+    });
+  }
+  function clearStaticTint(){ $$('.tint').forEach(function(e){e.style.background='';}); }
+  function editStart(to,t){
+    var merge = (t-lastEditAt) < 1200 && marks.start; // quick successive picks = one change
+    var from = merge ? marks.start.from : S.start;
+    clearStaticTint(); S.start=to; marks.start = (from===to)?null:{from:from}; lastEditAt=t;
+    render(['prep','start','total','end']);
+    var n=4; $('#summary').innerHTML='조건 1개를 바꿔 항목 '+n+'개가 다시 계산됐어요<span class="t">바꾸기 전 값은 줄을 그어 남겨 둬요</span>';
+    logLine('시작을 바꿨어요 <b>'+fmt(from)+' → '+fmt(to)+'</b><br>총 기간 '+PLAN[from].total+' → '+PLAN[to].total, merge);
+  }
+  function editBasis(b){
+    clearStaticTint(); S.basis=b; marks.basis={from:''}; render(['basis2']);
+    $('#summary').innerHTML='예산 기준을 적었어요 · 항목 1개가 다시 계산됐어요<span class="t">시작 시기 표시는 그대로 남아요</span>';
+    logLine('예산 기준을 적었어요 <b>학비+생활비</b>',false);
+  }
+  function fmt(s){return s.slice(0,4)+'년 '+(+s.slice(5))+'월';}
+  function logLine(html,replaceLast){
+    var log=$('#log'), el;
+    if(replaceLast && log.lastElementChild){ el=log.lastElementChild; el.innerHTML=html; return; }
+    el=D.createElement('div'); el.className='logline'; el.innerHTML=html; log.appendChild(el);
+    if(!reduced()) el.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:240,easing:'cubic-bezier(0.2,0,0,1)'});
+  }
+  // pointer helpers
+  function at(el,dx,dy){var f=$('#frame').getBoundingClientRect(), r=el.getBoundingClientRect(); var c=$('#cursor'); c.style.left=(r.left-f.left+(dx||r.width/2)-9)+'px'; c.style.top=(r.top-f.top+(dy||r.height/2)-9)+'px';}
+  function press(el){ if(reduced()){return;} el.classList.add('is-press'); setTimeout(function(){el.classList.remove('is-press');},160); }
+  function openPop(){ var pop=$('#pop'), chip=$('#c-start'), w=$('#work').getBoundingClientRect(), r=chip.getBoundingClientRect();
+    pop.style.left=(r.left-w.left)+'px'; pop.style.top=(r.bottom-w.top+8)+'px';
+    $$('.opt',pop).forEach(function(o){o.classList.toggle('is-on', optVal(o)===S.start);});
+    pop.classList.add('is-open');
+    if(!reduced()) pop.animate([{opacity:0,transform:'translateY(-4px) scale(0.98)'},{opacity:1,transform:'none'}],{duration:180,easing:'cubic-bezier(0.2,0,0,1)'}); }
+  function closePop(){ var pop=$('#pop'); if(reduced()){pop.classList.remove('is-open');return;}
+    var a=pop.animate([{opacity:1},{opacity:0}],{duration:140,easing:'cubic-bezier(0.2,0,0,1)'}); a.onfinish=function(){pop.classList.remove('is-open');}; }
+  function optVal(o){var yr=o.parentNode.previousElementSibling.textContent; var m=parseInt(o.textContent,10); return yr+'.'+(m<10?'0':'')+m;}
+  function opt(val){return $$('#pop .opt').filter(function(o){return optVal(o)===val;})[0];}
+  // the script (ms)
+  var STEPS=[
+    [800, function(){at($('#c-start'));}],
+    [1300,function(){press($('#c-start')); openPop();}],
+    [1900,function(){at(opt('2028.02'));}],
+    [2500,function(t){press(opt('2028.02')); closePop(); editStart('2028.02',t);}],
+    [5200,function(){at($('#c-start'));}],
+    [5600,function(){press($('#c-start')); openPop();}],
+    [6000,function(){at(opt('2028.03'));}],
+    [6300,function(t){press(opt('2028.03')); editStart('2028.03',t); $$('#pop .opt').forEach(function(o){o.classList.toggle('is-on',optVal(o)==='2028.03');});}],
+    [6700,function(){at(opt('2028.07'));}],
+    [7100,function(t){press(opt('2028.07')); closePop(); editStart('2028.07',t);}],
+    [7900,function(){at($('#a2'));}],
+    [8300,function(){var a=$('#a2'); press(a); a.classList.add('is-on'); $('#a1').classList.add('is-dim'); $('#a3').classList.add('is-dim'); editBasis('all');}],
+    [9200,function(){$('#cursor').style.left='-40px';$('#cursor').style.top='-40px';}]
+  ];
+  // virtual clock with pause/replay
+  var t0=0, acc=0, running=false, idx=0, raf;
+  function now(){return running? acc+(performance.now()-t0) : acc;}
+  function tick(){ var t=now(); while(idx<STEPS.length && STEPS[idx][0]<=t){ STEPS[idx][1](STEPS[idx][0]); idx++; }
+    $('#clock').textContent=(Math.min(t,DUR)/1000).toFixed(1)+'초 / '+(DUR/1000).toFixed(1)+'초';
+    if(t>=DUR){ pause(); return; } raf=requestAnimationFrame(tick); }
+  function play(){ if(running) return; if(acc>=DUR){replay();return;} running=true; t0=performance.now(); D.getAnimations().forEach(function(a){if(a.playState==='paused')a.play();}); sync(); raf=requestAnimationFrame(tick); }
+  function pause(){ if(!running){sync();return;} acc=now(); running=false; cancelAnimationFrame(raf); D.getAnimations().forEach(function(a){if(a.playState==='running')a.pause();}); sync(); }
+  function replay(){ cancelAnimationFrame(raf); running=false; acc=0; idx=0; reset(); play(); }
+  function sync(){ $('#play').setAttribute('aria-pressed',running); $('#pause').setAttribute('aria-pressed',!running && acc>0 && acc<DUR); }
+  $('#play').addEventListener('click',play); $('#pause').addEventListener('click',pause); $('#replay').addEventListener('click',replay);
+  $('#rm').addEventListener('change',function(){ D.body.classList.toggle('reduced',reduced()); replay(); });
+  D.body.classList.toggle('reduced',reduced());
+  window.studySeek=function(ms){ cancelAnimationFrame(raf); running=false; acc=0; idx=0; reset(); acc=ms; while(idx<STEPS.length && STEPS[idx][0]<=ms){STEPS[idx][1](STEPS[idx][0]); idx++;} D.getAnimations().forEach(function(a){a.finish&&a.finish();}); $('#clock').textContent=(ms/1000).toFixed(1)+'초 / 15.0초'; sync(); };
+  reset(); document.fonts.ready.then(function(){ if(!/nostart/.test(location.hash)) play(); });
+})();
+</script>
+</body>
+</html>

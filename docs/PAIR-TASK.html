@@ -1,0 +1,73 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Pair reviewer task (one reviewer per concept + its reference)</title>
+<style>
+body{font:15px/1.65 "Noto Sans KR",system-ui,sans-serif;color:#1d1d1b;background:#fafaf8;margin:0}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 80px}
+a{color:#0b5f62}h1{font-size:28px;line-height:1.25}h2{margin-top:2.2em;border-top:1px solid #ddd;padding-top:1em}
+.tw{overflow-x:auto;margin:1em 0}table{border-collapse:collapse;font-size:13.5px;min-width:100%}th,td{border:1px solid #ddd;padding:6px 8px;vertical-align:top;text-align:left}th{background:#f0f0ec}
+code{background:#eee;padding:1px 4px;border-radius:3px;font-size:.92em}pre{background:#1d1d1b;color:#eee;padding:14px;overflow:auto;border-radius:6px}pre code{background:none}
+blockquote{border-left:3px solid #2db8bc;margin:1em 0;padding:.2em 1em;background:#fff}
+img{max-width:100%;border:1px solid #ddd}.back{font-size:13px}
+</style></head><body><main><p class="back"><a href="../index.html">← Review board</a></p><h1 id="pair-reviewer-task-one-reviewer-per-concept-its-reference">Pair reviewer task (one reviewer per concept + its reference)</h1>
+<p>Read <code>R/REVIEW-COMMON.md</code> first; it is binding. You own one pair, <code>&lt;slug&gt;</code>, and may delegate to subagents: for example, one for reference capture, one for prototype testing and one for studies. You stay accountable for consistency. Work autonomously to completion.</p>
+<p>Other owners work in parallel. You can use their outputs when they appear, but don't wait for them:</p>
+<ul><li>Brand owner → <code>R/brand/BRAND-BASELINE.md</code>, plus <code>R/brand/eduyoung-study.css</code>, the study tokens and logo paths. Until those exist, read <code>P/07_brand-current-eduyoung-com/BRAND-GUIDE.md</code> directly.</li><li>Media owner → <code>R/media/media-index.json</code> and <code>CONTACT-SHEET.html</code>. Until they exist, browse the media folders listed in the common brief yourself.</li><li>Korean copy owner → writes <code>R/pairs/&lt;slug&gt;/COPY-AUDIT.md</code> (the full internal-language inventory). You still record the <em>first demo moment</em> yourself.</li><li>Accessibility/performance owner → <code>R/cross/A11Y-PERF.md</code>.</li><li>Motion director → <code>R/cross/MOTION.md</code> (the proposed motion system). Make your motion study consistent with it if it exists by the time you build.</li></ul>
+<h2 id="phase-a-evidence-and-review">Phase A — evidence and review</h2>
+<p><strong>A1. Blind first impressions (before reading any team rationale).</strong> Capture the reference first, then the prototype. For each, record:</p>
+<ul><li>what attracts attention 1st and 2nd;</li><li>what a visitor understands before interacting;</li><li>what stays memorable;</li><li>what the first meaningful action reveals.</li></ul>
+<p><strong>A2. Captures (LIVE), for the reference AND the prototype.</strong> Capture:</p>
+<ol><li>the first stable desktop viewport (1440×900), plus the opening sequence as a clip if there is one;</li><li>exactly one viewport below the opening (for an app-like page, the first move or filled state too);</li><li>one deeper state where the reference's signature design or motion is clearest, and the prototype's equivalent;</li><li>the mobile opening (390×844) and the first meaningful transition;</li><li>for the prototype only: mid-conversation, the completed itinerary and the adviser handover (desktop + mobile), plus the portal.</li></ol>
+<p>Also:</p>
+<ul><li>For motion-dependent sections, pause halfway through a scroll. Is the screen coherent? Is content visible with animation disabled (reducedMotion)?</li><li>Use the team's 2026-12-09 captures (<code>P/10_concepts-2027/research/screens/&lt;ref&gt;-*.png</code>, labelled TEAM-SUPPLIED) and web.archive.org snapshots (HISTORICAL) to establish whether the reference has changed since the team saw it. Say which version informed the team.</li></ul>
+<p><strong>A3. Motion clips (RECORDED).</strong> Record at least these, so the motion card has like-for-like evidence:</p>
+<ul><li>1 reference clip showing its signature sequence;</li><li>1 prototype clip at the equivalent moment;</li><li>1 prototype clip of the most important interaction: changing an assumption, or a scrub/pan/edit.</li></ul>
+<p>Describe each with the motion vocabulary. Use the <code>reference-to-motion</code> skill to break down one meaningful reference sequence scene by scene. Use <code>improve-animations</code>, <code>review-animations</code>, <code>find-animation-opportunities</code>, <code>remove-animations</code> and <code>choreograph</code> on the prototype. Give each significant motion sequence a decision: <strong>keep / change / remove / introduce</strong>.</p>
+<p><strong>A4. Consultation test.</strong> Run the mandatory nursing question (typed into the normal composer) and the three spot-check journeys. Also:</p>
+<ul><li>interrupt the flow: double edits, an edit while an animation runs, back navigation, keyboard open during a transition;</li><li>on mobile: one-finger scroll, accidental horizontal capture, whether a sheet or composer hides the answer, and a tap/list/keyboard alternative for every drag.</li></ul>
+<p>Write the results to <code>TEST-NURSING.md</code>. Separate engine defects from interface defects.</p>
+<p><strong>A5. Then read the team rationale</strong> (DESIGN-NOTES.md, REVIEW.md, SYSTEM-AUDIT.md, TESTS.md) and list which of its claims the screen supports and which it doesn't.</p>
+<p><strong>A6. Write <code>REVIEW.md</code></strong> with these sections:</p>
+<ol><li>Verified links: the reference, where it was featured, the evidence dates, and any changes since the team saw it.</li><li>Blind first impressions, reference vs prototype.</li><li><strong>Preserved / Translated well / Lost / Introduced.</strong> Each item gets: the evidence image, the consequence for the visitor, and whether it helps.</li><li>Verdict on the client hypothesis for this pair: supported / partly supported / not supported. Give the reasons.</li><li>Homepage verdict (the emotional job for students and for parents) and workspace verdict, judged separately.</li><li>Brand questions:</li><li>Which idea still works with the experimental branding removed?</li><li>What makes it feel like unrelated software, a directory or a generic AI product?</li><li>What specific change would make it recognisably EduYoung beyond a logo and teal?</li><li>Would a parent receiving the saved itinerary recognise who prepared it, what is confirmed and what an adviser can help with?</li><li>Generic-AI design audit: name each instance with its screen, its evidence and the direct fix.</li><li>First demo moment: the exact screen and action, the quote or behaviour, and the fix.</li><li>Media: up to 3 real candidate assets (path, placement, focal point, desktop and mobile crop). Alternatively, classify the case as "image change would achieve little", or write a shot specification if a needed shot is genuinely missing.</li><li>Three decisions:</li><li>retain: one strength;</li><li>correction 1: the highest-impact fix;</li><li>correction 2: the second priority. Each names the screen, the action and how to verify it.</li><li>Disposition: advance as homepage direction / retain as a feature or deeper page / substantially redirect / retire. Explain why.</li></ol>
+<h2 id="phase-b-corrective-studies-proposed-eduyoung-branded">Phase B — corrective studies (PROPOSED, EduYoung-branded)</h2>
+<p>Build the third column of ORIGINAL REFERENCE | CURRENT PROTOTYPE | PROPOSED in <code>studies/</code>. The studies are self-contained HTML rendered to PNG. Each must look ready for a customer: real Korean, realistic density, the actual logo SVG (copied into <code>studies/assets/</code>), authorised imagery only, and no review labels inside the frame. Produce:</p>
+<ol><li><code>study-desktop-opening.html</code> + <code>.png</code> (1440×900);</li><li><code>study-mobile-opening.html</code> + <code>.png</code> (390×844);</li><li><code>study-first-scroll</code> (desktop, or mobile if that is where the problem occurs);</li><li><code>study-itinerary-detail</code> or <code>study-handover-detail</code>: the saved itinerary as a parent would receive it, or the per-item consent handover screen before submission;</li><li><strong>motion study</strong> <code>study-motion.html</code>: self-contained, with Play / Pause / Replay buttons and a reduced-motion toggle <em>outside</em> the device frame. It must work with keyboard. Also record it to <code>motion/study-motion.mp4</code> + poster. If stillness is your recommendation, build <code>study-static.html</code> showing the corrected static state and explain why, alongside the current-motion clip.</li></ol>
+<p>Before building, write the motion spec with <code>motion-brief-writer</code> or <code>motion-prompt-writer</code>, and the <code>animate</code> skill's order: purpose, trigger, start state, end state, easing, interruption, reversal, exit. Also cover the reduced-motion and mobile equivalent. Choose the simplest technique (CSS or WAAPI); don't add a library unless the effect needs it.</p>
+<p>Then write <code>studies/STUDY-NOTES.md</code>, which for each study states:</p>
+<ul><li>the reference quality recovered;</li><li>the concept idea retained;</li><li>the verified brand asset and the proposed design decision applied;</li><li>what dominates the screen before and after;</li><li>what the visitor can understand, feel or do more easily;</li><li>the internal wording removed or relocated;</li><li>the disclosures that remain necessary.</li></ul>
+<p>Finally, write the motion evidence card <code>motion/MOTION-CARD.md</code> with:</p>
+<ol><li>reference behaviour;</li><li>current prototype behaviour;</li><li>proposed treatment (spec + study);</li><li>customer benefit;</li><li>reduced-motion/mobile equivalent;</li><li>evidence status for each claim: measured, observed live, recorded, inferred from source or proposed.</li></ol>
+<h2 id="skills-you-must-open-and-apply-record-each-in-skill-usage-md">Skills you must open and apply (record each in <code>skill-usage.md</code>)</h2>
+<ul><li><strong>Core:</strong> impeccable · design-review · frontend-design (or frontend-design:frontend-design) · taste-skill:design-taste-frontend · taste-skill:high-end-visual-design · taste-skill:redesign-existing-projects · taste-skill:brandkit (where applicable) · better-layout · better-typography · better-colors · better-ui · better-interface · landing-page-optimizer · page-cro · service-booking-flow · information-architecture (or ux-strategy:information-architecture) · break-ui · ui-design:design-screen or wireframe (for the studies).</li><li><strong>Motion (8A):</strong> improve-animations · review-animations · find-animation-opportunities · remove-animations · animate · animation-vocabulary · choreograph · motion-effects · interaction-design:animation-principles · interaction-design:micro-interaction-spec · interaction-design:interfaces-that-feel.</li><li><strong>Motion production (8D):</strong> reference-to-motion · motion-brief-writer or motion-prompt-writer.</li><li><strong>Pair-specific art-direction and effect questions:</strong> listed in your launch prompt.</li></ul>
+<p>Evaluate a named effect only against a specific screen in your pair. Record "evaluated-rejected" with the screen and the reason, or "applied" with the evidence.</p>
+<h2 id="summary-json-schema-the-board-reads-this-paths-are-relative-to-r-pairs-slug"><code>summary.json</code> schema (the board reads this; paths are relative to <code>R/pairs/&lt;slug&gt;/</code>)</h2>
+<pre><code>{
+  "slug": "", "name": "", "tagline": "",
+  "reference": {"name": "", "url": "", "featuredBy": "", "evidence": "LIVE 2026-12-10 + TEAM-SUPPLIED 2026-12-09 + HISTORICAL &lt;dates&gt;", "changedSinceTeam": ""},
+  "prototypeUrl": "",
+  "hypothesis": {"verdict": "supported|partly supported|not supported", "why": ""},
+  "firstImpressions": {"reference": {"first": "", "second": "", "understood": "", "memorable": ""}, "prototype": {"first": "", "second": "", "understood": "", "memorable": ""}},
+  "preserved": [{"text": "", "img": ""}], "translated": [{"text": "", "img": ""}], "lost": [{"text": "", "consequence": "", "img": ""}], "introduced": [{"text": "", "helps": true, "img": ""}],
+  "triptych": [
+    {"row": "Desktop opening", "ref": {"img": "", "evidence": "LIVE", "caption": ""}, "proto": {"img": "", "evidence": "LIVE", "caption": ""}, "study": {"img": "", "evidence": "PROPOSED", "caption": ""}, "note": ""},
+    {"row": "Mobile opening"}, {"row": "First scroll"}, {"row": "Itinerary / handover detail"}
+  ],
+  "motion": {
+    "ref": {"clip": "", "poster": "", "evidence": "RECORDED · LIVE", "observed": ""},
+    "proto": {"clip": "", "poster": "", "evidence": "RECORDED · LIVE", "observed": ""},
+    "study": {"html": "", "clip": "", "poster": "", "evidence": "PROPOSED", "spec": ""},
+    "decisions": [{"sequence": "", "decision": "keep|change|remove|introduce", "why": ""}],
+    "benefit": "", "reducedMotion": "", "status": ""
+  },
+  "studyNotes": {"recovered": "", "retained": "", "brand": "", "dominatesBefore": "", "dominatesAfter": "", "easier": "", "removedWording": "", "disclosuresKept": ""},
+  "demoMoment": {"where": "", "quote": "", "behaviour": "", "fix": ""},
+  "nursingTest": [{"n": 1, "check": "", "result": "pass|partial|fail", "note": ""}],
+  "brandQuestions": {"worksWithoutBranding": "", "feelsUnrelated": "", "makeEduYoung": "", "parentRecognition": ""},
+  "genericAI": [{"pattern": "", "screen": "", "evidence": "", "fix": ""}],
+  "media": [{"path": "", "placement": "", "focal": "", "crop": ""}],
+  "homepageVerdict": "", "workspaceVerdict": "",
+  "decisions": {"retain": {"what": "", "screen": "", "verify": ""}, "correction1": {"what": "", "screen": "", "action": "", "verify": ""}, "correction2": {"what": "", "screen": "", "action": "", "verify": ""}},
+  "disposition": "advance as homepage direction|retain as feature or deeper page|substantially redirect|retire",
+  "dispositionWhy": "",
+  "gallery": [{"img": "", "evidence": "", "caption": "", "viewport": ""}]
+}</code></pre>
+<p>Include every capture you want visible in <code>gallery</code>. The board links every image to full size.</p>
+<p>When finished, reply with a summary of 15 lines or fewer: the hypothesis verdict, the top lost quality, the first demo moment, your disposition, and any blockers.</p></main></body></html>

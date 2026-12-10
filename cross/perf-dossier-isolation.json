@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-10T00:06:14.074Z",
+  "url": "https://jkoptico-creator.github.io/eduyoung-2027-dossier/",
+  "emulation": "390x844 touch, CDP CPU 4x, DevTools Fast 3G",
+  "runs": [
+    {
+      "variant": "baseline",
+      "fcp": 2860,
+      "lcp": 2860,
+      "cls": 0.0129,
+      "longTaskTotalMs": 4661,
+      "longTaskMax": 695,
+      "longTaskCount": 16,
+      "missedFrames": 277,
+      "bytes": 1310219,
+      "fontBytes": 1089242,
+      "requests": 55
+    },
+    {
+      "variant": "fonts-blocked",
+      "fcp": 3240,
+      "lcp": 3240,
+      "cls": 0,
+      "longTaskTotalMs": 2322,
+      "longTaskMax": 987,
+      "longTaskCount": 7,
+      "missedFrames": 143,
+      "bytes": 220944,
+      "fontBytes": 0,
+      "requests": 16
+    },
+    {
+      "variant": "texture-hidden",
+      "fcp": 3068,
+      "lcp": 3068,
+      "cls": 0.0135,
+      "longTaskTotalMs": 5492,
+      "longTaskMax": 787,
+      "longTaskCount": 12,
+      "missedFrames": 334,
+      "bytes": 1310090,
+      "fontBytes": 1089142,
+      "requests": 55
+    },
+    {
+      "variant": "baseline",
+      "fcp": 3124,
+      "lcp": 3124,
+      "cls": 0.0128,
+      "longTaskTotalMs": 5155,
+      "longTaskMax": 892,
+      "longTaskCount": 17,
+      "missedFrames": 309,
+      "bytes": 1310017,
+      "fontBytes": 1089071,
+      "requests": 55
+    }
+  ]
+}

@@ -1,0 +1,1159 @@
+{
+  "date": "2026-12-09T23:31:30.501Z",
+  "env": "Chromium device emulation (390x844, touch)",
+  "steps": [
+    {
+      "k": "simkb-home-composer",
+      "el": "input#q",
+      "rect": [
+        38,
+        319,
+        236,
+        72
+      ],
+      "innerHeight": 500,
+      "vv": 500,
+      "hits": [
+        "self",
+        "self",
+        "self"
+      ],
+      "header": [
+        0,
+        61,
+        "sticky"
+      ]
+    },
+    {
+      "k": "m-ask-chip",
+      "chip": [
+        159,
+        938,
+        84,
+        44
+      ],
+      "targets": {
+        "checked": 32,
+        "under44": 22,
+        "under24": 10,
+        "under24List": [
+          {
+            "el": "a.brand",
+            "name": "EduYoung 호주 유학 안내 홈",
+            "w": 112,
+            "h": 23,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "a",
+            "name": "홈",
+            "w": 13,
+            "h": 26,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "a",
+            "name": "가이드 전체",
+            "w": 70,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          },
+          {
+            "el": "a",
+            "name": "도시별 가이드",
+            "w": 84,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          },
+          {
+            "el": "a",
+            "name": "공부 종류별 가이드",
+            "w": 114,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          },
+          {
+            "el": "a",
+            "name": "준비 단계",
+            "w": 57,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          },
+          {
+            "el": "a",
+            "name": "내 여정",
+            "w": 44,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          },
+          {
+            "el": "a",
+            "name": "상담사 연결",
+            "w": 70,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          },
+          {
+            "el": "a",
+            "name": "포털 미리보기",
+            "w": 84,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          },
+          {
+            "el": "a",
+            "name": "이 안내서를 읽는 법",
+            "w": 118,
+            "h": 22,
+            "inFooter": true,
+            "inline": true
+          }
+        ],
+        "under44NonInline": [
+          {
+            "el": "a.brand",
+            "name": "EduYoung 호주 유학 안내 홈",
+            "w": 112,
+            "h": 23,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "a.util__journey",
+            "name": "내 여정",
+            "w": 33,
+            "h": 44,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "a.btn",
+            "name": "상담사 연결",
+            "w": 92,
+            "h": 42,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "a",
+            "name": "홈",
+            "w": 13,
+            "h": 26,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "button.token",
+            "name": "분야: 간호, 바꾸기",
+            "w": 36,
+            "h": 34,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "button.token",
+            "name": "도시: 아직 정하지 않았어요, 바꾸기",
+            "w": 170,
+            "h": 34,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "button.token",
+            "name": "시작 시기: 2027년 7월, 바꾸기",
+            "w": 100,
+            "h": 34,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "button.token",
+            "name": "영어: 아직 몰라요, 바꾸기",
+            "w": 94,
+            "h": 34,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "button.token",
+            "name": "현재 상황: 아직 몰라요, 바꾸기",
+            "w": 94,
+            "h": 34,
+            "inFooter": false,
+            "inline": false
+          },
+          {
+            "el": "button",
+            "name": "처음부터 다시 묻기",
+            "w": 114,
+            "h": 34,
+            "inFooter": false,
+            "inline": false
+          }
+        ]
+      }
+    },
+    {
+      "k": "simkb-ask-free",
+      "el": "input#free-city",
+      "rect": [
+        54,
+        438,
+        191,
+        46
+      ],
+      "innerHeight": 500,
+      "vv": 500,
+      "hits": [
+        "self",
+        "self",
+        "self"
+      ],
+      "header": [
+        0,
+        61,
+        "sticky"
+      ]
+    },
+    {
+      "k": "simkb-refine",
+      "el": "input#rq",
+      "rect": [
+        16,
+        173,
+        252,
+        55
+      ],
+      "innerHeight": 500,
+      "vv": 500,
+      "hits": [
+        "self",
+        "self",
+        "self"
+      ],
+      "header": [
+        0,
+        61,
+        "sticky"
+      ]
+    },
+    {
+      "k": "m-after-chip",
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "name": "내 여정으로 저장",
+        "rect": [
+          36,
+          1076,
+          181,
+          44
+        ],
+        "visible": false,
+        "obscured": false,
+        "outline": "",
+        "shadow": "",
+        "focusVisible": false,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "scrollY": 500
+    },
+    {
+      "k": "m-search-targets",
+      "checked": 38,
+      "under44": 23,
+      "under24": 10,
+      "under24List": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "가이드 전체",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "도시별 가이드",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "공부 종류별 가이드",
+          "w": 114,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "준비 단계",
+          "w": 57,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "내 여정",
+          "w": 44,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "상담사 연결",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "포털 미리보기",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "이 안내서를 읽는 법",
+          "w": 118,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        }
+      ],
+      "under44NonInline": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.util__journey",
+          "name": "내 여정",
+          "w": 33,
+          "h": 44,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.btn",
+          "name": "상담사 연결",
+          "w": 92,
+          "h": 42,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "button.token",
+          "name": "도시: 브리즈번, 바꾸기",
+          "w": 71,
+          "h": 34,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "button.token",
+          "name": "분야: 간호, 바꾸기",
+          "w": 36,
+          "h": 34,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "button.token",
+          "name": "시작 시기: 2027년 7월, 바꾸기",
+          "w": 100,
+          "h": 34,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "button.token",
+          "name": "영어: 아직 몰라요, 바꾸기",
+          "w": 94,
+          "h": 34,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "button.token",
+          "name": "현재 상황: 아직 몰라요, 바꾸기",
+          "w": 94,
+          "h": 34,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "button.undo",
+          "name": "방금 바꾼 것 되돌리기",
+          "w": 131,
+          "h": 30,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "button",
+          "name": "처음부터 다시 묻기",
+          "w": 114,
+          "h": 34,
+          "inFooter": false,
+          "inline": false
+        }
+      ]
+    },
+    {
+      "k": "m-journey-targets",
+      "checked": 42,
+      "under44": 26,
+      "under24": 12,
+      "under24List": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "일정 거꾸로 계산하기",
+          "w": 111,
+          "h": 19,
+          "inFooter": false,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "브리즈번 유학 가이드에서 더 보기",
+          "w": 175,
+          "h": 19,
+          "inFooter": false,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "가이드 전체",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "도시별 가이드",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "공부 종류별 가이드",
+          "w": 114,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "준비 단계",
+          "w": 57,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "내 여정",
+          "w": 44,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "상담사 연결",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "포털 미리보기",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "이 안내서를 읽는 법",
+          "w": 118,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        }
+      ],
+      "under44NonInline": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.util__journey",
+          "name": "내 여정 1 개 저장함",
+          "w": 33,
+          "h": 44,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.btn",
+          "name": "상담사 연결",
+          "w": 92,
+          "h": 42,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "목표",
+          "w": 53,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "선택지",
+          "w": 66,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "비교표",
+          "w": 66,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "준비 일정",
+          "w": 83,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "확인할 것",
+          "w": 83,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "다음 단계",
+          "w": 83,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "생활 상상하기",
+          "w": 110,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "연결된 가이드",
+          "w": 110,
+          "h": 40,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "과정 설명 보기",
+          "w": 87,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "브리즈번에서 학교 찾기",
+          "w": 141,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "과정 설명 보기",
+          "w": 87,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        }
+      ]
+    },
+    {
+      "k": "m-journey-overflow",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "horizontalScroll": false,
+      "offenders": [],
+      "offenderCount": 0,
+      "clipped": [],
+      "clippedCount": 0
+    },
+    {
+      "k": "swipe-vertical-on-timeline",
+      "start": [
+        195,
+        279
+      ],
+      "before": {
+        "x": 0,
+        "y": 4915,
+        "vv": 1,
+        "inner": []
+      },
+      "after": {
+        "x": 0,
+        "y": 5200,
+        "vv": 1,
+        "inner": []
+      },
+      "timelineRect": [
+        16,
+        159,
+        358,
+        657
+      ]
+    },
+    {
+      "k": "swipe-vertical-on-table",
+      "tw": {
+        "rect": [
+          16,
+          -252,
+          358,
+          1481
+        ],
+        "sw": 358,
+        "cw": 358,
+        "sl": 0,
+        "ta": "auto",
+        "osb": "auto"
+      },
+      "before": {
+        "x": 0,
+        "y": 3666,
+        "vv": 1,
+        "inner": []
+      },
+      "after": {
+        "x": 0,
+        "y": 3901,
+        "vv": 1,
+        "inner": []
+      }
+    },
+    {
+      "k": "swipe-horizontal-on-table",
+      "before": {
+        "x": 0,
+        "y": 3666,
+        "vv": 1,
+        "inner": []
+      },
+      "after": {
+        "x": 0,
+        "y": 3666,
+        "vv": 1,
+        "inner": []
+      },
+      "sl": 0
+    },
+    {
+      "k": "swipe-diagonal-on-table",
+      "before": {
+        "x": 0,
+        "y": 3666,
+        "vv": 1,
+        "inner": []
+      },
+      "after": {
+        "x": 0,
+        "y": 3891,
+        "vv": 1,
+        "inner": []
+      },
+      "sl": 0
+    },
+    {
+      "k": "swipeReverse-on-table",
+      "sl": 0,
+      "state": {
+        "x": 0,
+        "y": 3666,
+        "vv": 1,
+        "inner": []
+      }
+    },
+    {
+      "k": "doubletap-timeline",
+      "before": {
+        "x": 0,
+        "y": 4915,
+        "vv": 1,
+        "inner": []
+      },
+      "after": {
+        "x": 0,
+        "y": 4915,
+        "vv": 1,
+        "inner": []
+      },
+      "url": "/journey.html#id=jmxgris3qwzpd"
+    },
+    {
+      "k": "m-cond-change",
+      "condOpen0": false,
+      "condOpen1": true,
+      "h1": "골드코스트 간호 여정",
+      "changes": "바뀐 점\n도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.\n\n이전 조건으로 되돌리기",
+      "focus": {
+        "tag": "select",
+        "id": "c-city",
+        "cls": "select",
+        "name": "멜버른 시드니 브리즈번 골드코스트 퍼스 애들레이드 호바트 캔버라 케언즈 선샤인코스트",
+        "rect": [
+          41,
+          397,
+          308,
+          50
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "journey.html#id=jmxgris3qwzpd"
+      },
+      "changesRect": [
+        16,
+        963,
+        358,
+        150
+      ]
+    },
+    {
+      "k": "m-goBack-from-journey",
+      "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%",
+      "hasPreview": true,
+      "sentence": "브리즈번에서 간호를 공부하려고 해요. 시작은 2027년 7월이에요. 영어 점수는 아직 몰라요. 현재 상황은 아직 몰라요."
+    },
+    {
+      "k": "m-menu-escape",
+      "mOpen": true,
+      "mFocus": {
+        "tag": "button",
+        "id": "",
+        "cls": "util__menu",
+        "name": "메뉴 닫기",
+        "rect": [
+          330,
+          8,
+          44,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "",
+        "shadow": "",
+        "focusVisible": false,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "openAfterEscWithFocusOnToggle": true,
+      "openAfterEscFromInside": false,
+      "focusAfter": {
+        "tag": "button",
+        "id": "",
+        "cls": "util__menu",
+        "name": "메뉴 열기",
+        "rect": [
+          330,
+          8,
+          44,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      }
+    },
+    {
+      "k": "simkb-consult-textarea",
+      "el": "textarea#c-msg",
+      "rect": [
+        16,
+        202,
+        358,
+        96
+      ],
+      "innerHeight": 500,
+      "vv": 500,
+      "hits": [
+        "self",
+        "self",
+        "self"
+      ],
+      "header": [
+        0,
+        61,
+        "sticky"
+      ]
+    },
+    {
+      "k": "m-consult-targets",
+      "checked": 30,
+      "under44": 12,
+      "under24": 10,
+      "under24List": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "가이드 전체",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "도시별 가이드",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "공부 종류별 가이드",
+          "w": 114,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "준비 단계",
+          "w": 57,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "내 여정",
+          "w": 44,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "상담사 연결",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "포털 미리보기",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "이 안내서를 읽는 법",
+          "w": 118,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        }
+      ],
+      "under44NonInline": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.util__journey",
+          "name": "내 여정 1 개 저장함",
+          "w": 33,
+          "h": 44,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.btn",
+          "name": "상담사 연결",
+          "w": 92,
+          "h": 42,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        }
+      ]
+    },
+    {
+      "k": "m-portal-targets",
+      "checked": 23,
+      "under44": 14,
+      "under24": 10,
+      "under24List": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "가이드 전체",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "도시별 가이드",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "공부 종류별 가이드",
+          "w": 114,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "준비 단계",
+          "w": 57,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "내 여정",
+          "w": 44,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "상담사 연결",
+          "w": 70,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "포털 미리보기",
+          "w": 84,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        },
+        {
+          "el": "a",
+          "name": "이 안내서를 읽는 법",
+          "w": 118,
+          "h": 22,
+          "inFooter": true,
+          "inline": true
+        }
+      ],
+      "under44NonInline": [
+        {
+          "el": "a.brand",
+          "name": "EduYoung 호주 유학 안내 홈",
+          "w": 112,
+          "h": 23,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.util__journey",
+          "name": "내 여정 1 개 저장함",
+          "w": 33,
+          "h": 44,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a.btn",
+          "name": "상담사 연결",
+          "w": 92,
+          "h": 42,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "홈",
+          "w": 13,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        },
+        {
+          "el": "a",
+          "name": "내 여정",
+          "w": 44,
+          "h": 26,
+          "inFooter": false,
+          "inline": false
+        }
+      ]
+    },
+    {
+      "k": "pinch",
+      "after": {
+        "x": 0,
+        "y": 300,
+        "vv": 1.95,
+        "inner": []
+      }
+    }
+  ]
+}

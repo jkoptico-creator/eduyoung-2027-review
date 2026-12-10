@@ -1,0 +1,137 @@
+[
+  {
+    "file": "ref-d-open-1500ms.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:03:26.815Z",
+    "viewport": "1440x900",
+    "action": "desktop load, 1500ms after DOMContentLoaded",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-open-4000ms.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:03:32.319Z",
+    "viewport": "1440x900",
+    "action": "desktop load, 4000ms after DOMContentLoaded",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-open-8000ms.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:03:36.469Z",
+    "viewport": "1440x900",
+    "action": "desktop load, 8000ms after DOMContentLoaded",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-m-open-4500ms.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:30:07.739Z",
+    "viewport": "390x844",
+    "action": "mobile load 4.5s (Chromium device emulation 390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-m-open.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:30:12.199Z",
+    "viewport": "390x844",
+    "action": "mobile first stable viewport ~8.5s (Chromium device emulation 390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-m-scroll1.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:30:18.275Z",
+    "viewport": "390x844",
+    "action": "mobile after ~900px scroll (first transition)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-m-anchor.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:30:25.092Z",
+    "viewport": "390x844",
+    "action": "mobile ~4200px scroll: anchored painting with year",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-reduced-open.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:30:36.626Z",
+    "viewport": "1440x900",
+    "action": "desktop, prefers-reduced-motion: reduce, 7s after load",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-reduced-anchor.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:30:45.690Z",
+    "viewport": "1440x900",
+    "action": "desktop reduced motion, 14 wheel ticks: anchored painting section",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-reduced-midscroll.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:30:46.773Z",
+    "viewport": "1440x900",
+    "action": "desktop reduced motion, mid-scroll (120ms after a half tick)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-below.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:31:00.642Z",
+    "viewport": "1440x900",
+    "action": "desktop: exactly one viewport below the opening (3x300 + 300 wheel)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-midscroll.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:31:04.534Z",
+    "viewport": "1440x900",
+    "action": "desktop: paused mid-scroll between year steps (100ms after a half tick)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-anchor-1669.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:31:06.733Z",
+    "viewport": "1440x900",
+    "action": "desktop: anchored painting with year ticker (signature state)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "hist-wayback-20250802.png",
+    "url": "https://web.archive.org/web/20250802182008/https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:38:54.994Z",
+    "viewport": "1440x900",
+    "action": "HISTORICAL Wayback Machine replay of 20250802182008, 15s after load",
+    "source": "web.archive.org replay (headless Chromium)",
+    "note": ""
+  },
+  {
+    "file": "hist-wayback-20261123.png",
+    "url": "https://web.archive.org/web/20261123105303/https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T23:39:23.269Z",
+    "viewport": "1440x900",
+    "action": "HISTORICAL Wayback Machine replay of 20261123105303, 15s after load",
+    "source": "web.archive.org replay (headless Chromium)",
+    "note": ""
+  }
+]

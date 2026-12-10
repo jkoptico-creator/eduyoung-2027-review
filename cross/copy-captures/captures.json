@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ahead-d1440-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:40:09.540Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ahead-m390-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:40:13.793Z",
+    "viewport": "390x844",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright); Chromium device emulation (390x844, touch)",
+    "note": ""
+  },
+  {
+    "file": "atlas-d1440-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-atlas/",
+    "date": "2026-12-09T23:40:17.543Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "atlas-m390-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-atlas/",
+    "date": "2026-12-09T23:40:21.025Z",
+    "viewport": "390x844",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright); Chromium device emulation (390x844, touch)",
+    "note": ""
+  },
+  {
+    "file": "dossier-d1440-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-dossier/",
+    "date": "2026-12-09T23:40:26.319Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "dossier-m390-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-dossier/",
+    "date": "2026-12-09T23:40:33.335Z",
+    "viewport": "390x844",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright); Chromium device emulation (390x844, touch)",
+    "note": ""
+  },
+  {
+    "file": "guide-d1440-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:40:50.876Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "guide-m390-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:41:05.586Z",
+    "viewport": "390x844",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright); Chromium device emulation (390x844, touch)",
+    "note": ""
+  },
+  {
+    "file": "route-d1440-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T23:41:15.512Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "route-m390-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T23:41:22.626Z",
+    "viewport": "390x844",
+    "action": "first stable viewport, 2.5 s after networkidle (copy owner check)",
+    "source": "LIVE capture (headless Chromium, Playwright); Chromium device emulation (390x844, touch)",
+    "note": ""
+  }
+]

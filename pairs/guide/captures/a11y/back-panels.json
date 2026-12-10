@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09T23:39:20.574Z",
+  "steps": [
+    {
+      "k": "back-with-token-editor-open",
+      "histLen": 3,
+      "url": "o-creator.github.io/eduyoung-2027-guide/",
+      "q": null
+    },
+    {
+      "k": "forward-to-search",
+      "url": "20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+      "preview": true,
+      "editor": false
+    },
+    {
+      "k": "portal-tab-back",
+      "tabUrl": "de/portal.html#tab=review",
+      "after": "81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94."
+    },
+    {
+      "k": "mega-open-back",
+      "after": "81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94."
+    }
+  ]
+}

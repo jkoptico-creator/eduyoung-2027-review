@@ -1,0 +1,1407 @@
+{
+  "ahead": {
+    "date": "2026-12-10T00:04:48.005Z",
+    "note": "JS sampling profile (200 us), desktop 1440x900 unthrottled; self time; (program)/(idle)/(garbage collector) are V8 pseudo-frames; rendering work (style/layout/paint) is not in JS samples and shows up as (program).",
+    "ask": {
+      "totalMs": 4513,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 3475,
+          "pct": 77
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 817,
+          "pct": 18.1
+        },
+        {
+          "fn": "updateRail ahead.js:846",
+          "ms": 80,
+          "pct": 1.8
+        },
+        {
+          "fn": "autosize ahead.js:475",
+          "ms": 28,
+          "pct": 0.6
+        },
+        {
+          "fn": "getBoundingClientRect :0",
+          "ms": 21,
+          "pct": 0.5
+        },
+        {
+          "fn": "(garbage collector) :0",
+          "ms": 15,
+          "pct": 0.3
+        },
+        {
+          "fn": "(anon) :1",
+          "ms": 6,
+          "pct": 0.1
+        },
+        {
+          "fn": "renderGoal ahead.js:224",
+          "ms": 4,
+          "pct": 0.1
+        },
+        {
+          "fn": "Qd gsap.min.js:10",
+          "ms": 4,
+          "pct": 0.1
+        },
+        {
+          "fn": "renderRuler ahead.js:557",
+          "ms": 3,
+          "pct": 0.1
+        },
+        {
+          "fn": "renderStage ahead.js:764",
+          "ms": 3,
+          "pct": 0.1
+        },
+        {
+          "fn": "_initTween gsap.min.js:10",
+          "ms": 3,
+          "pct": 0.1
+        }
+      ],
+      "mainThread": {
+        "tasks": 1653,
+        "longTasksOver50ms": 1,
+        "byEvent": {
+          "EvaluateScript": {
+            "ms": 26,
+            "n": 4,
+            "max": 13
+          },
+          "PrePaint": {
+            "ms": 46,
+            "n": 267,
+            "max": 5
+          },
+          "IntersectionObserverController::computeIntersections": {
+            "ms": 1,
+            "n": 384,
+            "max": 0
+          },
+          "Paint": {
+            "ms": 67,
+            "n": 186,
+            "max": 5
+          },
+          "Layerize": {
+            "ms": 47,
+            "n": 192,
+            "max": 1
+          },
+          "HitTest": {
+            "ms": 13,
+            "n": 75,
+            "max": 1
+          },
+          "EventDispatch": {
+            "ms": 294,
+            "n": 716,
+            "max": 17
+          },
+          "FireAnimationFrame": {
+            "ms": 154,
+            "n": 253,
+            "max": 42
+          },
+          "FunctionCall": {
+            "ms": 235,
+            "n": 411,
+            "max": 42
+          },
+          "UpdateLayoutTree": {
+            "ms": 94,
+            "n": 464,
+            "max": 11
+          },
+          "Layout": {
+            "ms": 343,
+            "n": 325,
+            "max": 109
+          },
+          "TimerFire": {
+            "ms": 1,
+            "n": 9,
+            "max": 0
+          },
+          "MajorGC": {
+            "ms": 5,
+            "n": 2,
+            "max": 2
+          },
+          "ParseHTML": {
+            "ms": 7,
+            "n": 58,
+            "max": 1
+          }
+        }
+      }
+    },
+    "interact": {
+      "totalMs": 1766,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 1582,
+          "pct": 89.6
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 148,
+          "pct": 8.4
+        },
+        {
+          "fn": "get clientHeight :0",
+          "ms": 19,
+          "pct": 1.1
+        },
+        {
+          "fn": "(anon) :0",
+          "ms": 4,
+          "pct": 0.2
+        },
+        {
+          "fn": "replaceState :0",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "renderStage ahead.js:764",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "(garbage collector) :0",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "setupDragListeners :1",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "evaluate :364",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "Kd gsap.min.js:10",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "innerSerialize :214",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "addEventListener :0",
+          "ms": 1,
+          "pct": 0
+        }
+      ],
+      "mainThread": {
+        "tasks": 546,
+        "longTasksOver50ms": 0,
+        "byEvent": {
+          "PrePaint": {
+            "ms": 11,
+            "n": 115,
+            "max": 1
+          },
+          "HitTest": {
+            "ms": 2,
+            "n": 10,
+            "max": 0
+          },
+          "EventDispatch": {
+            "ms": 34,
+            "n": 84,
+            "max": 6
+          },
+          "FunctionCall": {
+            "ms": 44,
+            "n": 246,
+            "max": 6
+          },
+          "IntersectionObserverController::computeIntersections": {
+            "ms": 0,
+            "n": 210,
+            "max": 0
+          },
+          "Layerize": {
+            "ms": 16,
+            "n": 105,
+            "max": 1
+          },
+          "UpdateLayoutTree": {
+            "ms": 14,
+            "n": 77,
+            "max": 1
+          },
+          "Layout": {
+            "ms": 16,
+            "n": 7,
+            "max": 5
+          },
+          "Paint": {
+            "ms": 12,
+            "n": 64,
+            "max": 1
+          },
+          "TimerFire": {
+            "ms": 2,
+            "n": 33,
+            "max": 0
+          },
+          "ParseHTML": {
+            "ms": 1,
+            "n": 10,
+            "max": 0
+          },
+          "FireAnimationFrame": {
+            "ms": 14,
+            "n": 101,
+            "max": 1
+          },
+          "MinorGC": {
+            "ms": 1,
+            "n": 1,
+            "max": 1
+          },
+          "V8.GC_SCAVENGER": {
+            "ms": 1,
+            "n": 1,
+            "max": 1
+          }
+        }
+      }
+    }
+  },
+  "atlas": {
+    "date": "2026-12-10T00:04:59.554Z",
+    "note": "JS sampling profile (200 us), desktop 1440x900 unthrottled; self time; (program)/(idle)/(garbage collector) are V8 pseudo-frames; rendering work (style/layout/paint) is not in JS samples and shows up as (program).",
+    "ask": {
+      "totalMs": 3447,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 2372,
+          "pct": 68.8
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 823,
+          "pct": 23.9
+        },
+        {
+          "fn": "getTotalLength :0",
+          "ms": 73,
+          "pct": 2.1
+        },
+        {
+          "fn": "placeCard atlas.js:215",
+          "ms": 38,
+          "pct": 1.1
+        },
+        {
+          "fn": "measureCard atlas.js:213",
+          "ms": 25,
+          "pct": 0.7
+        },
+        {
+          "fn": "autoGrow atlas.js:908",
+          "ms": 14,
+          "pct": 0.4
+        },
+        {
+          "fn": "getBoundingClientRect :0",
+          "ms": 11,
+          "pct": 0.3
+        },
+        {
+          "fn": "query :5867",
+          "ms": 8,
+          "pct": 0.2
+        },
+        {
+          "fn": "drawEdges atlas.js:693",
+          "ms": 7,
+          "pct": 0.2
+        },
+        {
+          "fn": "(anon) atlas.js:413",
+          "ms": 7,
+          "pct": 0.2
+        },
+        {
+          "fn": "elementText :5357",
+          "ms": 6,
+          "pct": 0.2
+        },
+        {
+          "fn": "renderList atlas.js:1348",
+          "ms": 4,
+          "pct": 0.1
+        }
+      ],
+      "mainThread": {
+        "tasks": 1398,
+        "longTasksOver50ms": 1,
+        "byEvent": {
+          "EvaluateScript": {
+            "ms": 28,
+            "n": 4,
+            "max": 14
+          },
+          "PrePaint": {
+            "ms": 45,
+            "n": 294,
+            "max": 2
+          },
+          "Paint": {
+            "ms": 114,
+            "n": 1704,
+            "max": 4
+          },
+          "Layerize": {
+            "ms": 132,
+            "n": 142,
+            "max": 2
+          },
+          "HitTest": {
+            "ms": 43,
+            "n": 149,
+            "max": 2
+          },
+          "MinorGC": {
+            "ms": 6,
+            "n": 4,
+            "max": 3
+          },
+          "V8.GC_SCAVENGER": {
+            "ms": 6,
+            "n": 4,
+            "max": 3
+          },
+          "EventDispatch": {
+            "ms": 406,
+            "n": 668,
+            "max": 93
+          },
+          "FireAnimationFrame": {
+            "ms": 128,
+            "n": 206,
+            "max": 13
+          },
+          "FunctionCall": {
+            "ms": 314,
+            "n": 491,
+            "max": 93
+          },
+          "UpdateLayoutTree": {
+            "ms": 122,
+            "n": 478,
+            "max": 7
+          },
+          "Layout": {
+            "ms": 212,
+            "n": 384,
+            "max": 43
+          },
+          "ParseHTML": {
+            "ms": 17,
+            "n": 532,
+            "max": 2
+          },
+          "TimerFire": {
+            "ms": 7,
+            "n": 73,
+            "max": 1
+          }
+        }
+      }
+    },
+    "interact": {
+      "totalMs": 2641,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 2395,
+          "pct": 90.7
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 187,
+          "pct": 7.1
+        },
+        {
+          "fn": "placeCard atlas.js:215",
+          "ms": 43,
+          "pct": 1.6
+        },
+        {
+          "fn": "drawRulers atlas.js:197",
+          "ms": 5,
+          "pct": 0.2
+        },
+        {
+          "fn": "(anon) :5865",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "requestAnimationFrame :0",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "parseEvaluationResultValue :120",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "apply atlas.js:187",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "setAttribute :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "elementsFromPoint :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "addEventListener :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "serialize :203",
+          "ms": 1,
+          "pct": 0
+        }
+      ],
+      "mainThread": {
+        "tasks": 506,
+        "longTasksOver50ms": 0,
+        "byEvent": {
+          "PrePaint": {
+            "ms": 13,
+            "n": 113,
+            "max": 1
+          },
+          "HitTest": {
+            "ms": 7,
+            "n": 49,
+            "max": 0
+          },
+          "EventDispatch": {
+            "ms": 5,
+            "n": 59,
+            "max": 1
+          },
+          "FunctionCall": {
+            "ms": 70,
+            "n": 146,
+            "max": 5
+          },
+          "Layerize": {
+            "ms": 50,
+            "n": 62,
+            "max": 2
+          },
+          "UpdateLayoutTree": {
+            "ms": 26,
+            "n": 75,
+            "max": 6
+          },
+          "FireAnimationFrame": {
+            "ms": 66,
+            "n": 43,
+            "max": 5
+          },
+          "ParseHTML": {
+            "ms": 4,
+            "n": 160,
+            "max": 0
+          },
+          "Layout": {
+            "ms": 27,
+            "n": 40,
+            "max": 4
+          },
+          "Paint": {
+            "ms": 24,
+            "n": 456,
+            "max": 1
+          },
+          "TimerFire": {
+            "ms": 2,
+            "n": 23,
+            "max": 0
+          }
+        }
+      }
+    }
+  },
+  "dossier": {
+    "date": "2026-12-10T00:05:08.324Z",
+    "note": "JS sampling profile (200 us), desktop 1440x900 unthrottled; self time; (program)/(idle)/(garbage collector) are V8 pseudo-frames; rendering work (style/layout/paint) is not in JS samples and shows up as (program).",
+    "ask": {
+      "totalMs": 2238,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 1561,
+          "pct": 69.8
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 633,
+          "pct": 28.3
+        },
+        {
+          "fn": "elementsFromPoint :0",
+          "ms": 14,
+          "pct": 0.6
+        },
+        {
+          "fn": "(garbage collector) :0",
+          "ms": 10,
+          "pct": 0.4
+        },
+        {
+          "fn": "(anon) :1",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "query :5867",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "evaluate :364",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "(anon) :2",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "isTypedArray :65",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "querySelectorAll :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "requestAnimationFrame :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "previewNode :8044",
+          "ms": 1,
+          "pct": 0
+        }
+      ],
+      "mainThread": {
+        "tasks": 1089,
+        "longTasksOver50ms": 0,
+        "byEvent": {
+          "EvaluateScript": {
+            "ms": 15,
+            "n": 4,
+            "max": 7
+          },
+          "PrePaint": {
+            "ms": 46,
+            "n": 170,
+            "max": 12
+          },
+          "IntersectionObserverController::computeIntersections": {
+            "ms": 2,
+            "n": 248,
+            "max": 0
+          },
+          "Paint": {
+            "ms": 284,
+            "n": 620,
+            "max": 8
+          },
+          "Layerize": {
+            "ms": 31,
+            "n": 124,
+            "max": 1
+          },
+          "HitTest": {
+            "ms": 5,
+            "n": 41,
+            "max": 0
+          },
+          "EventDispatch": {
+            "ms": 75,
+            "n": 439,
+            "max": 13
+          },
+          "FireAnimationFrame": {
+            "ms": 3,
+            "n": 18,
+            "max": 1
+          },
+          "FunctionCall": {
+            "ms": 29,
+            "n": 232,
+            "max": 13
+          },
+          "UpdateLayoutTree": {
+            "ms": 70,
+            "n": 248,
+            "max": 4
+          },
+          "Layout": {
+            "ms": 101,
+            "n": 107,
+            "max": 19
+          },
+          "ParseHTML": {
+            "ms": 1,
+            "n": 20,
+            "max": 0
+          },
+          "MinorGC": {
+            "ms": 2,
+            "n": 1,
+            "max": 2
+          },
+          "V8.GC_SCAVENGER": {
+            "ms": 1,
+            "n": 1,
+            "max": 1
+          },
+          "TimerFire": {
+            "ms": 9,
+            "n": 35,
+            "max": 1
+          },
+          "MajorGC": {
+            "ms": 5,
+            "n": 1,
+            "max": 5
+          }
+        }
+      }
+    },
+    "interact": {
+      "totalMs": 1788,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 1474,
+          "pct": 82.4
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 300,
+          "pct": 16.8
+        },
+        {
+          "fn": "(anon) :0",
+          "ms": 3,
+          "pct": 0.2
+        },
+        {
+          "fn": "query :5867",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "querySelectorAll :0",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "serialize :203",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "elementsFromPoint :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "api.buildPlan ey-engine.js:576",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "requestAnimationFrame :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "api.parse ey-engine.js:185",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "previewNode :8044",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "render dossier-home.js:82",
+          "ms": 1,
+          "pct": 0
+        }
+      ],
+      "mainThread": {
+        "tasks": 653,
+        "longTasksOver50ms": 0,
+        "byEvent": {
+          "FireAnimationFrame": {
+            "ms": 3,
+            "n": 16,
+            "max": 1
+          },
+          "FunctionCall": {
+            "ms": 10,
+            "n": 76,
+            "max": 3
+          },
+          "PrePaint": {
+            "ms": 21,
+            "n": 134,
+            "max": 4
+          },
+          "IntersectionObserverController::computeIntersections": {
+            "ms": 2,
+            "n": 186,
+            "max": 0
+          },
+          "Layerize": {
+            "ms": 18,
+            "n": 93,
+            "max": 1
+          },
+          "EventDispatch": {
+            "ms": 21,
+            "n": 117,
+            "max": 3
+          },
+          "HitTest": {
+            "ms": 4,
+            "n": 37,
+            "max": 0
+          },
+          "UpdateLayoutTree": {
+            "ms": 27,
+            "n": 136,
+            "max": 2
+          },
+          "Paint": {
+            "ms": 173,
+            "n": 251,
+            "max": 10
+          },
+          "Layout": {
+            "ms": 56,
+            "n": 30,
+            "max": 15
+          },
+          "ParseHTML": {
+            "ms": 1,
+            "n": 16,
+            "max": 0
+          },
+          "TimerFire": {
+            "ms": 4,
+            "n": 27,
+            "max": 1
+          }
+        }
+      }
+    }
+  },
+  "guide": {
+    "date": "2026-12-10T00:05:17.371Z",
+    "note": "JS sampling profile (200 us), desktop 1440x900 unthrottled; self time; (program)/(idle)/(garbage collector) are V8 pseudo-frames; rendering work (style/layout/paint) is not in JS samples and shows up as (program).",
+    "ask": {
+      "totalMs": 963,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 688,
+          "pct": 71.5
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 232,
+          "pct": 24.1
+        },
+        {
+          "fn": "G.fmtDate site.js:44",
+          "ms": 19,
+          "pct": 2
+        },
+        {
+          "fn": "render journey.js:212",
+          "ms": 6,
+          "pct": 0.6
+        },
+        {
+          "fn": "query :5867",
+          "ms": 4,
+          "pct": 0.4
+        },
+        {
+          "fn": "InjectedScript :7020",
+          "ms": 2,
+          "pct": 0.3
+        },
+        {
+          "fn": "(anon) :5686",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "_createAttributeEngine :7299",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "previewNode :8044",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "(anon) :1",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "(garbage collector) :0",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "(anon) :5652",
+          "ms": 1,
+          "pct": 0.1
+        }
+      ],
+      "mainThread": {
+        "tasks": 2384,
+        "longTasksOver50ms": 1,
+        "byEvent": {
+          "EvaluateScript": {
+            "ms": 98,
+            "n": 18,
+            "max": 25
+          },
+          "PrePaint": {
+            "ms": 31,
+            "n": 196,
+            "max": 3
+          },
+          "IntersectionObserverController::computeIntersections": {
+            "ms": 0,
+            "n": 170,
+            "max": 0
+          },
+          "Paint": {
+            "ms": 55,
+            "n": 131,
+            "max": 4
+          },
+          "Layerize": {
+            "ms": 9,
+            "n": 93,
+            "max": 1
+          },
+          "HitTest": {
+            "ms": 4,
+            "n": 69,
+            "max": 0
+          },
+          "FireAnimationFrame": {
+            "ms": 11,
+            "n": 36,
+            "max": 1
+          },
+          "FunctionCall": {
+            "ms": 63,
+            "n": 241,
+            "max": 23
+          },
+          "EventDispatch": {
+            "ms": 160,
+            "n": 636,
+            "max": 23
+          },
+          "UpdateLayoutTree": {
+            "ms": 62,
+            "n": 282,
+            "max": 14
+          },
+          "Layout": {
+            "ms": 251,
+            "n": 115,
+            "max": 67
+          },
+          "ParseHTML": {
+            "ms": 10,
+            "n": 31,
+            "max": 3
+          },
+          "MinorGC": {
+            "ms": 2,
+            "n": 2,
+            "max": 1
+          },
+          "V8.GC_SCAVENGER": {
+            "ms": 1,
+            "n": 2,
+            "max": 1
+          },
+          "MajorGC": {
+            "ms": 4,
+            "n": 1,
+            "max": 4
+          },
+          "TimerFire": {
+            "ms": 0,
+            "n": 4,
+            "max": 0
+          }
+        }
+      }
+    },
+    "interact": {
+      "totalMs": 726,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 608,
+          "pct": 83.8
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 63,
+          "pct": 8.6
+        },
+        {
+          "fn": "(anon) :1",
+          "ms": 22,
+          "pct": 3
+        },
+        {
+          "fn": "focus :0",
+          "ms": 17,
+          "pct": 2.3
+        },
+        {
+          "fn": "(garbage collector) :0",
+          "ms": 6,
+          "pct": 0.8
+        },
+        {
+          "fn": "query :5867",
+          "ms": 2,
+          "pct": 0.3
+        },
+        {
+          "fn": "render journey.js:212",
+          "ms": 2,
+          "pct": 0.2
+        },
+        {
+          "fn": "previewNode :8044",
+          "ms": 1,
+          "pct": 0.2
+        },
+        {
+          "fn": "_cached :5648",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "dispatchEvent :0",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "isThenable :400",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "(anon) :0",
+          "ms": 1,
+          "pct": 0.1
+        }
+      ],
+      "mainThread": {
+        "tasks": 363,
+        "longTasksOver50ms": 0,
+        "byEvent": {
+          "FireAnimationFrame": {
+            "ms": 0,
+            "n": 2,
+            "max": 0
+          },
+          "FunctionCall": {
+            "ms": 21,
+            "n": 5,
+            "max": 20
+          },
+          "PrePaint": {
+            "ms": 6,
+            "n": 32,
+            "max": 3
+          },
+          "Layerize": {
+            "ms": 1,
+            "n": 13,
+            "max": 0
+          },
+          "HitTest": {
+            "ms": 0,
+            "n": 1,
+            "max": 0
+          },
+          "EventDispatch": {
+            "ms": 21,
+            "n": 44,
+            "max": 20
+          },
+          "ParseHTML": {
+            "ms": 1,
+            "n": 2,
+            "max": 1
+          },
+          "UpdateLayoutTree": {
+            "ms": 7,
+            "n": 14,
+            "max": 4
+          },
+          "Layout": {
+            "ms": 43,
+            "n": 3,
+            "max": 18
+          },
+          "Paint": {
+            "ms": 13,
+            "n": 27,
+            "max": 3
+          },
+          "MajorGC": {
+            "ms": 4,
+            "n": 1,
+            "max": 4
+          },
+          "TimerFire": {
+            "ms": 0,
+            "n": 1,
+            "max": 0
+          }
+        }
+      }
+    }
+  },
+  "route": {
+    "date": "2026-12-10T00:05:27.330Z",
+    "note": "JS sampling profile (200 us), desktop 1440x900 unthrottled; self time; (program)/(idle)/(garbage collector) are V8 pseudo-frames; rendering work (style/layout/paint) is not in JS samples and shows up as (program).",
+    "ask": {
+      "totalMs": 1657,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 1267,
+          "pct": 76.5
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 282,
+          "pct": 17
+        },
+        {
+          "fn": "get scrollHeight :0",
+          "ms": 73,
+          "pct": 4.4
+        },
+        {
+          "fn": "evaluate :364",
+          "ms": 3,
+          "pct": 0.2
+        },
+        {
+          "fn": "query :5867",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "(garbage collector) :0",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "previewNode :8044",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "api.parse ey-engine.js:185",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "querySelector :0",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "(anon) :5686",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "(anon) :2",
+          "ms": 1,
+          "pct": 0.1
+        },
+        {
+          "fn": "InjectedScript :7020",
+          "ms": 1,
+          "pct": 0.1
+        }
+      ],
+      "mainThread": {
+        "tasks": 742,
+        "longTasksOver50ms": 1,
+        "byEvent": {
+          "EvaluateScript": {
+            "ms": 18,
+            "n": 4,
+            "max": 9
+          },
+          "PrePaint": {
+            "ms": 16,
+            "n": 108,
+            "max": 4
+          },
+          "Paint": {
+            "ms": 35,
+            "n": 100,
+            "max": 3
+          },
+          "Layerize": {
+            "ms": 9,
+            "n": 71,
+            "max": 0
+          },
+          "HitTest": {
+            "ms": 3,
+            "n": 36,
+            "max": 0
+          },
+          "EventDispatch": {
+            "ms": 313,
+            "n": 442,
+            "max": 75
+          },
+          "FireAnimationFrame": {
+            "ms": 10,
+            "n": 35,
+            "max": 2
+          },
+          "FunctionCall": {
+            "ms": 119,
+            "n": 175,
+            "max": 75
+          },
+          "UpdateLayoutTree": {
+            "ms": 35,
+            "n": 331,
+            "max": 2
+          },
+          "Layout": {
+            "ms": 124,
+            "n": 281,
+            "max": 48
+          },
+          "ParseHTML": {
+            "ms": 1,
+            "n": 8,
+            "max": 1
+          },
+          "TimerFire": {
+            "ms": 0,
+            "n": 3,
+            "max": 0
+          }
+        }
+      }
+    },
+    "interact": {
+      "totalMs": 4396,
+      "top": [
+        {
+          "fn": "(idle) :0",
+          "ms": 4126,
+          "pct": 93.9
+        },
+        {
+          "fn": "(program) :0",
+          "ms": 229,
+          "pct": 5.2
+        },
+        {
+          "fn": "refocusChip route.js:982",
+          "ms": 12,
+          "pct": 0.3
+        },
+        {
+          "fn": "renderRoute route.js:499",
+          "ms": 8,
+          "pct": 0.2
+        },
+        {
+          "fn": "getBoundingClientRect :0",
+          "ms": 5,
+          "pct": 0.1
+        },
+        {
+          "fn": "querySelectorAll :0",
+          "ms": 3,
+          "pct": 0.1
+        },
+        {
+          "fn": "previewNode :8044",
+          "ms": 2,
+          "pct": 0.1
+        },
+        {
+          "fn": "requestAnimationFrame :0",
+          "ms": 2,
+          "pct": 0
+        },
+        {
+          "fn": "(garbage collector) :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "elementsFromPoint :0",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "_cached :5648",
+          "ms": 1,
+          "pct": 0
+        },
+        {
+          "fn": "(anon) :0",
+          "ms": 1,
+          "pct": 0
+        }
+      ],
+      "mainThread": {
+        "tasks": 999,
+        "longTasksOver50ms": 0,
+        "byEvent": {
+          "PrePaint": {
+            "ms": 52,
+            "n": 250,
+            "max": 39
+          },
+          "Layerize": {
+            "ms": 6,
+            "n": 219,
+            "max": 0
+          },
+          "HitTest": {
+            "ms": 2,
+            "n": 30,
+            "max": 0
+          },
+          "EventDispatch": {
+            "ms": 30,
+            "n": 59,
+            "max": 21
+          },
+          "MinorGC": {
+            "ms": 1,
+            "n": 1,
+            "max": 1
+          },
+          "V8.GC_SCAVENGER": {
+            "ms": 1,
+            "n": 1,
+            "max": 1
+          },
+          "MajorGC": {
+            "ms": 2,
+            "n": 1,
+            "max": 2
+          },
+          "FireAnimationFrame": {
+            "ms": 37,
+            "n": 208,
+            "max": 0
+          },
+          "FunctionCall": {
+            "ms": 61,
+            "n": 241,
+            "max": 21
+          },
+          "UpdateLayoutTree": {
+            "ms": 25,
+            "n": 233,
+            "max": 4
+          },
+          "Layout": {
+            "ms": 38,
+            "n": 12,
+            "max": 23
+          },
+          "ParseHTML": {
+            "ms": 1,
+            "n": 10,
+            "max": 0
+          },
+          "Paint": {
+            "ms": 31,
+            "n": 70,
+            "max": 4
+          },
+          "TimerFire": {
+            "ms": 1,
+            "n": 6,
+            "max": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1419 @@
+{
+  "slug": "route",
+  "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+  "date": "2026-12-09T22:55:03.309Z",
+  "env": "headless Chromium via Playwright, Windows 11 laptop (i7-11370H, 8 logical cores), shared with parallel review jobs",
+  "axeVersion": "4.14.1",
+  "meta": {
+    "title": "호주 유학 경로 플래너 · EduYoung (데모)",
+    "lang": "ko",
+    "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content",
+    "h1": [
+      "호주 유학 경로 플래너"
+    ],
+    "landmarks": {
+      "main": 1,
+      "nav": 2
+    },
+    "skipLink": "질문 입력으로 바로 가기"
+  },
+  "motionDesktop": {
+    "runningAnimations": 0,
+    "infinite": 0,
+    "list": [],
+    "styleMutations": 0,
+    "mutatedTargets": [],
+    "canvases": 0,
+    "smoothScroll": "auto"
+  },
+  "visibleTextDesktop": 640,
+  "axeHome": {
+    "version": "4.14.1",
+    "violations": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "tags": [
+          "wcag21a",
+          "wcag253"
+        ],
+        "count": 4,
+        "targets": [
+          "button[data-key=\"city\"]",
+          "button[data-key=\"field\"]",
+          "button[data-key=\"start\"]",
+          "button[data-key=\"english\"]"
+        ],
+        "sample": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 19,
+        "targets": [
+          ".views__tab[data-view-tab=\"route\"][aria-current=\"page\"] > .views__n",
+          ".slip__brand",
+          ".slip__no",
+          ".slip__fit"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+      }
+    ]
+  },
+  "tabWalk": [
+    {
+      "tag": "a",
+      "path": "a.skip",
+      "role": "",
+      "name": "질문 입력으로 바로 가기",
+      "tabindex": null,
+      "rect": [
+        8,
+        8,
+        165,
+        40
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 1
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > a.bar__brand",
+      "role": "",
+      "name": "EduYoung 경로 플래너 처음 화면",
+      "tabindex": null,
+      "rect": [
+        20,
+        16,
+        116,
+        24
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 2
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > nav.views > a.views__tab",
+      "role": "",
+      "name": "1 경로표",
+      "tabindex": null,
+      "rect": [
+        520,
+        0,
+        60,
+        55
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 3
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > nav.views > a.views__tab",
+      "role": "",
+      "name": "2 상담 요청",
+      "tabindex": null,
+      "rect": [
+        601,
+        0,
+        76,
+        55
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 4
+    },
+    {
+      "tag": "button",
+      "path": "header.bar > div.bar__actions > button.btn",
+      "role": "",
+      "name": "처음부터",
+      "tabindex": null,
+      "rect": [
+        1010,
+        10,
+        102,
+        36
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 5
+    },
+    {
+      "tag": "button",
+      "path": "header.bar > div.bar__actions > button.btn",
+      "role": "",
+      "name": "저장·인쇄",
+      "tabindex": null,
+      "rect": [
+        1117,
+        10,
+        106,
+        36
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 6
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > div.bar__actions > a.btn",
+      "role": "",
+      "name": "상담사와 직접 상담 신청",
+      "tabindex": null,
+      "rect": [
+        1235,
+        10,
+        185,
+        36
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 7
+    },
+    {
+      "tag": "button",
+      "path": "li.msg > div.starters > button.starter",
+      "role": "",
+      "name": "회계 · 멜버른 · 3월",
+      "tabindex": null,
+      "rect": [
+        20,
+        292,
+        379,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 8
+    },
+    {
+      "tag": "button",
+      "path": "li.msg > div.starters > button.starter",
+      "role": "",
+      "name": "중2 자녀 · 골드코스트",
+      "tabindex": null,
+      "rect": [
+        20,
+        342,
+        379,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 9
+    },
+    {
+      "tag": "button",
+      "path": "li.msg > div.starters > button.starter",
+      "role": "",
+      "name": "간호 · 브리즈번 · IELTS 6.0",
+      "tabindex": null,
+      "rect": [
+        20,
+        392,
+        379,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 10
+    },
+    {
+      "tag": "textarea",
+      "path": "form#composer > div.composer__box > textarea#composer-input",
+      "role": "",
+      "name": "상황이나 질문 입력",
+      "tabindex": null,
+      "rect": [
+        35,
+        787,
+        309,
+        64
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "",
+      "shadow": "",
+      "indicator": false,
+      "focusVisible": true,
+      "i": 11
+    },
+    {
+      "tag": "button",
+      "path": "form#composer > div.composer__box > button.composer__send",
+      "role": "",
+      "name": "보내기",
+      "tabindex": null,
+      "rect": [
+        352,
+        812,
+        40,
+        40
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 12
+    },
+    {
+      "tag": "button",
+      "path": "ul#chips > li > button.chip",
+      "role": "",
+      "name": "도시: 아직 모름, 눌러서 정하기",
+      "tabindex": null,
+      "rect": [
+        452,
+        93,
+        107,
+        34
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 13
+    },
+    {
+      "tag": "button",
+      "path": "ul#chips > li > button.chip",
+      "role": "",
+      "name": "분야: 아직 모름, 눌러서 정하기",
+      "tabindex": null,
+      "rect": [
+        565,
+        93,
+        107,
+        34
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 14
+    },
+    {
+      "tag": "button",
+      "path": "ul#chips > li > button.chip",
+      "role": "",
+      "name": "시작: 아직 모름, 눌러서 정하기",
+      "tabindex": null,
+      "rect": [
+        678,
+        93,
+        107,
+        34
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 15
+    },
+    {
+      "tag": "button",
+      "path": "ul#chips > li > button.chip",
+      "role": "",
+      "name": "영어: 아직 모름, 눌러서 정하기",
+      "tabindex": null,
+      "rect": [
+        791,
+        93,
+        107,
+        34
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 16
+    },
+    {
+      "tag": "body",
+      "i": 17
+    },
+    {
+      "tag": "a",
+      "path": "a.skip",
+      "role": "",
+      "name": "질문 입력으로 바로 가기",
+      "tabindex": null,
+      "rect": [
+        8,
+        8,
+        165,
+        40
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 18
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > a.bar__brand",
+      "role": "",
+      "name": "EduYoung 경로 플래너 처음 화면",
+      "tabindex": null,
+      "rect": [
+        20,
+        16,
+        116,
+        24
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 19
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > nav.views > a.views__tab",
+      "role": "",
+      "name": "1 경로표",
+      "tabindex": null,
+      "rect": [
+        520,
+        0,
+        60,
+        55
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 20
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > nav.views > a.views__tab",
+      "role": "",
+      "name": "2 상담 요청",
+      "tabindex": null,
+      "rect": [
+        601,
+        0,
+        76,
+        55
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 21
+    },
+    {
+      "tag": "button",
+      "path": "header.bar > div.bar__actions > button.btn",
+      "role": "",
+      "name": "처음부터",
+      "tabindex": null,
+      "rect": [
+        1010,
+        10,
+        102,
+        36
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 22
+    },
+    {
+      "tag": "button",
+      "path": "header.bar > div.bar__actions > button.btn",
+      "role": "",
+      "name": "저장·인쇄",
+      "tabindex": null,
+      "rect": [
+        1117,
+        10,
+        106,
+        36
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 23
+    },
+    {
+      "tag": "a",
+      "path": "header.bar > div.bar__actions > a.btn",
+      "role": "",
+      "name": "상담사와 직접 상담 신청",
+      "tabindex": null,
+      "rect": [
+        1235,
+        10,
+        185,
+        36
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 24
+    },
+    {
+      "tag": "button",
+      "path": "li.msg > div.starters > button.starter",
+      "role": "",
+      "name": "회계 · 멜버른 · 3월",
+      "tabindex": null,
+      "rect": [
+        20,
+        292,
+        379,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 25
+    },
+    {
+      "tag": "button",
+      "path": "li.msg > div.starters > button.starter",
+      "role": "",
+      "name": "중2 자녀 · 골드코스트",
+      "tabindex": null,
+      "rect": [
+        20,
+        342,
+        379,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 26
+    },
+    {
+      "tag": "button",
+      "path": "li.msg > div.starters > button.starter",
+      "role": "",
+      "name": "간호 · 브리즈번 · IELTS 6.0",
+      "tabindex": null,
+      "rect": [
+        20,
+        392,
+        379,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 27
+    },
+    {
+      "tag": "textarea",
+      "path": "form#composer > div.composer__box > textarea#composer-input",
+      "role": "",
+      "name": "상황이나 질문 입력",
+      "tabindex": null,
+      "rect": [
+        35,
+        787,
+        309,
+        64
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "",
+      "shadow": "",
+      "indicator": false,
+      "focusVisible": true,
+      "i": 28
+    },
+    {
+      "tag": "button",
+      "path": "form#composer > div.composer__box > button.composer__send",
+      "role": "",
+      "name": "보내기",
+      "tabindex": null,
+      "rect": [
+        352,
+        812,
+        40,
+        40
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 29
+    },
+    {
+      "tag": "button",
+      "path": "ul#chips > li > button.chip",
+      "role": "",
+      "name": "도시: 아직 모름, 눌러서 정하기",
+      "tabindex": null,
+      "rect": [
+        452,
+        93,
+        107,
+        34
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(46, 71, 209)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 30
+    }
+  ],
+  "motionReducedDesktop": {
+    "runningAnimations": 0,
+    "infinite": 0,
+    "list": [],
+    "styleMutations": 0,
+    "mutatedTargets": [],
+    "canvases": 0,
+    "smoothScroll": "auto"
+  },
+  "visibleTextReducedDesktop": 640,
+  "motionReducedMobile": {
+    "runningAnimations": 0,
+    "infinite": 0,
+    "list": [],
+    "styleMutations": 0,
+    "mutatedTargets": [],
+    "canvases": 0,
+    "smoothScroll": "auto"
+  },
+  "visibleTextReducedMobile": 289,
+  "reflow360": {
+    "viewport": 360,
+    "scrollWidth": 360,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0
+  },
+  "zoom200": {
+    "viewport": 720,
+    "scrollWidth": 720,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0,
+    "visibleText": 278,
+    "tab": [
+      {
+        "i": 1,
+        "path": "a.skip",
+        "name": "질문 입력으로 바로 가기",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 2,
+        "path": "header.bar > a.bar__brand",
+        "name": "EduYoung 경로 플래너 처음 화면",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 3,
+        "path": "header.bar > div.bar__actions > button.btn",
+        "name": "처음부터",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 4,
+        "path": "header.bar > div.bar__actions > button.btn",
+        "name": "저장·인쇄",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 5,
+        "path": "header.bar > div.bar__actions > a.btn",
+        "name": "상담 신청",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 6,
+        "path": "a#sumbar",
+        "name": "경로표 아직 비어 있어요 · 연락처 없이 저장할 수 있어요 , 눌러서 경로표 보기",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 7,
+        "path": "li.msg > div.starters > button.starter",
+        "name": "회계 · 멜버른 · 3월",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 8,
+        "path": "li.msg > div.starters > button.starter",
+        "name": "중2 자녀 · 골드코스트",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 9,
+        "path": "li.msg > div.starters > button.starter",
+        "name": "간호 · 브리즈번 · IELTS 6.0",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 10,
+        "path": "form#composer > div.composer__box > textarea#composer-input",
+        "name": "상황이나 질문 입력",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 11,
+        "path": "form#composer > div.composer__box > button.composer__send",
+        "name": "보내기",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 12,
+        "path": "nav#tabs > a.tabs__tab",
+        "name": "대화",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 13,
+        "path": "nav#tabs > a.tabs__tab",
+        "name": "경로",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 14,
+        "path": "nav#tabs > a.tabs__tab",
+        "name": "상담",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 15
+      }
+    ]
+  },
+  "textSpacing1440": {
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0
+  },
+  "textSpacing390": {
+    "viewport": 390,
+    "scrollWidth": 390,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0
+  },
+  "mobileGestures": {
+    "reflow390": {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "horizontalScroll": false,
+      "offenders": [],
+      "offenderCount": 0,
+      "clipped": [],
+      "clippedCount": 0
+    },
+    "before": {
+      "x": 0,
+      "y": 0,
+      "vv": 1,
+      "inner": []
+    },
+    "afterVerticalSwipe": {
+      "x": 0,
+      "y": 0,
+      "vv": 1,
+      "inner": []
+    },
+    "afterHorizontalSwipe": {
+      "x": 0,
+      "y": 0,
+      "vv": 1,
+      "inner": []
+    },
+    "afterSwipeBack": {
+      "x": 0,
+      "y": 0,
+      "vv": 1,
+      "inner": []
+    },
+    "afterDoubleTap": {
+      "x": 0,
+      "y": 0,
+      "vv": 1,
+      "inner": [
+        {
+          "el": "ol#log",
+          "left": 0,
+          "top": 42
+        }
+      ]
+    },
+    "touchAction": [],
+    "targets": {
+      "checked": 18,
+      "under24": 2,
+      "examples": [
+        {
+          "el": "a.bar__brand",
+          "name": "EduYoung 경로 플래너 처음 화면",
+          "w": 92,
+          "h": 19
+        },
+        {
+          "el": "button.link",
+          "name": "처음부터",
+          "w": 45,
+          "h": 21
+        }
+      ]
+    }
+  },
+  "perf": {
+    "unthrottledDesktop": [
+      {
+        "run": 1,
+        "loadWallMs": 5868,
+        "fcp": 3128,
+        "lcp": {
+          "t": 3536,
+          "size": 23596,
+          "el": "p.msg__text",
+          "url": ""
+        },
+        "cls": 0.0207,
+        "shifts": [
+          {
+            "t": 3490,
+            "v": 0.0147
+          },
+          {
+            "t": 5805,
+            "v": 0.0045
+          },
+          {
+            "t": 6060,
+            "v": 0.0014
+          }
+        ],
+        "longtasks": [
+          {
+            "t": 2218,
+            "d": 872
+          },
+          {
+            "t": 3122,
+            "d": 105
+          },
+          {
+            "t": 3227,
+            "d": 285
+          },
+          {
+            "t": 5417,
+            "d": 434
+          },
+          {
+            "t": 5864,
+            "d": 192
+          }
+        ],
+        "dcl": 3519,
+        "load": 5865,
+        "resourceCount": 6,
+        "framesFirstSeconds": {
+          "frames": 346,
+          "ms": 7816,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 866.6,
+          "over33": 5,
+          "over50": 5,
+          "estMissedFrames": 123
+        },
+        "longTaskTotalMs": 1888,
+        "longTaskCount": 5,
+        "net": {
+          "requests": 22,
+          "totalBytes": 440414,
+          "byType": {
+            "Document": 3653,
+            "Stylesheet": 21308,
+            "Image": 1396,
+            "Script": 48428,
+            "Font": 365629
+          },
+          "jsBytes": 48428,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1396
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29775
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18653
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "run": 2,
+        "loadWallMs": 4419,
+        "fcp": 3276,
+        "lcp": {
+          "t": 3728,
+          "size": 23596,
+          "el": "p.msg__text",
+          "url": ""
+        },
+        "cls": 0.0188,
+        "shifts": [
+          {
+            "t": 3674,
+            "v": 0.0147
+          },
+          {
+            "t": 3834,
+            "v": 0.0009
+          },
+          {
+            "t": 4252,
+            "v": 0.0018
+          },
+          {
+            "t": 4301,
+            "v": 0.0014
+          },
+          {
+            "t": 4439,
+            "v": 0
+          }
+        ],
+        "longtasks": [
+          {
+            "t": 2848,
+            "d": 175
+          },
+          {
+            "t": 3025,
+            "d": 219
+          },
+          {
+            "t": 3244,
+            "d": 432
+          },
+          {
+            "t": 3725,
+            "d": 111
+          },
+          {
+            "t": 3867,
+            "d": 388
+          }
+        ],
+        "dcl": 3697,
+        "load": 4414,
+        "resourceCount": 6,
+        "framesFirstSeconds": {
+          "frames": 246,
+          "ms": 5583,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 666.7,
+          "over33": 5,
+          "over50": 5,
+          "estMissedFrames": 89
+        },
+        "longTaskTotalMs": 1325,
+        "longTaskCount": 5,
+        "net": {
+          "requests": 22,
+          "totalBytes": 440039,
+          "byType": {
+            "Document": 3652,
+            "Stylesheet": 21263,
+            "Script": 48294,
+            "Image": 1533,
+            "Font": 365297
+          },
+          "jsBytes": 48294,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1533
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29644
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18650
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "run": 3,
+        "loadWallMs": 4240,
+        "fcp": 3560,
+        "lcp": {
+          "t": 3560,
+          "size": 23596,
+          "el": "p.msg__text",
+          "url": ""
+        },
+        "cls": 0.006,
+        "shifts": [
+          {
+            "t": 4206,
+            "v": 0.0045
+          },
+          {
+            "t": 4820,
+            "v": 0.0015
+          }
+        ],
+        "longtasks": [
+          {
+            "t": 2015,
+            "d": 1041
+          },
+          {
+            "t": 3059,
+            "d": 337
+          },
+          {
+            "t": 3856,
+            "d": 363
+          },
+          {
+            "t": 4228,
+            "d": 587
+          }
+        ],
+        "dcl": 3403,
+        "load": 4229,
+        "resourceCount": 6,
+        "framesFirstSeconds": {
+          "frames": 221,
+          "ms": 6250,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 1366.6,
+          "over33": 4,
+          "over50": 4,
+          "estMissedFrames": 154
+        },
+        "longTaskTotalMs": 2328,
+        "longTaskCount": 4,
+        "net": {
+          "requests": 22,
+          "totalBytes": 440039,
+          "byType": {
+            "Document": 3652,
+            "Stylesheet": 21283,
+            "Image": 1522,
+            "Script": 48283,
+            "Font": 365299
+          },
+          "jsBytes": 48283,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1522
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29652
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18631
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      }
+    ],
+    "constrainedMobile": [
+      {
+        "run": 1,
+        "loadWallMs": 5410,
+        "fcp": 3588,
+        "lcp": {
+          "t": 3776,
+          "size": 23943,
+          "el": "p.msg__text",
+          "url": ""
+        },
+        "cls": 0.0002,
+        "shifts": [
+          {
+            "t": 4420,
+            "v": 0.0002
+          },
+          {
+            "t": 5467,
+            "v": 0
+          }
+        ],
+        "longtasks": [
+          {
+            "t": 2966,
+            "d": 58
+          },
+          {
+            "t": 3024,
+            "d": 545
+          },
+          {
+            "t": 3571,
+            "d": 138
+          },
+          {
+            "t": 4423,
+            "d": 113
+          },
+          {
+            "t": 4744,
+            "d": 231
+          },
+          {
+            "t": 4992,
+            "d": 95
+          },
+          {
+            "t": 5101,
+            "d": 92
+          },
+          {
+            "t": 5300,
+            "d": 56
+          },
+          {
+            "t": 5391,
+            "d": 74
+          },
+          {
+            "t": 6905,
+            "d": 63
+          },
+          {
+            "t": 9447,
+            "d": 248
+          },
+          {
+            "t": 9799,
+            "d": 98
+          },
+          {
+            "t": 10756,
+            "d": 63
+          }
+        ],
+        "dcl": 3717,
+        "load": 5391,
+        "resourceCount": 6,
+        "framesFirstSeconds": {
+          "frames": 279,
+          "ms": 9483,
+          "p50": 16.7,
+          "p95": 116.7,
+          "max": 583.3,
+          "over33": 32,
+          "over50": 31,
+          "estMissedFrames": 290
+        },
+        "longTaskTotalMs": 1874,
+        "longTaskCount": 13,
+        "net": {
+          "requests": 18,
+          "totalBytes": 336512,
+          "byType": {
+            "Document": 3653,
+            "Stylesheet": 21167,
+            "Image": 1508,
+            "Script": 48323,
+            "Font": 261861
+          },
+          "jsBytes": 48323,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1508
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29651
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18672
+            }
+          ],
+          "hosts": [
+            "fonts.googleapis.com",
+            "cdn.jsdelivr.net",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "run": 2,
+        "loadWallMs": 6544,
+        "fcp": 4156,
+        "lcp": {
+          "t": 4692,
+          "size": 23943,
+          "el": "p.msg__text",
+          "url": ""
+        },
+        "cls": 0.0005,
+        "shifts": [
+          {
+            "t": 6955,
+            "v": 0.0005
+          }
+        ],
+        "longtasks": [
+          {
+            "t": 2822,
+            "d": 61
+          },
+          {
+            "t": 2885,
+            "d": 66
+          },
+          {
+            "t": 3608,
+            "d": 512
+          },
+          {
+            "t": 4123,
+            "d": 545
+          },
+          {
+            "t": 6389,
+            "d": 105
+          },
+          {
+            "t": 6525,
+            "d": 427
+          }
+        ],
+        "dcl": 4681,
+        "load": 6526,
+        "resourceCount": 6,
+        "framesFirstSeconds": {
+          "frames": 343,
+          "ms": 9966,
+          "p50": 16.7,
+          "p95": 66.7,
+          "max": 933.3,
+          "over33": 24,
+          "over50": 20,
+          "estMissedFrames": 255
+        },
+        "longTaskTotalMs": 1716,
+        "longTaskCount": 6,
+        "net": {
+          "requests": 18,
+          "totalBytes": 336564,
+          "byType": {
+            "Document": 3653,
+            "Stylesheet": 21237,
+            "Image": 1479,
+            "Script": 48281,
+            "Font": 261914
+          },
+          "jsBytes": 48281,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1479
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29681
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18600
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      }
+    ]
+  },
+  "perfSummary": {
+    "unthrottledDesktop": {
+      "fcp": 3276,
+      "lcp": 3560,
+      "lcpEl": "p.msg__text",
+      "cls": 0.0207,
+      "longTaskTotalMs": 1888,
+      "longTaskMax": 1041,
+      "totalBytes": 440414,
+      "jsBytes": 48428,
+      "requests": 22,
+      "missedFramesFirstSeconds": 123
+    },
+    "constrainedMobile": {
+      "fcp": 3872,
+      "lcp": 4234,
+      "lcpEl": "p.msg__text",
+      "cls": 0.0005,
+      "longTaskTotalMs": 1795,
+      "longTaskMax": 545,
+      "totalBytes": 336512,
+      "jsBytes": 48323,
+      "requests": 18,
+      "missedFramesFirstSeconds": 273
+    }
+  }
+}

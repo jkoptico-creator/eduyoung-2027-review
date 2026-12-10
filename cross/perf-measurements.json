@@ -1,0 +1,2533 @@
+{
+  "generated": "2026-12-10T00:18:59.932Z",
+  "label": "measured",
+  "environment": "Headless Chromium (Playwright 1.x bundled build) on a Windows 11 laptop, i7-11370H, 8 logical cores, shared with other review jobs (host CPU load recorded per run). Not field data; use for relative comparison and cause-finding only.",
+  "emulation": {
+    "desktop": "1440x900, DPR 1, no throttling, cache disabled",
+    "constrainedMobile": "Chromium device emulation 390x844, touch, mobile UA; CDP Emulation.setCPUThrottlingRate {rate:4}; CDP Network.emulateNetworkConditions {latency:562.5 ms, downloadThroughput:180000 B/s, uploadThroughput:84375 B/s} (= DevTools \"Fast 3G\" preset); cache disabled",
+    "windows": "load metrics read 4 s (desktop) / 7 s (constrained) after the load event; interaction metrics read from the start of each adapter step to 0.8 s after it resolved"
+  },
+  "metricsDefinitions": {
+    "lcp": "last largest-contentful-paint entry (PerformanceObserver, buffered)",
+    "cls": "sum of layout-shift values without recent input",
+    "longTasks": "PerformanceObserver longtask entries (>50 ms) in the window",
+    "missedFrames": "requestAnimationFrame deltas: sum of round(delta/16.67)-1 over the window (estimate of missed 60 Hz frames)",
+    "bytes": "CDP Network.loadingFinished encodedDataLength (transferred, compressed)"
+  },
+  "sites": {
+    "ahead": {
+      "load": {
+        "unthrottledDesktop": {
+          "runs": 3,
+          "ttfb": {
+            "median": 94,
+            "range": [
+              69,
+              356
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 556,
+            "range": [
+              460,
+              812
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 748,
+            "range": [
+              588,
+              1032
+            ],
+            "n": 3
+          },
+          "lcpElement": "span.span-n",
+          "clsMax": 0.1237,
+          "longTaskTotalMs": {
+            "median": 131,
+            "range": [
+              114,
+              302
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 114,
+            "range": [
+              71,
+              170
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 9,
+            "range": [
+              8,
+              19
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            26,
+            16,
+            37
+          ]
+        },
+        "constrainedMobile": {
+          "runs": 3,
+          "ttfb": {
+            "median": 610,
+            "range": [
+              606,
+              610
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 2040,
+            "range": [
+              1900,
+              2040
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 2040,
+            "range": [
+              1900,
+              2040
+            ],
+            "n": 3
+          },
+          "lcpElement": "p.human-line",
+          "clsMax": 0.0007,
+          "longTaskTotalMs": {
+            "median": 1229,
+            "range": [
+              1109,
+              1329
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 379,
+            "range": [
+              309,
+              396
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 68,
+            "range": [
+              63,
+              74
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            24,
+            34,
+            9
+          ]
+        },
+        "transfer": {
+          "desktop": {
+            "totalBytes": 429371,
+            "jsBytes": 74128,
+            "fontBytes": 325628,
+            "imageBytes": 3002,
+            "cssBytes": 22829,
+            "requests": 23
+          },
+          "mobile": {
+            "totalBytes": 377547,
+            "jsBytes": 73911,
+            "fontBytes": 273973,
+            "imageBytes": 3158,
+            "cssBytes": 22723,
+            "requests": 21
+          },
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1542
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1460
+            }
+          ]
+        }
+      },
+      "interactionConstrainedMobile": {
+        "runs": 2,
+        "ask": {
+          "longTaskTotalMs": {
+            "median": 1640,
+            "range": [
+              1432,
+              1848
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 554,
+            "range": [
+              542,
+              566
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 103.5,
+            "range": [
+              94,
+              113
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 950,
+            "range": [
+              883.4,
+              1016.6
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0.026,
+            "range": [
+              0.0252,
+              0.0259
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 4306,
+            "range": [
+              3984,
+              4628
+            ],
+            "n": 2
+          }
+        },
+        "interact": {
+          "longTaskTotalMs": {
+            "median": 31,
+            "range": [
+              0,
+              62
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 31,
+            "range": [
+              0,
+              62
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 3,
+            "range": [
+              1,
+              5
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 41.6,
+            "range": [
+              33.3,
+              49.9
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0.001,
+            "range": [
+              0.0009,
+              0.0009
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 1892.5,
+            "range": [
+              1868,
+              1917
+            ],
+            "n": 2
+          }
+        },
+        "askResult": "completed plan after 3 typed turns; 13 months; focused month index 7 (2027년 7월, 오늘부터 7개월 뒤: 시작 희망 달, 오리엔테이션·개강, 장면 1개)",
+        "interactResult": "rail touch drag: month index 7 -> 12 (2027년 12월, 오늘부터 12개월 뒤: 첫 학기가 끝나는 달, 확인 필요 1개)",
+        "errors": [],
+        "hostLoadPct": [
+          22,
+          37
+        ]
+      },
+      "traceUnthrottledDesktop": {
+        "ask": {
+          "tasks": 1653,
+          "longTasksOver50ms": 1,
+          "byEvent": {
+            "EvaluateScript": {
+              "ms": 26,
+              "n": 4,
+              "max": 13
+            },
+            "PrePaint": {
+              "ms": 46,
+              "n": 267,
+              "max": 5
+            },
+            "IntersectionObserverController::computeIntersections": {
+              "ms": 1,
+              "n": 384,
+              "max": 0
+            },
+            "Paint": {
+              "ms": 67,
+              "n": 186,
+              "max": 5
+            },
+            "Layerize": {
+              "ms": 47,
+              "n": 192,
+              "max": 1
+            },
+            "HitTest": {
+              "ms": 13,
+              "n": 75,
+              "max": 1
+            },
+            "EventDispatch": {
+              "ms": 294,
+              "n": 716,
+              "max": 17
+            },
+            "FireAnimationFrame": {
+              "ms": 154,
+              "n": 253,
+              "max": 42
+            },
+            "FunctionCall": {
+              "ms": 235,
+              "n": 411,
+              "max": 42
+            },
+            "UpdateLayoutTree": {
+              "ms": 94,
+              "n": 464,
+              "max": 11
+            },
+            "Layout": {
+              "ms": 343,
+              "n": 325,
+              "max": 109
+            },
+            "TimerFire": {
+              "ms": 1,
+              "n": 9,
+              "max": 0
+            },
+            "MajorGC": {
+              "ms": 5,
+              "n": 2,
+              "max": 2
+            },
+            "ParseHTML": {
+              "ms": 7,
+              "n": 58,
+              "max": 1
+            }
+          }
+        },
+        "interact": {
+          "tasks": 546,
+          "longTasksOver50ms": 0,
+          "byEvent": {
+            "PrePaint": {
+              "ms": 11,
+              "n": 115,
+              "max": 1
+            },
+            "HitTest": {
+              "ms": 2,
+              "n": 10,
+              "max": 0
+            },
+            "EventDispatch": {
+              "ms": 34,
+              "n": 84,
+              "max": 6
+            },
+            "FunctionCall": {
+              "ms": 44,
+              "n": 246,
+              "max": 6
+            },
+            "IntersectionObserverController::computeIntersections": {
+              "ms": 0,
+              "n": 210,
+              "max": 0
+            },
+            "Layerize": {
+              "ms": 16,
+              "n": 105,
+              "max": 1
+            },
+            "UpdateLayoutTree": {
+              "ms": 14,
+              "n": 77,
+              "max": 1
+            },
+            "Layout": {
+              "ms": 16,
+              "n": 7,
+              "max": 5
+            },
+            "Paint": {
+              "ms": 12,
+              "n": 64,
+              "max": 1
+            },
+            "TimerFire": {
+              "ms": 2,
+              "n": 33,
+              "max": 0
+            },
+            "ParseHTML": {
+              "ms": 1,
+              "n": 10,
+              "max": 0
+            },
+            "FireAnimationFrame": {
+              "ms": 14,
+              "n": 101,
+              "max": 1
+            },
+            "MinorGC": {
+              "ms": 1,
+              "n": 1,
+              "max": 1
+            },
+            "V8.GC_SCAVENGER": {
+              "ms": 1,
+              "n": 1,
+              "max": 1
+            }
+          }
+        },
+        "topJsSelfTimeAsk": [
+          {
+            "fn": "updateRail ahead.js:846",
+            "ms": 80,
+            "pct": 1.8
+          },
+          {
+            "fn": "autosize ahead.js:475",
+            "ms": 28,
+            "pct": 0.6
+          },
+          {
+            "fn": "getBoundingClientRect :0",
+            "ms": 21,
+            "pct": 0.5
+          },
+          {
+            "fn": "(garbage collector) :0",
+            "ms": 15,
+            "pct": 0.3
+          }
+        ],
+        "topJsSelfTimeInteract": [
+          {
+            "fn": "get clientHeight :0",
+            "ms": 19,
+            "pct": 1.1
+          },
+          {
+            "fn": "(anon) :0",
+            "ms": 4,
+            "pct": 0.2
+          },
+          {
+            "fn": "replaceState :0",
+            "ms": 2,
+            "pct": 0.1
+          }
+        ]
+      },
+      "firstPassContended": {
+        "note": "first serial pass, 2026-12-10 ~09:2x–09:5x, while other review jobs ran; kept for transparency, not used for conclusions",
+        "loadLcpDesktop": [
+          1576,
+          780,
+          3364
+        ],
+        "loadLcpConstrained": [
+          2348,
+          2164
+        ],
+        "askLongTaskTotalConstrained": [
+          14334,
+          19789
+        ],
+        "interactLongTaskTotalConstrained": [
+          4120,
+          2739
+        ],
+        "desktopUnthrottledInteraction": [
+          {
+            "askLongTaskTotalMs": 4275,
+            "interactLongTaskTotalMs": 892
+          }
+        ]
+      },
+      "interruption": {
+        "fieldLeftover": "도시는 골드코스트로 할게요.",
+        "state": {
+          "goldCoastMentions": 2,
+          "has30000": true,
+          "m1Echo": true,
+          "m2Echo": false,
+          "busy": false,
+          "focus": "textarea#ask-field"
+        }
+      },
+      "fixes": {
+        "interactName": "mobile rail touch drag, month 7 → 12",
+        "findings": [
+          "**Desktop CLS 0.109–0.124 in all 3 runs** (above the 0.1 \"good\" line; mobile ~0.001). Cause (attributed, `cross/perf-cls-attribution.json`): about 0.55 s after load, `section#band` grows from 78 to 200 px and moves up 122 px, which pushes `#stage-body` and `p.human-line`. Smallest fix: give the band its final height in CSS from first paint (`.band{min-height:200px}` at the desktop breakpoint) so the script fills the space instead of creating it.",
+          "**Send → plan on constrained mobile: 1.4–1.8 s of long tasks, longest 542–566 ms, one frame gap of 0.9–1.0 s.** The trace points at layout, not script: Layout max 109 ms during `ask` (unthrottled), with `updateRail` (`js/ahead.js:846`, reads `getBoundingClientRect`) and `autosize` (`js/ahead.js:475`) the top JS self-time. Smallest fix: in `updateRail`, read all rects first and then write (or cache month offsets on resize), and run `autosize` once per input frame instead of per keystroke.",
+          "**Scrubbing is cheap:** the rail drag cost 0–62 ms of long tasks and 1–5 missed frames under 4× CPU. Keep this implementation.",
+          "Transfer is small: about 420 KB, mostly Pretendard dynamic-subset slices and IBM Plex Mono (~320 KB of fonts); JS 72 KB including GSAP. No images above 2 KB. No change needed."
+        ],
+        "impression": "The plan appears in one step on constrained mobile; no stutter was visible while scrubbing in the recorded runs.",
+        "interruption": "Two follow-ups sent 150 ms apart: the first (budget) was processed; the second (\"도시는 골드코스트로 할게요.\") was **dropped silently** and left in the field, with no message (`cross/interrupt-probe.json`, `captures/a11y/interrupt-double-send.png`). This confirms Finding 10. Fix: queue the second send or show \"앞의 답을 정리하는 중이에요\" beside the field."
+      }
+    },
+    "atlas": {
+      "load": {
+        "unthrottledDesktop": {
+          "runs": 3,
+          "ttfb": {
+            "median": 78,
+            "range": [
+              75,
+              450
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 460,
+            "range": [
+              432,
+              1112
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 460,
+            "range": [
+              432,
+              1112
+            ],
+            "n": 3
+          },
+          "lcpElement": "",
+          "clsMax": 0.002,
+          "longTaskTotalMs": {
+            "median": 212,
+            "range": [
+              183,
+              287
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 212,
+            "range": [
+              183,
+              287
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 0,
+            "range": [
+              0,
+              2
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            34,
+            36,
+            34
+          ]
+        },
+        "constrainedMobile": {
+          "runs": 3,
+          "ttfb": {
+            "median": 601,
+            "range": [
+              600,
+              624
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 1728,
+            "range": [
+              1712,
+              1740
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 2624,
+            "range": [
+              2588,
+              2636
+            ],
+            "n": 3
+          },
+          "lcpElement": "p.l-sub",
+          "clsMax": 0.0019,
+          "longTaskTotalMs": {
+            "median": 901,
+            "range": [
+              790,
+              981
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 516,
+            "range": [
+              495,
+              521
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 54,
+            "range": [
+              46,
+              61
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            96,
+            50,
+            23
+          ]
+        },
+        "transfer": {
+          "desktop": {
+            "totalBytes": 636126,
+            "jsBytes": 56916,
+            "fontBytes": 562006,
+            "imageBytes": 3163,
+            "cssBytes": 10649,
+            "requests": 8
+          },
+          "mobile": {
+            "totalBytes": 635880,
+            "jsBytes": 57001,
+            "fontBytes": 561928,
+            "imageBytes": 2871,
+            "cssBytes": 10688,
+            "requests": 8
+          },
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1587
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1576
+            }
+          ]
+        }
+      },
+      "interactionConstrainedMobile": {
+        "runs": 2,
+        "ask": {
+          "longTaskTotalMs": {
+            "median": 713.5,
+            "range": [
+              649,
+              778
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 362,
+            "range": [
+              314,
+              410
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 43,
+            "range": [
+              40,
+              46
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 383.3,
+            "range": [
+              350,
+              416.6
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 2112.5,
+            "range": [
+              1994,
+              2231
+            ],
+            "n": 2
+          }
+        },
+        "interact": {
+          "longTaskTotalMs": {
+            "median": 487.5,
+            "range": [
+              445,
+              530
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 400,
+            "range": [
+              388,
+              412
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 28,
+            "range": [
+              27,
+              29
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 408.25,
+            "range": [
+              399.9,
+              416.6
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 2429,
+            "range": [
+              2368,
+              2490
+            ],
+            "n": 2
+          }
+        },
+        "askResult": "completed plan rendered (list view): 3 route lanes / 3 list options; follow-ups answered: 브리즈번 -> 점수 없음",
+        "interactResult": "map panned 200px on screen by one-finger touch drag and zoomed in once via #zoomIn (55% -> 74%); camera settled",
+        "errors": [],
+        "hostLoadPct": [
+          34,
+          42
+        ]
+      },
+      "traceUnthrottledDesktop": {
+        "ask": {
+          "tasks": 1398,
+          "longTasksOver50ms": 1,
+          "byEvent": {
+            "EvaluateScript": {
+              "ms": 28,
+              "n": 4,
+              "max": 14
+            },
+            "PrePaint": {
+              "ms": 45,
+              "n": 294,
+              "max": 2
+            },
+            "Paint": {
+              "ms": 114,
+              "n": 1704,
+              "max": 4
+            },
+            "Layerize": {
+              "ms": 132,
+              "n": 142,
+              "max": 2
+            },
+            "HitTest": {
+              "ms": 43,
+              "n": 149,
+              "max": 2
+            },
+            "MinorGC": {
+              "ms": 6,
+              "n": 4,
+              "max": 3
+            },
+            "V8.GC_SCAVENGER": {
+              "ms": 6,
+              "n": 4,
+              "max": 3
+            },
+            "EventDispatch": {
+              "ms": 406,
+              "n": 668,
+              "max": 93
+            },
+            "FireAnimationFrame": {
+              "ms": 128,
+              "n": 206,
+              "max": 13
+            },
+            "FunctionCall": {
+              "ms": 314,
+              "n": 491,
+              "max": 93
+            },
+            "UpdateLayoutTree": {
+              "ms": 122,
+              "n": 478,
+              "max": 7
+            },
+            "Layout": {
+              "ms": 212,
+              "n": 384,
+              "max": 43
+            },
+            "ParseHTML": {
+              "ms": 17,
+              "n": 532,
+              "max": 2
+            },
+            "TimerFire": {
+              "ms": 7,
+              "n": 73,
+              "max": 1
+            }
+          }
+        },
+        "interact": {
+          "tasks": 506,
+          "longTasksOver50ms": 0,
+          "byEvent": {
+            "PrePaint": {
+              "ms": 13,
+              "n": 113,
+              "max": 1
+            },
+            "HitTest": {
+              "ms": 7,
+              "n": 49,
+              "max": 0
+            },
+            "EventDispatch": {
+              "ms": 5,
+              "n": 59,
+              "max": 1
+            },
+            "FunctionCall": {
+              "ms": 70,
+              "n": 146,
+              "max": 5
+            },
+            "Layerize": {
+              "ms": 50,
+              "n": 62,
+              "max": 2
+            },
+            "UpdateLayoutTree": {
+              "ms": 26,
+              "n": 75,
+              "max": 6
+            },
+            "FireAnimationFrame": {
+              "ms": 66,
+              "n": 43,
+              "max": 5
+            },
+            "ParseHTML": {
+              "ms": 4,
+              "n": 160,
+              "max": 0
+            },
+            "Layout": {
+              "ms": 27,
+              "n": 40,
+              "max": 4
+            },
+            "Paint": {
+              "ms": 24,
+              "n": 456,
+              "max": 1
+            },
+            "TimerFire": {
+              "ms": 2,
+              "n": 23,
+              "max": 0
+            }
+          }
+        },
+        "topJsSelfTimeAsk": [
+          {
+            "fn": "getTotalLength :0",
+            "ms": 73,
+            "pct": 2.1
+          },
+          {
+            "fn": "placeCard atlas.js:215",
+            "ms": 38,
+            "pct": 1.1
+          },
+          {
+            "fn": "measureCard atlas.js:213",
+            "ms": 25,
+            "pct": 0.7
+          },
+          {
+            "fn": "autoGrow atlas.js:908",
+            "ms": 14,
+            "pct": 0.4
+          }
+        ],
+        "topJsSelfTimeInteract": [
+          {
+            "fn": "placeCard atlas.js:215",
+            "ms": 43,
+            "pct": 1.6
+          },
+          {
+            "fn": "drawRulers atlas.js:197",
+            "ms": 5,
+            "pct": 0.2
+          },
+          {
+            "fn": "(anon) :5865",
+            "ms": 2,
+            "pct": 0.1
+          }
+        ]
+      },
+      "firstPassContended": {
+        "note": "first serial pass, 2026-12-10 ~09:2x–09:5x, while other review jobs ran; kept for transparency, not used for conclusions",
+        "loadLcpDesktop": [
+          2560,
+          5176,
+          4584
+        ],
+        "loadLcpConstrained": [
+          13264,
+          5344
+        ],
+        "askLongTaskTotalConstrained": [
+          2559,
+          2122
+        ],
+        "interactLongTaskTotalConstrained": [
+          4564,
+          2070
+        ],
+        "desktopUnthrottledInteraction": [
+          {
+            "askLongTaskTotalMs": 2207,
+            "interactLongTaskTotalMs": 563
+          }
+        ]
+      },
+      "interruption": {
+        "error": "locator.scrollIntoViewIfNeeded: Timeout 29994.776ms exceeded.\nCall log:\n\u001b[2m  - attempting scroll into view action\u001b[22m\n\u001b[2m    2 × waiting for element to be stable\u001b[22m\n\u001b[2m      - element is not vis"
+      },
+      "fixes": {
+        "interactName": "one-finger map pan + one zoom-in tap",
+        "findings": [
+          "**One 523 KB font file.** `vendor/fonts/SUIT-Variable-subset.woff2` (~549 KB transferred) is the main payload of a ~620 KB page. It is `font-display:swap`, so text shows, but LCP waits for it on constrained mobile: 2.59–2.64 s, against an FCP of 1.71–1.74 s. Smallest fix: subset SUIT to the glyphs the site uses (Korean UI copy and city names), or fall back to Noto Sans KR from Google Fonts with `unicode-range` slicing. Either cuts the font cost several-fold.",
+          "**Pan + zoom under 4× CPU: longest task 388–412 ms and frame gaps of ~400 ms**, 27–29 missed frames. The trace shows `getTotalLength` (73 ms during `ask`) and `placeCard`/`measureCard` (`js/atlas.js:213-215`, layout reads) among the top JS. Smallest fix: cache SVG path lengths when the plan is drawn instead of measuring them during camera moves, and batch card measurements before positioning writes. The camera transform itself is cheap.",
+          "Load window under constraint: 0.79–0.98 s of long tasks, longest ~0.5 s (initial map draw). Acceptable for an app shell; it improves with the fix above."
+        ],
+        "impression": "Panning feels direct on desktop; under 4× CPU the zoom step lands visibly late (one ~0.4 s hitch), which matches the measured frame gaps.",
+        "interruption": "Not exercised by the owner probe: the composer `#qInput` is not visible once the plan is shown, so a typed double follow-up was not possible. The site subagent found a related defect: under reduced motion a fling jumps (Finding 5)."
+      }
+    },
+    "dossier": {
+      "load": {
+        "unthrottledDesktop": {
+          "runs": 3,
+          "ttfb": {
+            "median": 74,
+            "range": [
+              68,
+              82
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 816,
+            "range": [
+              792,
+              912
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 976,
+            "range": [
+              892,
+              1084
+            ],
+            "n": 3
+          },
+          "lcpElement": "p.goal-line",
+          "clsMax": 0.121,
+          "longTaskTotalMs": {
+            "median": 521,
+            "range": [
+              435,
+              580
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 159,
+            "range": [
+              118,
+              242
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 30,
+            "range": [
+              26,
+              37
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            34,
+            27,
+            28
+          ]
+        },
+        "constrainedMobile": {
+          "runs": 3,
+          "ttfb": {
+            "median": 600,
+            "range": [
+              600,
+              615
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 3044,
+            "range": [
+              3016,
+              3092
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 3044,
+            "range": [
+              3016,
+              3092
+            ],
+            "n": 3
+          },
+          "lcpElement": "p#introLede.intro__lede",
+          "clsMax": 0.0129,
+          "longTaskTotalMs": {
+            "median": 4617,
+            "range": [
+              4598,
+              6178
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 828,
+            "range": [
+              786,
+              1020
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 277,
+            "range": [
+              270,
+              371
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            14,
+            32,
+            68
+          ]
+        },
+        "transfer": {
+          "desktop": {
+            "totalBytes": 1311727,
+            "jsBytes": 39075,
+            "fontBytes": 1090760,
+            "imageBytes": 59937,
+            "cssBytes": 116949,
+            "requests": 55
+          },
+          "mobile": {
+            "totalBytes": 1309987,
+            "jsBytes": 39055,
+            "fontBytes": 1089071,
+            "imageBytes": 59933,
+            "cssBytes": 116922,
+            "requests": 55
+          },
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17070
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12365
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9229
+            }
+          ]
+        }
+      },
+      "interactionConstrainedMobile": {
+        "runs": 2,
+        "ask": {
+          "longTaskTotalMs": {
+            "median": 733.5,
+            "range": [
+              611,
+              856
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 204,
+            "range": [
+              188,
+              220
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 55,
+            "range": [
+              47,
+              63
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 224.95,
+            "range": [
+              200,
+              249.9
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 2641,
+            "range": [
+              2515,
+              2767
+            ],
+            "n": 2
+          }
+        },
+        "interact": {
+          "longTaskTotalMs": {
+            "median": 479,
+            "range": [
+              296,
+              662
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 270.5,
+            "range": [
+              139,
+              402
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 34,
+            "range": [
+              22,
+              46
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 274.95,
+            "range": [
+              150,
+              399.9
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 1680.5,
+            "range": [
+              1543,
+              1818
+            ],
+            "n": 2
+          }
+        },
+        "askResult": "plan rewritten (7 sections, TOC \"질문 1개 남음\", mode draft); title \"간호 · 도시 미정 · 2027년 7월\"; status \"1·2·3·4·5·6·7절을 고쳤어요. 질문",
+        "interactResult": "follow-up via top composer #askText (TOC hidden at this width): title \"간호 · 골드코스트 · 2027년 7월\"; TOC \"질문 1개 남음\"; status \"1",
+        "errors": [],
+        "hostLoadPct": [
+          38,
+          63
+        ]
+      },
+      "traceUnthrottledDesktop": {
+        "ask": {
+          "tasks": 1089,
+          "longTasksOver50ms": 0,
+          "byEvent": {
+            "EvaluateScript": {
+              "ms": 15,
+              "n": 4,
+              "max": 7
+            },
+            "PrePaint": {
+              "ms": 46,
+              "n": 170,
+              "max": 12
+            },
+            "IntersectionObserverController::computeIntersections": {
+              "ms": 2,
+              "n": 248,
+              "max": 0
+            },
+            "Paint": {
+              "ms": 284,
+              "n": 620,
+              "max": 8
+            },
+            "Layerize": {
+              "ms": 31,
+              "n": 124,
+              "max": 1
+            },
+            "HitTest": {
+              "ms": 5,
+              "n": 41,
+              "max": 0
+            },
+            "EventDispatch": {
+              "ms": 75,
+              "n": 439,
+              "max": 13
+            },
+            "FireAnimationFrame": {
+              "ms": 3,
+              "n": 18,
+              "max": 1
+            },
+            "FunctionCall": {
+              "ms": 29,
+              "n": 232,
+              "max": 13
+            },
+            "UpdateLayoutTree": {
+              "ms": 70,
+              "n": 248,
+              "max": 4
+            },
+            "Layout": {
+              "ms": 101,
+              "n": 107,
+              "max": 19
+            },
+            "ParseHTML": {
+              "ms": 1,
+              "n": 20,
+              "max": 0
+            },
+            "MinorGC": {
+              "ms": 2,
+              "n": 1,
+              "max": 2
+            },
+            "V8.GC_SCAVENGER": {
+              "ms": 1,
+              "n": 1,
+              "max": 1
+            },
+            "TimerFire": {
+              "ms": 9,
+              "n": 35,
+              "max": 1
+            },
+            "MajorGC": {
+              "ms": 5,
+              "n": 1,
+              "max": 5
+            }
+          }
+        },
+        "interact": {
+          "tasks": 653,
+          "longTasksOver50ms": 0,
+          "byEvent": {
+            "FireAnimationFrame": {
+              "ms": 3,
+              "n": 16,
+              "max": 1
+            },
+            "FunctionCall": {
+              "ms": 10,
+              "n": 76,
+              "max": 3
+            },
+            "PrePaint": {
+              "ms": 21,
+              "n": 134,
+              "max": 4
+            },
+            "IntersectionObserverController::computeIntersections": {
+              "ms": 2,
+              "n": 186,
+              "max": 0
+            },
+            "Layerize": {
+              "ms": 18,
+              "n": 93,
+              "max": 1
+            },
+            "EventDispatch": {
+              "ms": 21,
+              "n": 117,
+              "max": 3
+            },
+            "HitTest": {
+              "ms": 4,
+              "n": 37,
+              "max": 0
+            },
+            "UpdateLayoutTree": {
+              "ms": 27,
+              "n": 136,
+              "max": 2
+            },
+            "Paint": {
+              "ms": 173,
+              "n": 251,
+              "max": 10
+            },
+            "Layout": {
+              "ms": 56,
+              "n": 30,
+              "max": 15
+            },
+            "ParseHTML": {
+              "ms": 1,
+              "n": 16,
+              "max": 0
+            },
+            "TimerFire": {
+              "ms": 4,
+              "n": 27,
+              "max": 1
+            }
+          }
+        },
+        "topJsSelfTimeAsk": [
+          {
+            "fn": "elementsFromPoint :0",
+            "ms": 14,
+            "pct": 0.6
+          },
+          {
+            "fn": "(garbage collector) :0",
+            "ms": 10,
+            "pct": 0.4
+          },
+          {
+            "fn": "(anon) :1",
+            "ms": 2,
+            "pct": 0.1
+          },
+          {
+            "fn": "query :5867",
+            "ms": 2,
+            "pct": 0.1
+          }
+        ],
+        "topJsSelfTimeInteract": [
+          {
+            "fn": "(anon) :0",
+            "ms": 3,
+            "pct": 0.2
+          },
+          {
+            "fn": "query :5867",
+            "ms": 2,
+            "pct": 0.1
+          },
+          {
+            "fn": "querySelectorAll :0",
+            "ms": 1,
+            "pct": 0.1
+          }
+        ]
+      },
+      "firstPassContended": {
+        "note": "first serial pass, 2026-12-10 ~09:2x–09:5x, while other review jobs ran; kept for transparency, not used for conclusions",
+        "loadLcpDesktop": [
+          2896,
+          3256,
+          8592
+        ],
+        "loadLcpConstrained": [
+          10744,
+          11084
+        ],
+        "askLongTaskTotalConstrained": [
+          5628,
+          3119
+        ],
+        "interactLongTaskTotalConstrained": [
+          999,
+          2499
+        ],
+        "desktopUnthrottledInteraction": [
+          {
+            "askLongTaskTotalMs": 5237,
+            "interactLongTaskTotalMs": 1732
+          }
+        ]
+      },
+      "interruption": {
+        "fieldLeftover": "도시는 골드코스트로 할게요.",
+        "state": {
+          "goldCoastMentions": 4,
+          "has30000": false,
+          "m1Echo": false,
+          "m2Echo": false,
+          "busy": false,
+          "focus": "div#qnote"
+        }
+      },
+      "fixes": {
+        "interactName": "follow-up \"도시는 골드코스트로 할게요.\" through the top composer",
+        "findings": [
+          "**Heaviest page: ~1,280 KB transferred in 55 requests, of which ~1,064 KB is fonts** (Gowun Batang 400/700 + Noto Serif KR 500/600/700 from Google Fonts, plus Pretendard dynamic subset). Constrained mobile: LCP 3.0–3.1 s, **long tasks 4.6–6.2 s in the load window, longest 0.79–1.02 s, 270–371 missed frames**.",
+          "**Cause isolated** (`cross/perf-dossier-isolation.json`, 4 back-to-back constrained loads): blocking web fonts cut transfer from ~1,280 KB to ~216 KB and long tasks from 4.7/5.2 s to 2.3 s. Hiding the paper texture (`body::before`) made no difference (5.5 s). Most of the main-thread cost is repeated relayout and repaint as each font slice arrives and swaps (most of the 55 requests are font CSS and slices). Smallest fix: keep one display serif (Noto Serif KR, which the brand baseline observed on eduyoung.com) at one or two weights for headings, and set body text in Pretendard or the system stack. Drop Gowun Batang.",
+          "**Desktop CLS 0.092–0.121** (2 of 3 runs above 0.1). Cause (attributed): at ~1.0 s `footer.doc-foot` of the example sheet collapses (189 → 0) and the nav CTA `a.btn` grows from 29 to 48 px. Then, at 1.2–1.3 s, the form and sections shift up ~45 px as the serif swaps in. Smallest fix: render the example sheet in the HTML at its final size, give `.btn` a fixed `min-height`, and add `size-adjust`/`ascent-override` fallback metrics for the serif.",
+          "Follow-up rewrite under 4× CPU: 296–662 ms of long tasks, longest 139–402 ms. Trace: Paint is the largest cost (284 ms over 620 paints during `ask`, unthrottled), consistent with the whole 7-section sheet repainting. Acceptable once fonts are fixed. Optional: rewrite only the changed sections."
+        ],
+        "impression": "On constrained mobile the page shows text early but stays janky for several seconds while fonts arrive (scroll attempts during that window would stutter; inferred from the long-task record, not from a recorded scroll).",
+        "interruption": "Two follow-ups 150 ms apart via `#askText` (Ctrl+Enter): the plan changed to 골드코스트. The second message was left unsent in the field, and **focus moved to the margin-question note `div#qnote`** while the user was typing. The budget follow-up changed nothing (engine, already reported). Fix: do not move focus after a rewrite the user did not trigger from that control; disable or queue submits while `#plan[aria-busy]`."
+      },
+      "isolation": {
+        "date": "2026-12-10T00:06:14.074Z",
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-dossier/",
+        "emulation": "390x844 touch, CDP CPU 4x, DevTools Fast 3G",
+        "runs": [
+          {
+            "variant": "baseline",
+            "fcp": 2860,
+            "lcp": 2860,
+            "cls": 0.0129,
+            "longTaskTotalMs": 4661,
+            "longTaskMax": 695,
+            "longTaskCount": 16,
+            "missedFrames": 277,
+            "bytes": 1310219,
+            "fontBytes": 1089242,
+            "requests": 55
+          },
+          {
+            "variant": "fonts-blocked",
+            "fcp": 3240,
+            "lcp": 3240,
+            "cls": 0,
+            "longTaskTotalMs": 2322,
+            "longTaskMax": 987,
+            "longTaskCount": 7,
+            "missedFrames": 143,
+            "bytes": 220944,
+            "fontBytes": 0,
+            "requests": 16
+          },
+          {
+            "variant": "texture-hidden",
+            "fcp": 3068,
+            "lcp": 3068,
+            "cls": 0.0135,
+            "longTaskTotalMs": 5492,
+            "longTaskMax": 787,
+            "longTaskCount": 12,
+            "missedFrames": 334,
+            "bytes": 1310090,
+            "fontBytes": 1089142,
+            "requests": 55
+          },
+          {
+            "variant": "baseline",
+            "fcp": 3124,
+            "lcp": 3124,
+            "cls": 0.0128,
+            "longTaskTotalMs": 5155,
+            "longTaskMax": 892,
+            "longTaskCount": 17,
+            "missedFrames": 309,
+            "bytes": 1310017,
+            "fontBytes": 1089071,
+            "requests": 55
+          }
+        ]
+      }
+    },
+    "guide": {
+      "load": {
+        "unthrottledDesktop": {
+          "runs": 3,
+          "ttfb": {
+            "median": 77,
+            "range": [
+              68,
+              80
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 800,
+            "range": [
+              728,
+              876
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 800,
+            "range": [
+              728,
+              876
+            ],
+            "n": 3
+          },
+          "lcpElement": "h1#hero-title",
+          "clsMax": 0.0134,
+          "longTaskTotalMs": {
+            "median": 248,
+            "range": [
+              134,
+              297
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 186,
+            "range": [
+              134,
+              297
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 16,
+            "range": [
+              8,
+              21
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            21,
+            54,
+            51
+          ]
+        },
+        "constrainedMobile": {
+          "runs": 3,
+          "ttfb": {
+            "median": 614,
+            "range": [
+              605,
+              616
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 2800,
+            "range": [
+              2752,
+              2956
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 2800,
+            "range": [
+              2752,
+              2956
+            ],
+            "n": 3
+          },
+          "lcpElement": "h1#hero-title",
+          "clsMax": 0.0563,
+          "longTaskTotalMs": {
+            "median": 1949,
+            "range": [
+              1906,
+              2264
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 879,
+            "range": [
+              805,
+              1001
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 118,
+            "range": [
+              111,
+              124
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            25,
+            74,
+            65
+          ]
+        },
+        "transfer": {
+          "desktop": {
+            "totalBytes": 939954,
+            "jsBytes": 24375,
+            "fontBytes": 612844,
+            "imageBytes": 226551,
+            "cssBytes": 68757,
+            "requests": 56
+          },
+          "mobile": {
+            "totalBytes": 659910,
+            "jsBytes": 24300,
+            "fontBytes": 334299,
+            "imageBytes": 225234,
+            "cssBytes": 68632,
+            "requests": 55
+          },
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116801
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62893
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26733
+            }
+          ]
+        }
+      },
+      "interactionConstrainedMobile": {
+        "runs": 2,
+        "ask": {
+          "longTaskTotalMs": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 139.5,
+            "range": [
+              139,
+              140
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 674.95,
+            "range": [
+              666.6,
+              683.3
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 13080,
+            "range": [
+              12863,
+              13297
+            ],
+            "n": 2
+          }
+        },
+        "interact": {
+          "longTaskTotalMs": {
+            "median": 775.5,
+            "range": [
+              728,
+              823
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 264.5,
+            "range": [
+              254,
+              275
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 38,
+            "range": [
+              34,
+              42
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 291.7,
+            "range": [
+              250,
+              333.4
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 800,
+            "range": [
+              696,
+              904
+            ],
+            "n": 2
+          }
+        },
+        "askResult": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+        "interactResult": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 ",
+        "errors": [],
+        "hostLoadPct": [
+          34,
+          51
+        ]
+      },
+      "traceUnthrottledDesktop": {
+        "ask": {
+          "tasks": 2384,
+          "longTasksOver50ms": 1,
+          "byEvent": {
+            "EvaluateScript": {
+              "ms": 98,
+              "n": 18,
+              "max": 25
+            },
+            "PrePaint": {
+              "ms": 31,
+              "n": 196,
+              "max": 3
+            },
+            "IntersectionObserverController::computeIntersections": {
+              "ms": 0,
+              "n": 170,
+              "max": 0
+            },
+            "Paint": {
+              "ms": 55,
+              "n": 131,
+              "max": 4
+            },
+            "Layerize": {
+              "ms": 9,
+              "n": 93,
+              "max": 1
+            },
+            "HitTest": {
+              "ms": 4,
+              "n": 69,
+              "max": 0
+            },
+            "FireAnimationFrame": {
+              "ms": 11,
+              "n": 36,
+              "max": 1
+            },
+            "FunctionCall": {
+              "ms": 63,
+              "n": 241,
+              "max": 23
+            },
+            "EventDispatch": {
+              "ms": 160,
+              "n": 636,
+              "max": 23
+            },
+            "UpdateLayoutTree": {
+              "ms": 62,
+              "n": 282,
+              "max": 14
+            },
+            "Layout": {
+              "ms": 251,
+              "n": 115,
+              "max": 67
+            },
+            "ParseHTML": {
+              "ms": 10,
+              "n": 31,
+              "max": 3
+            },
+            "MinorGC": {
+              "ms": 2,
+              "n": 2,
+              "max": 1
+            },
+            "V8.GC_SCAVENGER": {
+              "ms": 1,
+              "n": 2,
+              "max": 1
+            },
+            "MajorGC": {
+              "ms": 4,
+              "n": 1,
+              "max": 4
+            },
+            "TimerFire": {
+              "ms": 0,
+              "n": 4,
+              "max": 0
+            }
+          }
+        },
+        "interact": {
+          "tasks": 363,
+          "longTasksOver50ms": 0,
+          "byEvent": {
+            "FireAnimationFrame": {
+              "ms": 0,
+              "n": 2,
+              "max": 0
+            },
+            "FunctionCall": {
+              "ms": 21,
+              "n": 5,
+              "max": 20
+            },
+            "PrePaint": {
+              "ms": 6,
+              "n": 32,
+              "max": 3
+            },
+            "Layerize": {
+              "ms": 1,
+              "n": 13,
+              "max": 0
+            },
+            "HitTest": {
+              "ms": 0,
+              "n": 1,
+              "max": 0
+            },
+            "EventDispatch": {
+              "ms": 21,
+              "n": 44,
+              "max": 20
+            },
+            "ParseHTML": {
+              "ms": 1,
+              "n": 2,
+              "max": 1
+            },
+            "UpdateLayoutTree": {
+              "ms": 7,
+              "n": 14,
+              "max": 4
+            },
+            "Layout": {
+              "ms": 43,
+              "n": 3,
+              "max": 18
+            },
+            "Paint": {
+              "ms": 13,
+              "n": 27,
+              "max": 3
+            },
+            "MajorGC": {
+              "ms": 4,
+              "n": 1,
+              "max": 4
+            },
+            "TimerFire": {
+              "ms": 0,
+              "n": 1,
+              "max": 0
+            }
+          }
+        },
+        "topJsSelfTimeAsk": [
+          {
+            "fn": "G.fmtDate site.js:44",
+            "ms": 19,
+            "pct": 2
+          },
+          {
+            "fn": "render journey.js:212",
+            "ms": 6,
+            "pct": 0.6
+          },
+          {
+            "fn": "query :5867",
+            "ms": 4,
+            "pct": 0.4
+          },
+          {
+            "fn": "InjectedScript :7020",
+            "ms": 2,
+            "pct": 0.3
+          }
+        ],
+        "topJsSelfTimeInteract": [
+          {
+            "fn": "(anon) :1",
+            "ms": 22,
+            "pct": 3
+          },
+          {
+            "fn": "focus :0",
+            "ms": 17,
+            "pct": 2.3
+          },
+          {
+            "fn": "(garbage collector) :0",
+            "ms": 6,
+            "pct": 0.8
+          }
+        ]
+      },
+      "firstPassContended": {
+        "note": "first serial pass, 2026-12-10 ~09:2x–09:5x, while other review jobs ran; kept for transparency, not used for conclusions",
+        "loadLcpDesktop": [
+          2064,
+          2104,
+          1400
+        ],
+        "loadLcpConstrained": [
+          4568,
+          13048
+        ],
+        "askLongTaskTotalConstrained": [
+          0,
+          0
+        ],
+        "interactLongTaskTotalConstrained": [
+          302,
+          339
+        ],
+        "desktopUnthrottledInteraction": [
+          {
+            "askLongTaskTotalMs": 0,
+            "interactLongTaskTotalMs": 430
+          }
+        ]
+      },
+      "interruption": {
+        "note": "not exercised by the owner probe (see site report)"
+      },
+      "fixes": {
+        "interactName": "journey page city change to 골드코스트 (select)",
+        "findings": [
+          "**Images are the second-largest payload: ~221 KB**, led by `brisbane-800.webp` (~114 KB), `melbourne-800.webp` (~61 KB) and `goldcoast-800.webp` (~26 KB). They are sized sensibly. Fonts: IBM Plex Sans KR in 4 weights, ~598 KB on desktop and ~326 KB on mobile (fewer slices needed).",
+          "**Constrained load: LCP (`h1#hero-title`) 2.75–2.96 s; long tasks 1.9–2.3 s, longest 0.81–1.0 s; mobile CLS ~0.056** (good). Smallest fix: drop to 2 font weights (400/700), which removes about half the font slices and relayouts, and add `fetchpriority=\"high\"` only to the hero image that is in the first viewport.",
+          "**City change under 4× CPU: 728–823 ms of long tasks, longest 254–275 ms.** Trace: Layout dominates (max 67 ms during `ask`, unthrottled) because the whole journey page is rebuilt with `innerHTML` (`assets/js/journey.js:223-225`, `render` at `:212`). Smallest fix: patch only the changed rows. This also fixes the \"바뀐 점\" status-region announcement flagged by the subagent (Finding 4).",
+          "`ask` spans a page navigation (home → search.html → journey), so per-step long tasks could not be attributed across documents: **not measured**. Frame data for that step covers the final page only."
+        ],
+        "impression": "Multi-page navigation feels like an ordinary website; each page load under constraint is ~3 s to the hero heading.",
+        "interruption": "Not exercised by the owner probe (multi-page flow with no persistent composer). The site subagent measured a 350 ms click guard that silently ignores early clicks (Finding 7)."
+      }
+    },
+    "route": {
+      "load": {
+        "unthrottledDesktop": {
+          "runs": 3,
+          "ttfb": {
+            "median": 64,
+            "range": [
+              63,
+              265
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 436,
+            "range": [
+              436,
+              656
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 532,
+            "range": [
+              480,
+              740
+            ],
+            "n": 3
+          },
+          "lcpElement": "p.msg__text",
+          "clsMax": 0.0252,
+          "longTaskTotalMs": {
+            "median": 134,
+            "range": [
+              130,
+              135
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 72,
+            "range": [
+              70,
+              80
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 9,
+            "range": [
+              8,
+              9
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            21,
+            30,
+            33
+          ]
+        },
+        "constrainedMobile": {
+          "runs": 3,
+          "ttfb": {
+            "median": 613,
+            "range": [
+              606,
+              624
+            ],
+            "n": 3
+          },
+          "fcp": {
+            "median": 1856,
+            "range": [
+              1836,
+              1888
+            ],
+            "n": 3
+          },
+          "lcp": {
+            "median": 2056,
+            "range": [
+              2028,
+              2076
+            ],
+            "n": 3
+          },
+          "lcpElement": "p.msg__text",
+          "clsMax": 0.0002,
+          "longTaskTotalMs": {
+            "median": 808,
+            "range": [
+              709,
+              855
+            ],
+            "n": 3
+          },
+          "longTaskMaxMs": {
+            "median": 338,
+            "range": [
+              298,
+              340
+            ],
+            "n": 3
+          },
+          "missedFrames": {
+            "median": 53,
+            "range": [
+              45,
+              58
+            ],
+            "n": 3
+          },
+          "hostLoadPct": [
+            13,
+            37,
+            32
+          ]
+        },
+        "transfer": {
+          "desktop": {
+            "totalBytes": 437196,
+            "jsBytes": 48282,
+            "fontBytes": 362713,
+            "imageBytes": 1375,
+            "cssBytes": 21178,
+            "requests": 22
+          },
+          "mobile": {
+            "totalBytes": 333138,
+            "jsBytes": 48313,
+            "fontBytes": 258778,
+            "imageBytes": 1508,
+            "cssBytes": 20884,
+            "requests": 18
+          },
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1375
+            }
+          ]
+        }
+      },
+      "interactionConstrainedMobile": {
+        "runs": 2,
+        "ask": {
+          "longTaskTotalMs": {
+            "median": 356.5,
+            "range": [
+              308,
+              405
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 214,
+            "range": [
+              168,
+              260
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 22.5,
+            "range": [
+              21,
+              24
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 233.35,
+            "range": [
+              183.3,
+              283.4
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 1658.5,
+            "range": [
+              1631,
+              1686
+            ],
+            "n": 2
+          }
+        },
+        "interact": {
+          "longTaskTotalMs": {
+            "median": 663.5,
+            "range": [
+              595,
+              732
+            ],
+            "n": 2
+          },
+          "longTaskMaxMs": {
+            "median": 381.5,
+            "range": [
+              341,
+              422
+            ],
+            "n": 2
+          },
+          "missedFrames": {
+            "median": 35.5,
+            "range": [
+              30,
+              41
+            ],
+            "n": 2
+          },
+          "maxFrameGapMs": {
+            "median": 391.6,
+            "range": [
+              350,
+              433.2
+            ],
+            "n": 2
+          },
+          "cls": {
+            "median": 0,
+            "range": [
+              0,
+              0
+            ],
+            "n": 2
+          },
+          "wallMs": {
+            "median": 4916,
+            "range": [
+              4895,
+              4937
+            ],
+            "n": 2
+          }
+        },
+        "askResult": "mobile chat view: AI reply rendered, sumbar filled; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, engli",
+        "interactResult": "city chip edited; 10:14직접 수정 · 도시 없음 → 골드코스트경로표를 다시 계산했어요",
+        "errors": [],
+        "hostLoadPct": [
+          55,
+          26
+        ]
+      },
+      "traceUnthrottledDesktop": {
+        "ask": {
+          "tasks": 742,
+          "longTasksOver50ms": 1,
+          "byEvent": {
+            "EvaluateScript": {
+              "ms": 18,
+              "n": 4,
+              "max": 9
+            },
+            "PrePaint": {
+              "ms": 16,
+              "n": 108,
+              "max": 4
+            },
+            "Paint": {
+              "ms": 35,
+              "n": 100,
+              "max": 3
+            },
+            "Layerize": {
+              "ms": 9,
+              "n": 71,
+              "max": 0
+            },
+            "HitTest": {
+              "ms": 3,
+              "n": 36,
+              "max": 0
+            },
+            "EventDispatch": {
+              "ms": 313,
+              "n": 442,
+              "max": 75
+            },
+            "FireAnimationFrame": {
+              "ms": 10,
+              "n": 35,
+              "max": 2
+            },
+            "FunctionCall": {
+              "ms": 119,
+              "n": 175,
+              "max": 75
+            },
+            "UpdateLayoutTree": {
+              "ms": 35,
+              "n": 331,
+              "max": 2
+            },
+            "Layout": {
+              "ms": 124,
+              "n": 281,
+              "max": 48
+            },
+            "ParseHTML": {
+              "ms": 1,
+              "n": 8,
+              "max": 1
+            },
+            "TimerFire": {
+              "ms": 0,
+              "n": 3,
+              "max": 0
+            }
+          }
+        },
+        "interact": {
+          "tasks": 999,
+          "longTasksOver50ms": 0,
+          "byEvent": {
+            "PrePaint": {
+              "ms": 52,
+              "n": 250,
+              "max": 39
+            },
+            "Layerize": {
+              "ms": 6,
+              "n": 219,
+              "max": 0
+            },
+            "HitTest": {
+              "ms": 2,
+              "n": 30,
+              "max": 0
+            },
+            "EventDispatch": {
+              "ms": 30,
+              "n": 59,
+              "max": 21
+            },
+            "MinorGC": {
+              "ms": 1,
+              "n": 1,
+              "max": 1
+            },
+            "V8.GC_SCAVENGER": {
+              "ms": 1,
+              "n": 1,
+              "max": 1
+            },
+            "MajorGC": {
+              "ms": 2,
+              "n": 1,
+              "max": 2
+            },
+            "FireAnimationFrame": {
+              "ms": 37,
+              "n": 208,
+              "max": 0
+            },
+            "FunctionCall": {
+              "ms": 61,
+              "n": 241,
+              "max": 21
+            },
+            "UpdateLayoutTree": {
+              "ms": 25,
+              "n": 233,
+              "max": 4
+            },
+            "Layout": {
+              "ms": 38,
+              "n": 12,
+              "max": 23
+            },
+            "ParseHTML": {
+              "ms": 1,
+              "n": 10,
+              "max": 0
+            },
+            "Paint": {
+              "ms": 31,
+              "n": 70,
+              "max": 4
+            },
+            "TimerFire": {
+              "ms": 1,
+              "n": 6,
+              "max": 0
+            }
+          }
+        },
+        "topJsSelfTimeAsk": [
+          {
+            "fn": "get scrollHeight :0",
+            "ms": 73,
+            "pct": 4.4
+          },
+          {
+            "fn": "evaluate :364",
+            "ms": 3,
+            "pct": 0.2
+          },
+          {
+            "fn": "query :5867",
+            "ms": 2,
+            "pct": 0.1
+          },
+          {
+            "fn": "(garbage collector) :0",
+            "ms": 2,
+            "pct": 0.1
+          }
+        ],
+        "topJsSelfTimeInteract": [
+          {
+            "fn": "refocusChip route.js:982",
+            "ms": 12,
+            "pct": 0.3
+          },
+          {
+            "fn": "renderRoute route.js:499",
+            "ms": 8,
+            "pct": 0.2
+          },
+          {
+            "fn": "getBoundingClientRect :0",
+            "ms": 5,
+            "pct": 0.1
+          }
+        ]
+      },
+      "firstPassContended": {
+        "note": "first serial pass, 2026-12-10 ~09:2x–09:5x, while other review jobs ran; kept for transparency, not used for conclusions",
+        "loadLcpDesktop": [
+          2468,
+          4036,
+          2112
+        ],
+        "loadLcpConstrained": [
+          8172,
+          2232
+        ],
+        "askLongTaskTotalConstrained": [
+          14016,
+          1613
+        ],
+        "interactLongTaskTotalConstrained": [
+          12568,
+          5992
+        ],
+        "desktopUnthrottledInteraction": [
+          {
+            "askLongTaskTotalMs": 1646,
+            "interactLongTaskTotalMs": 101
+          }
+        ]
+      },
+      "interruption": {
+        "fieldLeftover": "",
+        "state": {
+          "goldCoastMentions": 10,
+          "has30000": true,
+          "m1Echo": true,
+          "m2Echo": true,
+          "busy": false,
+          "focus": "textarea#composer-input"
+        }
+      },
+      "fixes": {
+        "interactName": "city chip → editor → choose 골드코스트, wait for recalculation",
+        "findings": [
+          "**Lightest and most stable concept.** ~425 KB transferred (Pretendard dynamic subset + IBM Plex Mono ~350 KB of fonts, JS 47 KB, no raster images). Constrained LCP 2.03–2.08 s, CLS ≤ 0.025, load long tasks 0.71–0.86 s.",
+          "**Assumption edit under 4× CPU: 595–732 ms of long tasks, longest 341–422 ms, frame gaps 350–433 ms.** Trace: the recalculation itself is cheap (`renderRoute` 8 ms, `refocusChip` 12 ms, unthrottled). The long task is style, layout and pre-paint of the re-rendered slip (PrePaint max 39 ms unthrottled). During `ask`, `get scrollHeight` (73 ms of self-time) points at the log auto-scroll or textarea autosize reading layout after each DOM write. Smallest fix: read `scrollHeight` once per frame (`requestAnimationFrame`) after the DOM writes, and update the slip rows in place instead of replacing the slip."
+        ],
+        "impression": "Edits feel immediate on desktop; under 4× CPU the slip updates with one visible hitch.",
+        "interruption": "Two follow-ups 150 ms apart: **both were accepted and processed** (budget then city; both echoed, field empty, focus kept in the composer). This was the only concept of the four probed to handle it cleanly."
+      }
+    }
+  }
+}

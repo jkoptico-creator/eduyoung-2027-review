@@ -1,0 +1,185 @@
+{
+ "note": "fact = observed or measured in this review · inference = reviewer judgement from the evidence. Dossier and Atlas are paused and not included.",
+ "rows": [
+  {
+   "cause": "Reference interpretation (feature kept, visual idea dropped)",
+   "cells": {
+    "ahead": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Scrubber kept; the anchored painting at full scale is gone"
+    },
+    "guide": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "AI-in-search kept; photo-led composition, seasons and region map dropped"
+    },
+    "route": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Assumptions to receipt kept; filled one-field composition lost"
+    }
+   }
+  },
+  {
+   "cause": "Shared consultation logic (engine)",
+   "cells": {
+    "ahead": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Budget dropped, living cost not asked, re-asks English, one city"
+    },
+    "guide": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Budget dropped, living cost not asked, one city"
+    },
+    "route": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Budget dropped, living cost not asked, one city; changing city alters little"
+    }
+   }
+  },
+  {
+   "cause": "Customer-facing prototype commentary",
+   "cells": {
+    "ahead": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "\"데모\" pill beside the logo on load (71 copy findings)"
+    },
+    "guide": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "\"AI 답변은 데모예요\" under the search box (69 findings)"
+    },
+    "route": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Demo badge beside the H1; portal says \"상담 신청 · 완료\" (69 findings)"
+    }
+   }
+  },
+  {
+   "cause": "Branding (replacement brand experiment)",
+   "cells": {
+    "ahead": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Own palette and type; stacked logo has no role; no Ü mascot"
+    },
+    "guide": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Road-sign green and system type replace EduYoung"
+    },
+    "route": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Grey and blue instrument; no EduYoung voice or mascot"
+    }
+   }
+  },
+  {
+   "cause": "Media (search scope and use)",
+   "cells": {
+    "ahead": {
+     "level": "secondary",
+     "basis": "inference",
+     "note": "Wikimedia postcards; EduYoung city shoots overlooked"
+    },
+    "guide": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "No home image above 64x48 px; own Brisbane and Sydney shoots unused"
+    },
+    "route": {
+     "level": "none",
+     "basis": "inference",
+     "note": "Imagery is not the central issue"
+    }
+   }
+  },
+  {
+   "cause": "Composition and hierarchy",
+   "cells": {
+    "ahead": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Hairline numeral and empty months dominate"
+    },
+    "guide": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Directory panels outrank the place"
+    },
+    "route": {
+     "level": "primary",
+     "basis": "fact",
+     "note": "Empty three-pane tool with no headline"
+    }
+   }
+  },
+  {
+   "cause": "Korean typography",
+   "cells": {
+    "ahead": {
+     "level": "secondary",
+     "basis": "inference",
+     "note": "Serif voice of the reference not carried"
+    },
+    "guide": {
+     "level": "secondary",
+     "basis": "inference",
+     "note": "System sans, sign-like; little hierarchy"
+    },
+    "route": {
+     "level": "secondary",
+     "basis": "inference",
+     "note": "Small UI type; no headline scale"
+    }
+   }
+  },
+  {
+   "cause": "Copy (voice)",
+   "cells": {
+    "ahead": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Clean Korean but not EduYoung's voice; repeated empty-month line"
+    },
+    "guide": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Clean but generic; established eduyoung.com lines unused"
+    },
+    "route": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Template reasons (KINHIVE) not specific to the student"
+    }
+   }
+  },
+  {
+   "cause": "Motion",
+   "cells": {
+    "ahead": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "GSAP walk flashes 5 months in ~1 s; release ignores fling; edge rail captures scroll"
+    },
+    "guide": {
+     "level": "none",
+     "basis": "fact",
+     "note": "Little motion; atmosphere loss is compositional"
+    },
+    "route": {
+     "level": "secondary",
+     "basis": "fact",
+     "note": "Change marks wiped within ~1.35 s; quick edits lose the original value"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "file": "d01-first-viewport.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:43.417Z",
+    "viewport": "1440x900",
+    "action": "desktop first stable viewport (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "demo badge + chat__demo visible above the fold"
+  },
+  {
+    "file": "d02-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:43.598Z",
+    "viewport": "1440x900",
+    "action": "desktop full page (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d04-nursing-reply.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:46.731Z",
+    "viewport": "1440x900",
+    "action": "typed mandatory nursing question, reply + route slip (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d05-route-slip.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:46.941Z",
+    "viewport": "1440x900",
+    "action": "route slip with questions open (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d06-compare.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:47.681Z",
+    "viewport": "1440x900",
+    "action": "side-by-side compare (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d07-editor.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:48.675Z",
+    "viewport": "1440x900",
+    "action": "chip editor open (city) (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d08-recalc.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:49.812Z",
+    "viewport": "1440x900",
+    "action": "after editing city to Gold Coast (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d09-followups.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T22:59:54.989Z",
+    "viewport": "1440x900",
+    "action": "follow-up questions (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d11-advisor-pre.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#advisor",
+    "date": "2026-12-09T23:00:03.252Z",
+    "viewport": "1440x900",
+    "action": "handover pre-submission (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d12-advisor-after.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#advisor",
+    "date": "2026-12-09T23:00:05.648Z",
+    "viewport": "1440x900",
+    "action": "after \"신청서 미리보기\" (LIVE, nothing sent)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d13-portal.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#portal",
+    "date": "2026-12-09T23:00:06.902Z",
+    "viewport": "1440x900",
+    "action": "portal preview (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d15-spot-reply.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#route",
+    "date": "2026-12-09T23:00:14.856Z",
+    "viewport": "1440x900",
+    "action": "typed Gold Coast parent question (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "d16-spot-route.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#route",
+    "date": "2026-12-09T23:00:22.450Z",
+    "viewport": "1440x900",
+    "action": "spot-check route slip (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "m01-first-viewport.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T23:01:01.360Z",
+    "viewport": "390x844",
+    "action": "mobile 390x844 first viewport (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "m02-composer-focus.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T23:01:02.410Z",
+    "viewport": "390x844",
+    "action": "mobile composer focused (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "m03-nursing-chat.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T23:01:10.146Z",
+    "viewport": "390x844",
+    "action": "mobile nursing reply (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "m04-route.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#route",
+    "date": "2026-12-09T23:01:13.933Z",
+    "viewport": "390x844",
+    "action": "mobile route view (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "m05-sheet.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#route",
+    "date": "2026-12-09T23:01:17.434Z",
+    "viewport": "390x844",
+    "action": "mobile editor sheet (start) (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "m06-advisor.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#advisor",
+    "date": "2026-12-09T23:01:20.592Z",
+    "viewport": "390x844",
+    "action": "mobile handover (LIVE)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  }
+]

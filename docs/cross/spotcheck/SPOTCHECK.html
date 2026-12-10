@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Spot-check journeys: independent re-run on 2026-12-10 (LIVE)</title>
+<style>
+body{font:15px/1.65 "Noto Sans KR",system-ui,sans-serif;color:#1d1d1b;background:#fafaf8;margin:0}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 80px}
+a{color:#0b5f62}h1{font-size:28px;line-height:1.25}h2{margin-top:2.2em;border-top:1px solid #ddd;padding-top:1em}
+.tw{overflow-x:auto;margin:1em 0}table{border-collapse:collapse;font-size:13.5px;min-width:100%}th,td{border:1px solid #ddd;padding:6px 8px;vertical-align:top;text-align:left}th{background:#f0f0ec}
+code{background:#eee;padding:1px 4px;border-radius:3px;font-size:.92em}pre{background:#1d1d1b;color:#eee;padding:14px;overflow:auto;border-radius:6px}pre code{background:none}
+blockquote{border-left:3px solid #2db8bc;margin:1em 0;padding:.2em 1em;background:#fff}
+img{max-width:100%;border:1px solid #ddd}.back{font-size:13px}
+</style></head><body><main><p class="back"><a href="../../../index.html">← Review board</a></p><h1 id="spot-check-journeys-independent-re-run-on-2026-12-10-live">Spot-check journeys: independent re-run on 2026-12-10 (LIVE)</h1>
+<p>On 2026-12-10 the review lead ran the original team's own live journey suites (<code>10_concepts-2027/tools/live-*.js</code>) again, unchanged, against the GitHub Pages deployments. They cover:</p>
+<ul><li>the Melbourne accounting graduate (March);</li><li>the Gold Coast parent of a secondary student;</li><li>the Brisbane nursing student choosing between English first and direct entry;</li><li>plus mobile, 360px, reduced motion and print checks.</li></ul>
+<p>The team reported 219/219 on 2026-12-09.</p>
+<div class="tw"><table><thead><tr><th>Site</th><th>Result 2026-12-10</th><th>Log</th></tr></thead><tbody><tr><td>Ahead</td><td><strong>37/38</strong>: E6 FAILED</td><td><code>live-ahead-tests-2026-12-10.log</code></td></tr><tr><td>Atlas</td><td>42/42</td><td><code>live-atlas-journeys-2026-12-10.log</code></td></tr><tr><td>Dossier</td><td>48/48</td><td><code>live-dossier-test-2026-12-10.log</code></td></tr><tr><td>Guide</td><td>49/49</td><td><code>live-guide-tests-2026-12-10.log</code></td></tr><tr><td>Route</td><td>42/42 (no console errors)</td><td><code>live-route-journeys-2026-12-10.log</code></td></tr></tbody></table></div>
+<p><strong>Independently observed defect (Ahead, E6, rapid repeat sends).</strong> Pressing send repeatedly in quick succession posts one message, as intended. It also shows the false error "한 줄이라도 적어 주세요. 예: 멜버른에서 회계, 3월 시작" ("Please write at least one line"), even though the student did write a question. The same check passed on 2026-12-09, so the defect is timing-dependent (a race). It fits the client's interruption criterion (check 10).</p>
+<p><strong>Limits of these suites:</strong></p>
+<ul><li>They are the original team's own tests. They check what the team chose to check, and they use prepared inputs, not the client's typed nursing question; the pair reviewers test that one separately.</li><li>A pass here means the functions run. It does not show that the design is good.</li><li>Side effect, for the record: the Dossier suite writes its print test file to <code>10_concepts-2027/sites/dossier/review/print-j1.pdf</code> on every run, so this re-run regenerated that local test artefact. No source file, repository or deployment changed.</li></ul></main></body></html>

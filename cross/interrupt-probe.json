@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10T00:08:29.938Z",
+  "method": "desktop 1440x900 unthrottled; after adapter.ask(), focus composer, type M1 + submit, wait 150 ms, type M2 + submit; read state after 8 s",
+  "M1": "예산을 30,000호주달러로 바꿀게요.",
+  "M2": "도시는 골드코스트로 할게요.",
+  "sites": {
+    "ahead": {
+      "fieldLeftover": "도시는 골드코스트로 할게요.",
+      "state": {
+        "goldCoastMentions": 2,
+        "has30000": true,
+        "m1Echo": true,
+        "m2Echo": false,
+        "busy": false,
+        "focus": "textarea#ask-field"
+      }
+    },
+    "atlas": {
+      "error": "locator.scrollIntoViewIfNeeded: Timeout 29994.776ms exceeded.\nCall log:\n\u001b[2m  - attempting scroll into view action\u001b[22m\n\u001b[2m    2 × waiting for element to be stable\u001b[22m\n\u001b[2m      - element is not vis"
+    },
+    "dossier": {
+      "fieldLeftover": "도시는 골드코스트로 할게요.",
+      "state": {
+        "goldCoastMentions": 4,
+        "has30000": false,
+        "m1Echo": false,
+        "m2Echo": false,
+        "busy": false,
+        "focus": "div#qnote"
+      }
+    },
+    "route": {
+      "fieldLeftover": "",
+      "state": {
+        "goldCoastMentions": 10,
+        "has30000": true,
+        "m1Echo": true,
+        "m2Echo": true,
+        "busy": false,
+        "focus": "textarea#composer-input"
+      }
+    }
+  }
+}

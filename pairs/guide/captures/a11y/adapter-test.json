@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09T23:38:08.567Z",
+  "note": "unthrottled single run, no timing recorded",
+  "res": {
+    "desktop": {
+      "ask": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+      "interact": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.",
+      "ok": true
+    },
+    "mobile": {
+      "ask": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+      "interact": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.",
+      "ok": true
+    }
+  }
+}

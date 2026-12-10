@@ -1,0 +1,33 @@
+{
+  "url": "https://www.sofihealth.com/",
+  "date": "2026-12-09T23:20:17.440Z",
+  "label": "LIVE",
+  "method": "CDP Page.startScreencast in headed Chromium; frames re-timed from metadata.timestamp",
+  "frames": 1067,
+  "firstFrameTs": 1796858246.584546,
+  "spanS": 19.21,
+  "meanFps": 55.6,
+  "maxFrameGapS": 3.25,
+  "marksSecondsFromNavigation": [
+    [
+      "domcontentloaded",
+      1.83
+    ],
+    [
+      "scroll-start",
+      16.05
+    ],
+    [
+      "scroll-input-end",
+      16.85
+    ],
+    [
+      "end",
+      20.88
+    ]
+  ],
+  "clips": {
+    "ref-sofi-opening.mp4": "0-15 s from first frame, no input",
+    "ref-sofi-first-scroll.mp4": "starts 14.6 s; wheel input begins at 1.5 s into the clip"
+  }
+}

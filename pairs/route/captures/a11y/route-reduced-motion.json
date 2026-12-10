@@ -1,0 +1,188 @@
+{
+  "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+  "date": "2026-12-09T23:28:26.911Z",
+  "runs": {
+    "reduced-desktop": {
+      "sendAnims": [],
+      "ghosts": 0,
+      "probeAfterSend": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      },
+      "content": {
+        "aiMsg": true,
+        "quick": 3,
+        "slip": true,
+        "sumbar": "경로 B영어 먼저46–51개월질문 7개, 눌러서 경로표 보기",
+        "chips": [
+          "도시 정하기",
+          "분야 간호",
+          "시작 2027.07",
+          "영어 정하기",
+          "상황 정하기"
+        ],
+        "opacity0": 0
+      },
+      "editAnims": [],
+      "afterEdit": {
+        "chips": [
+          "city=정하기",
+          "field=간호",
+          "start=2027.10",
+          "english=정하기",
+          "applicant=정하기"
+        ],
+        "msgs": [
+          "msg msg--sys :: 09:28 직접 수정 · 시작 2027.07 → 2027.10 총 기간 46–51개월 → 49–54개월"
+        ],
+        "wasVisible": [
+          "7개월 anim=none",
+          "2027.07 anim=none",
+          "46–51개월 anim=none",
+          "2030.10–2031.03 anim=none"
+        ],
+        "changed": 4
+      },
+      "probeAfterEdit": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      }
+    },
+    "default-desktop": {
+      "sendAnims": [
+        "Animation:waapi:li.msg (220ms)",
+        "Animation:waapi:span.slip__spine-ink (520ms)",
+        "Animation:waapi:button.token (460ms)",
+        "CSSTransition:background-color:button.chip (600ms)",
+        "CSSTransition:border-bottom-color:button.chip (200ms)",
+        "CSSTransition:border-left-color:button.chip (200ms)",
+        "CSSTransition:border-right-color:button.chip (200ms)",
+        "CSSTransition:border-top-color:button.chip (200ms)"
+      ],
+      "ghosts": 0,
+      "probeAfterSend": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      },
+      "content": {
+        "aiMsg": true,
+        "quick": 3,
+        "slip": true,
+        "sumbar": "경로 B영어 먼저46–51개월질문 7개, 눌러서 경로표 보기",
+        "chips": [
+          "도시 정하기",
+          "분야 간호",
+          "시작 2027.07",
+          "영어 정하기",
+          "상황 정하기"
+        ],
+        "opacity0": 0
+      },
+      "editAnims": [
+        "CSSTransition:border-bottom-color:button.chip (200ms)",
+        "CSSTransition:border-left-color:button.chip (200ms)",
+        "CSSTransition:border-right-color:button.chip (200ms)",
+        "CSSTransition:border-top-color:button.chip (200ms)",
+        "Animation:waapi:div#editor.editor (180ms)",
+        "CSSAnimation:was-out:s.was (2600ms)",
+        "Animation:waapi:li.msg (220ms)",
+        "Animation:waapi:span.val (260ms)",
+        "CSSTransition:background-color:button.chip (600ms)"
+      ],
+      "afterEdit": {
+        "chips": [
+          "city=정하기",
+          "field=간호",
+          "start=2027.10",
+          "english=정하기",
+          "applicant=정하기"
+        ],
+        "msgs": [
+          "msg msg--sys :: 09:29 직접 수정 · 시작 2027.07 → 2027.10 총 기간 46–51개월 → 49–54개월"
+        ],
+        "wasVisible": [],
+        "changed": 0
+      },
+      "probeAfterEdit": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      }
+    },
+    "reduced-mobile": {
+      "sendAnims": [],
+      "ghosts": 0,
+      "probeAfterSend": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      },
+      "content": {
+        "aiMsg": true,
+        "quick": 3,
+        "slip": false,
+        "sumbar": "경로 B\n영어 먼저\n46–51개월\n질문 7개\n, 눌러서 경로표 보기",
+        "chips": [
+          "도시정하기",
+          "분야간호",
+          "시작2027.07",
+          "영어정하기",
+          "상황정하기"
+        ],
+        "opacity0": 0
+      },
+      "editAnims": [],
+      "afterEdit": {
+        "chips": [
+          "city=정하기",
+          "field=간호",
+          "start=2027.10",
+          "english=정하기",
+          "applicant=정하기"
+        ],
+        "msgs": [
+          "msg msg--sys :: 09:29직접 수정 · 시작 2027.07 → 2027.10총 기간 46–51개월 → 49–54개월"
+        ],
+        "wasVisible": [
+          "7개월 anim=none",
+          "2027.07 anim=none",
+          "46–51개월 anim=none",
+          "2030.10–2031.03 anim=none"
+        ],
+        "changed": 4
+      },
+      "probeAfterEdit": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      }
+    }
+  }
+}

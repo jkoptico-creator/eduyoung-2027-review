@@ -1,0 +1,1242 @@
+{
+  "date": "2026-12-10T00:07:41.906Z",
+  "method": "round-robin across sites; desktop 1440x900 unthrottled; mobile 390x844 touch with CDP Emulation.setCPUThrottlingRate 4 + Network.emulateNetworkConditions DevTools Fast 3G (562.5 ms RTT, 180,000 B/s down, 84,375 B/s up), cache disabled",
+  "load": {
+    "ahead": {
+      "unthrottledDesktop": [
+        {
+          "hostLoadPct": 26,
+          "loadWallMs": 996,
+          "ttfb": 356,
+          "fcp": 812,
+          "lcp": 1032,
+          "lcpEl": "span.span-n",
+          "cls": 0.1237,
+          "longTaskTotalMs": 114,
+          "longTaskMax": 114,
+          "longTaskCount": 1,
+          "missedFrames": 9,
+          "maxFrameGapMs": 116.7,
+          "bytes": 429371,
+          "jsBytes": 74128,
+          "fontBytes": 325628,
+          "imageBytes": 3002,
+          "cssBytes": 22829,
+          "requests": 23,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1542
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1460
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 16,
+          "loadWallMs": 561,
+          "ttfb": 94,
+          "fcp": 460,
+          "lcp": 588,
+          "lcpEl": "span.span-n",
+          "cls": 0.1134,
+          "longTaskTotalMs": 131,
+          "longTaskMax": 71,
+          "longTaskCount": 2,
+          "missedFrames": 8,
+          "maxFrameGapMs": 100,
+          "bytes": 429365,
+          "jsBytes": 74296,
+          "fontBytes": 325624,
+          "imageBytes": 2837,
+          "cssBytes": 22826,
+          "requests": 23,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1439
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1398
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 37,
+          "loadWallMs": 623,
+          "ttfb": 69,
+          "fcp": 556,
+          "lcp": 748,
+          "lcpEl": "span.span-n",
+          "cls": 0.1091,
+          "longTaskTotalMs": 302,
+          "longTaskMax": 170,
+          "longTaskCount": 3,
+          "missedFrames": 19,
+          "maxFrameGapMs": 183.3,
+          "bytes": 429332,
+          "jsBytes": 74008,
+          "fontBytes": 325690,
+          "imageBytes": 3003,
+          "cssBytes": 22845,
+          "requests": 23,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1607
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1396
+            }
+          ]
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "hostLoadPct": 24,
+          "loadWallMs": 3876,
+          "ttfb": 610,
+          "fcp": 2040,
+          "lcp": 2040,
+          "lcpEl": "p.human-line",
+          "cls": 0.0007,
+          "longTaskTotalMs": 1229,
+          "longTaskMax": 379,
+          "longTaskCount": 9,
+          "missedFrames": 68,
+          "maxFrameGapMs": 366.7,
+          "bytes": 377547,
+          "jsBytes": 73911,
+          "fontBytes": 273973,
+          "imageBytes": 3158,
+          "cssBytes": 22723,
+          "requests": 21,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1587
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1571
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 34,
+          "loadWallMs": 3896,
+          "ttfb": 610,
+          "fcp": 2040,
+          "lcp": 2040,
+          "lcpEl": "p.human-line",
+          "cls": 0.0006,
+          "longTaskTotalMs": 1329,
+          "longTaskMax": 396,
+          "longTaskCount": 10,
+          "missedFrames": 74,
+          "maxFrameGapMs": 399.9,
+          "bytes": 377608,
+          "jsBytes": 73912,
+          "fontBytes": 273976,
+          "imageBytes": 3171,
+          "cssBytes": 22764,
+          "requests": 21,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1600
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1571
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 9,
+          "loadWallMs": 3785,
+          "ttfb": 606,
+          "fcp": 1900,
+          "lcp": 1900,
+          "lcpEl": "p.human-line",
+          "cls": 0.0006,
+          "longTaskTotalMs": 1109,
+          "longTaskMax": 309,
+          "longTaskCount": 10,
+          "missedFrames": 63,
+          "maxFrameGapMs": 300,
+          "bytes": 377674,
+          "jsBytes": 74183,
+          "fontBytes": 274026,
+          "imageBytes": 2937,
+          "cssBytes": 22745,
+          "requests": 21,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1492
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1445
+            }
+          ]
+        }
+      ]
+    },
+    "atlas": {
+      "unthrottledDesktop": [
+        {
+          "hostLoadPct": 34,
+          "loadWallMs": 1295,
+          "ttfb": 450,
+          "fcp": 1112,
+          "lcp": 1112,
+          "lcpEl": "",
+          "cls": 0.002,
+          "longTaskTotalMs": 287,
+          "longTaskMax": 287,
+          "longTaskCount": 1,
+          "missedFrames": 2,
+          "maxFrameGapMs": 50,
+          "bytes": 636126,
+          "jsBytes": 56916,
+          "fontBytes": 562006,
+          "imageBytes": 3163,
+          "cssBytes": 10649,
+          "requests": 8,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1587
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1576
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 36,
+          "loadWallMs": 409,
+          "ttfb": 75,
+          "fcp": 432,
+          "lcp": 432,
+          "lcpEl": "h1#qTitle.qcard__title",
+          "cls": 0,
+          "longTaskTotalMs": 183,
+          "longTaskMax": 183,
+          "longTaskCount": 1,
+          "missedFrames": 0,
+          "maxFrameGapMs": 16.8,
+          "bytes": 636066,
+          "jsBytes": 56898,
+          "fontBytes": 561910,
+          "imageBytes": 3008,
+          "cssBytes": 10858,
+          "requests": 8,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1593
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1415
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 34,
+          "loadWallMs": 439,
+          "ttfb": 78,
+          "fcp": 460,
+          "lcp": 460,
+          "lcpEl": "h1#qTitle.qcard__title",
+          "cls": 0,
+          "longTaskTotalMs": 212,
+          "longTaskMax": 212,
+          "longTaskCount": 1,
+          "missedFrames": 0,
+          "maxFrameGapMs": 16.8,
+          "bytes": 635824,
+          "jsBytes": 57082,
+          "fontBytes": 561904,
+          "imageBytes": 2780,
+          "cssBytes": 10664,
+          "requests": 8,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1404
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1376
+            }
+          ]
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "hostLoadPct": 96,
+          "loadWallMs": 4831,
+          "ttfb": 624,
+          "fcp": 1712,
+          "lcp": 2636,
+          "lcpEl": "p.l-sub",
+          "cls": 0.0019,
+          "longTaskTotalMs": 790,
+          "longTaskMax": 495,
+          "longTaskCount": 3,
+          "missedFrames": 46,
+          "maxFrameGapMs": 516.7,
+          "bytes": 635880,
+          "jsBytes": 57001,
+          "fontBytes": 561928,
+          "imageBytes": 2871,
+          "cssBytes": 10688,
+          "requests": 8,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1459
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1412
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 50,
+          "loadWallMs": 4824,
+          "ttfb": 601,
+          "fcp": 1740,
+          "lcp": 2624,
+          "lcpEl": "p.l-sub",
+          "cls": 0.0003,
+          "longTaskTotalMs": 981,
+          "longTaskMax": 516,
+          "longTaskCount": 3,
+          "missedFrames": 61,
+          "maxFrameGapMs": 516.7,
+          "bytes": 635843,
+          "jsBytes": 57082,
+          "fontBytes": 561902,
+          "imageBytes": 2801,
+          "cssBytes": 10664,
+          "requests": 8,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1427
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1374
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 23,
+          "loadWallMs": 4820,
+          "ttfb": 600,
+          "fcp": 1728,
+          "lcp": 2588,
+          "lcpEl": "p.l-sub",
+          "cls": 0.0019,
+          "longTaskTotalMs": 901,
+          "longTaskMax": 521,
+          "longTaskCount": 3,
+          "missedFrames": 54,
+          "maxFrameGapMs": 516.7,
+          "bytes": 636027,
+          "jsBytes": 57085,
+          "fontBytes": 561880,
+          "imageBytes": 2960,
+          "cssBytes": 10710,
+          "requests": 8,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1585
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1375
+            }
+          ]
+        }
+      ]
+    },
+    "dossier": {
+      "unthrottledDesktop": [
+        {
+          "hostLoadPct": 34,
+          "loadWallMs": 1075,
+          "ttfb": 74,
+          "fcp": 816,
+          "lcp": 976,
+          "lcpEl": "p.goal-line",
+          "cls": 0.121,
+          "longTaskTotalMs": 521,
+          "longTaskMax": 159,
+          "longTaskCount": 5,
+          "missedFrames": 30,
+          "maxFrameGapMs": 166.7,
+          "bytes": 1311727,
+          "jsBytes": 39075,
+          "fontBytes": 1090760,
+          "imageBytes": 59937,
+          "cssBytes": 116949,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17070
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12365
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9229
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 27,
+          "loadWallMs": 1006,
+          "ttfb": 82,
+          "fcp": 792,
+          "lcp": 892,
+          "lcpEl": "p.goal-line",
+          "cls": 0.0922,
+          "longTaskTotalMs": 435,
+          "longTaskMax": 118,
+          "longTaskCount": 5,
+          "missedFrames": 26,
+          "maxFrameGapMs": 150,
+          "bytes": 1311753,
+          "jsBytes": 39106,
+          "fontBytes": 1090774,
+          "imageBytes": 59926,
+          "cssBytes": 116935,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17108
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12300
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9223
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 28,
+          "loadWallMs": 1263,
+          "ttfb": 68,
+          "fcp": 912,
+          "lcp": 1084,
+          "lcpEl": "p.goal-line",
+          "cls": 0.1192,
+          "longTaskTotalMs": 580,
+          "longTaskMax": 242,
+          "longTaskCount": 3,
+          "missedFrames": 37,
+          "maxFrameGapMs": 250,
+          "bytes": 1311820,
+          "jsBytes": 39075,
+          "fontBytes": 1090840,
+          "imageBytes": 59949,
+          "cssBytes": 116950,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17114
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12357
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9231
+            }
+          ]
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "hostLoadPct": 14,
+          "loadWallMs": 9621,
+          "ttfb": 600,
+          "fcp": 3016,
+          "lcp": 3016,
+          "lcpEl": "p#introLede.intro__lede",
+          "cls": 0.0129,
+          "longTaskTotalMs": 4617,
+          "longTaskMax": 786,
+          "longTaskCount": 16,
+          "missedFrames": 277,
+          "maxFrameGapMs": 783.4,
+          "bytes": 1309987,
+          "jsBytes": 39055,
+          "fontBytes": 1089071,
+          "imageBytes": 59933,
+          "cssBytes": 116922,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17097
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12311
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9231
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 32,
+          "loadWallMs": 9579,
+          "ttfb": 615,
+          "fcp": 3044,
+          "lcp": 3044,
+          "lcpEl": "p#introLede.intro__lede",
+          "cls": 0.0129,
+          "longTaskTotalMs": 4598,
+          "longTaskMax": 828,
+          "longTaskCount": 20,
+          "missedFrames": 270,
+          "maxFrameGapMs": 833.3,
+          "bytes": 1310040,
+          "jsBytes": 39075,
+          "fontBytes": 1089073,
+          "imageBytes": 59964,
+          "cssBytes": 116915,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17119
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12301
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9258
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 68,
+          "loadWallMs": 10248,
+          "ttfb": 600,
+          "fcp": 3092,
+          "lcp": 3092,
+          "lcpEl": "p#introLede.intro__lede",
+          "cls": 0.0129,
+          "longTaskTotalMs": 6178,
+          "longTaskMax": 1020,
+          "longTaskCount": 13,
+          "missedFrames": 371,
+          "maxFrameGapMs": 1066.5,
+          "bytes": 1310079,
+          "jsBytes": 38877,
+          "fontBytes": 1089143,
+          "imageBytes": 60155,
+          "cssBytes": 116898,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17111
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12360
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9248
+            }
+          ]
+        }
+      ]
+    },
+    "guide": {
+      "unthrottledDesktop": [
+        {
+          "hostLoadPct": 21,
+          "loadWallMs": 961,
+          "ttfb": 68,
+          "fcp": 800,
+          "lcp": 800,
+          "lcpEl": "h1#hero-title",
+          "cls": 0.0111,
+          "longTaskTotalMs": 134,
+          "longTaskMax": 134,
+          "longTaskCount": 1,
+          "missedFrames": 8,
+          "maxFrameGapMs": 133.4,
+          "bytes": 939954,
+          "jsBytes": 24375,
+          "fontBytes": 612844,
+          "imageBytes": 226551,
+          "cssBytes": 68757,
+          "requests": 56,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116801
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62893
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26733
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 54,
+          "loadWallMs": 924,
+          "ttfb": 77,
+          "fcp": 728,
+          "lcp": 728,
+          "lcpEl": "h1#hero-title",
+          "cls": 0.0107,
+          "longTaskTotalMs": 248,
+          "longTaskMax": 186,
+          "longTaskCount": 2,
+          "missedFrames": 16,
+          "maxFrameGapMs": 183.3,
+          "bytes": 940082,
+          "jsBytes": 24355,
+          "fontBytes": 612840,
+          "imageBytes": 226711,
+          "cssBytes": 68746,
+          "requests": 56,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116827
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62785
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26821
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 51,
+          "loadWallMs": 913,
+          "ttfb": 80,
+          "fcp": 876,
+          "lcp": 876,
+          "lcpEl": "h1#hero-title",
+          "cls": 0.0134,
+          "longTaskTotalMs": 297,
+          "longTaskMax": 297,
+          "longTaskCount": 1,
+          "missedFrames": 21,
+          "maxFrameGapMs": 300,
+          "bytes": 940063,
+          "jsBytes": 24268,
+          "fontBytes": 612841,
+          "imageBytes": 226783,
+          "cssBytes": 68727,
+          "requests": 56,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116938
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62794
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26663
+            }
+          ]
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "hostLoadPct": 25,
+          "loadWallMs": 5950,
+          "ttfb": 614,
+          "fcp": 2956,
+          "lcp": 2956,
+          "lcpEl": "h1#hero-title",
+          "cls": 0.0547,
+          "longTaskTotalMs": 2264,
+          "longTaskMax": 1001,
+          "longTaskCount": 18,
+          "missedFrames": 124,
+          "maxFrameGapMs": 983.4,
+          "bytes": 659910,
+          "jsBytes": 24300,
+          "fontBytes": 334299,
+          "imageBytes": 225234,
+          "cssBytes": 68632,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116912
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62798
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26685
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 74,
+          "loadWallMs": 5944,
+          "ttfb": 605,
+          "fcp": 2800,
+          "lcp": 2800,
+          "lcpEl": "h1#hero-title",
+          "cls": 0.0559,
+          "longTaskTotalMs": 1949,
+          "longTaskMax": 879,
+          "longTaskCount": 9,
+          "missedFrames": 118,
+          "maxFrameGapMs": 866.6,
+          "bytes": 660253,
+          "jsBytes": 24355,
+          "fontBytes": 334759,
+          "imageBytes": 225080,
+          "cssBytes": 68630,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116778
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62902
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26719
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 65,
+          "loadWallMs": 6004,
+          "ttfb": 616,
+          "fcp": 2752,
+          "lcp": 2752,
+          "lcpEl": "h1#hero-title",
+          "cls": 0.0563,
+          "longTaskTotalMs": 1906,
+          "longTaskMax": 805,
+          "longTaskCount": 10,
+          "missedFrames": 111,
+          "maxFrameGapMs": 800,
+          "bytes": 660516,
+          "jsBytes": 24421,
+          "fontBytes": 334836,
+          "imageBytes": 225195,
+          "cssBytes": 68621,
+          "requests": 55,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116906
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62841
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26642
+            }
+          ]
+        }
+      ]
+    },
+    "route": {
+      "unthrottledDesktop": [
+        {
+          "hostLoadPct": 21,
+          "loadWallMs": 762,
+          "ttfb": 265,
+          "fcp": 656,
+          "lcp": 740,
+          "lcpEl": "p.msg__text",
+          "cls": 0.0239,
+          "longTaskTotalMs": 134,
+          "longTaskMax": 72,
+          "longTaskCount": 2,
+          "missedFrames": 9,
+          "maxFrameGapMs": 83.3,
+          "bytes": 437196,
+          "jsBytes": 48282,
+          "fontBytes": 362713,
+          "imageBytes": 1375,
+          "cssBytes": 21178,
+          "requests": 22,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1375
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 30,
+          "loadWallMs": 542,
+          "ttfb": 63,
+          "fcp": 436,
+          "lcp": 532,
+          "lcpEl": "p.msg__text",
+          "cls": 0.0252,
+          "longTaskTotalMs": 135,
+          "longTaskMax": 70,
+          "longTaskCount": 2,
+          "missedFrames": 8,
+          "maxFrameGapMs": 83.3,
+          "bytes": 437212,
+          "jsBytes": 48302,
+          "fontBytes": 362713,
+          "imageBytes": 1590,
+          "cssBytes": 20954,
+          "requests": 22,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1590
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 33,
+          "loadWallMs": 548,
+          "ttfb": 64,
+          "fcp": 436,
+          "lcp": 480,
+          "lcpEl": "p.msg__text",
+          "cls": 0.0222,
+          "longTaskTotalMs": 130,
+          "longTaskMax": 80,
+          "longTaskCount": 2,
+          "missedFrames": 9,
+          "maxFrameGapMs": 83.3,
+          "bytes": 437160,
+          "jsBytes": 48244,
+          "fontBytes": 362715,
+          "imageBytes": 1590,
+          "cssBytes": 20958,
+          "requests": 22,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1590
+            }
+          ]
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "hostLoadPct": 13,
+          "loadWallMs": 3678,
+          "ttfb": 606,
+          "fcp": 1856,
+          "lcp": 2028,
+          "lcpEl": "p.msg__text",
+          "cls": 0.0002,
+          "longTaskTotalMs": 808,
+          "longTaskMax": 338,
+          "longTaskCount": 6,
+          "missedFrames": 58,
+          "maxFrameGapMs": 333.3,
+          "bytes": 333138,
+          "jsBytes": 48313,
+          "fontBytes": 258778,
+          "imageBytes": 1508,
+          "cssBytes": 20884,
+          "requests": 18,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1508
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 37,
+          "loadWallMs": 3684,
+          "ttfb": 613,
+          "fcp": 1888,
+          "lcp": 2076,
+          "lcpEl": "p.msg__text",
+          "cls": 0.0002,
+          "longTaskTotalMs": 709,
+          "longTaskMax": 340,
+          "longTaskCount": 5,
+          "missedFrames": 45,
+          "maxFrameGapMs": 333.4,
+          "bytes": 333075,
+          "jsBytes": 48258,
+          "fontBytes": 258733,
+          "imageBytes": 1578,
+          "cssBytes": 20853,
+          "requests": 18,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1578
+            }
+          ]
+        },
+        {
+          "hostLoadPct": 32,
+          "loadWallMs": 3675,
+          "ttfb": 624,
+          "fcp": 1836,
+          "lcp": 2056,
+          "lcpEl": "p.msg__text",
+          "cls": 0.0002,
+          "longTaskTotalMs": 855,
+          "longTaskMax": 298,
+          "longTaskCount": 6,
+          "missedFrames": 53,
+          "maxFrameGapMs": 300,
+          "bytes": 333124,
+          "jsBytes": 48401,
+          "fontBytes": 258778,
+          "imageBytes": 1423,
+          "cssBytes": 20873,
+          "requests": 18,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1423
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "interaction": {
+    "ahead": [
+      {
+        "hostLoadPct": 22,
+        "askResult": "completed plan after 3 typed turns; 13 months; focused month index 7 (2027년 7월, 오늘부터 7개월 뒤: 시작 희망 달, 오리엔테이션·개강, 장면 1개)",
+        "ask": {
+          "wallMs": 4628,
+          "longTaskCount": 7,
+          "longTaskTotalMs": 1848,
+          "longTaskMax": 566,
+          "cls": 0.0259,
+          "missedFrames": 113,
+          "maxFrameGapMs": 1016.6,
+          "gapsOver50": 6,
+          "frames": 427
+        },
+        "interactResult": "rail touch drag: month index 7 -> 12 (2027년 12월, 오늘부터 12개월 뒤: 첫 학기가 끝나는 달, 확인 필요 1개)",
+        "interact": {
+          "wallMs": 1868,
+          "longTaskCount": 1,
+          "longTaskTotalMs": 62,
+          "longTaskMax": 62,
+          "cls": 0.0009,
+          "missedFrames": 5,
+          "maxFrameGapMs": 49.9,
+          "gapsOver50": 0,
+          "frames": 155
+        }
+      },
+      {
+        "hostLoadPct": 37,
+        "askResult": "completed plan after 3 typed turns; 13 months; focused month index 7 (2027년 7월, 오늘부터 7개월 뒤: 시작 희망 달, 오리엔테이션·개강, 장면 1개)",
+        "ask": {
+          "wallMs": 3984,
+          "longTaskCount": 8,
+          "longTaskTotalMs": 1432,
+          "longTaskMax": 542,
+          "cls": 0.0252,
+          "missedFrames": 94,
+          "maxFrameGapMs": 883.4,
+          "gapsOver50": 5,
+          "frames": 385
+        },
+        "interactResult": "rail touch drag: month index 7 -> 12 (2027년 12월, 오늘부터 12개월 뒤: 첫 학기가 끝나는 달, 확인 필요 1개)",
+        "interact": {
+          "wallMs": 1917,
+          "longTaskCount": 0,
+          "longTaskTotalMs": 0,
+          "longTaskMax": 0,
+          "cls": 0.0009,
+          "missedFrames": 1,
+          "maxFrameGapMs": 33.3,
+          "gapsOver50": 0,
+          "frames": 162
+        }
+      }
+    ],
+    "atlas": [
+      {
+        "hostLoadPct": 34,
+        "askResult": "completed plan rendered (list view): 3 route lanes / 3 list options; follow-ups answered: 브리즈번 -> 점수 없음",
+        "ask": {
+          "wallMs": 2231,
+          "longTaskCount": 5,
+          "longTaskTotalMs": 778,
+          "longTaskMax": 314,
+          "cls": 0,
+          "missedFrames": 46,
+          "maxFrameGapMs": 350,
+          "gapsOver50": 3,
+          "frames": 273
+        },
+        "interactResult": "map panned 200px on screen by one-finger touch drag and zoomed in once via #zoomIn (55% -> 74%); camera settled",
+        "interact": {
+          "wallMs": 2490,
+          "longTaskCount": 2,
+          "longTaskTotalMs": 445,
+          "longTaskMax": 388,
+          "cls": 0,
+          "missedFrames": 27,
+          "maxFrameGapMs": 399.9,
+          "gapsOver50": 1,
+          "frames": 515
+        }
+      },
+      {
+        "hostLoadPct": 42,
+        "askResult": "completed plan rendered (list view): 3 route lanes / 3 list options; follow-ups answered: 브리즈번 -> 점수 없음",
+        "ask": {
+          "wallMs": 1994,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 649,
+          "longTaskMax": 410,
+          "cls": 0,
+          "missedFrames": 40,
+          "maxFrameGapMs": 416.6,
+          "gapsOver50": 3,
+          "frames": 257
+        },
+        "interactResult": "map panned 200px on screen by one-finger touch drag and zoomed in once via #zoomIn (55% -> 74%); camera settled",
+        "interact": {
+          "wallMs": 2368,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 530,
+          "longTaskMax": 412,
+          "cls": 0,
+          "missedFrames": 29,
+          "maxFrameGapMs": 416.6,
+          "gapsOver50": 1,
+          "frames": 485
+        }
+      }
+    ],
+    "dossier": [
+      {
+        "hostLoadPct": 38,
+        "askResult": "plan rewritten (7 sections, TOC \"질문 1개 남음\", mode draft); title \"간호 · 도시 미정 · 2027년 7월\"; status \"1·2·3·4·5·6·7절을 고쳤어요. 질문",
+        "ask": {
+          "wallMs": 2515,
+          "longTaskCount": 5,
+          "longTaskTotalMs": 611,
+          "longTaskMax": 220,
+          "cls": 0,
+          "missedFrames": 47,
+          "maxFrameGapMs": 249.9,
+          "gapsOver50": 5,
+          "frames": 305
+        },
+        "interactResult": "follow-up via top composer #askText (TOC hidden at this width): title \"간호 · 골드코스트 · 2027년 7월\"; TOC \"질문 1개 남음\"; status \"1",
+        "interact": {
+          "wallMs": 1543,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 296,
+          "longTaskMax": 139,
+          "cls": 0,
+          "missedFrames": 22,
+          "maxFrameGapMs": 150,
+          "gapsOver50": 3,
+          "frames": 111
+        }
+      },
+      {
+        "hostLoadPct": 63,
+        "askResult": "plan rewritten (7 sections, TOC \"질문 1개 남음\", mode draft); title \"간호 · 도시 미정 · 2027년 7월\"; status \"1·2·3·4·5·6·7절을 고쳤어요. 질문",
+        "ask": {
+          "wallMs": 2767,
+          "longTaskCount": 8,
+          "longTaskTotalMs": 856,
+          "longTaskMax": 188,
+          "cls": 0,
+          "missedFrames": 63,
+          "maxFrameGapMs": 200,
+          "gapsOver50": 8,
+          "frames": 303
+        },
+        "interactResult": "follow-up via top composer #askText (TOC hidden at this width): title \"간호 · 골드코스트 · 2027년 7월\"; TOC \"질문 1개 남음\"; status \"1",
+        "interact": {
+          "wallMs": 1818,
+          "longTaskCount": 4,
+          "longTaskTotalMs": 662,
+          "longTaskMax": 402,
+          "cls": 0,
+          "missedFrames": 46,
+          "maxFrameGapMs": 399.9,
+          "gapsOver50": 5,
+          "frames": 293
+        }
+      }
+    ],
+    "guide": [
+      {
+        "hostLoadPct": 34,
+        "askResult": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+        "ask": {
+          "wallMs": 12863,
+          "longTaskCount": 0,
+          "longTaskTotalMs": 0,
+          "longTaskMax": 0,
+          "cls": 0,
+          "missedFrames": 140,
+          "maxFrameGapMs": 666.6,
+          "gapsOver50": 14,
+          "frames": 105
+        },
+        "interactResult": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 ",
+        "interact": {
+          "wallMs": 904,
+          "longTaskCount": 5,
+          "longTaskTotalMs": 728,
+          "longTaskMax": 275,
+          "cls": 0,
+          "missedFrames": 42,
+          "maxFrameGapMs": 333.4,
+          "gapsOver50": 4,
+          "frames": 60
+        }
+      },
+      {
+        "hostLoadPct": 51,
+        "askResult": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+        "ask": {
+          "wallMs": 13297,
+          "longTaskCount": 0,
+          "longTaskTotalMs": 0,
+          "longTaskMax": 0,
+          "cls": 0,
+          "missedFrames": 139,
+          "maxFrameGapMs": 683.3,
+          "gapsOver50": 10,
+          "frames": 106
+        },
+        "interactResult": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 ",
+        "interact": {
+          "wallMs": 696,
+          "longTaskCount": 4,
+          "longTaskTotalMs": 823,
+          "longTaskMax": 254,
+          "cls": 0,
+          "missedFrames": 34,
+          "maxFrameGapMs": 250,
+          "gapsOver50": 3,
+          "frames": 97
+        }
+      }
+    ],
+    "route": [
+      {
+        "hostLoadPct": 55,
+        "askResult": "mobile chat view: AI reply rendered, sumbar filled; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, engli",
+        "ask": {
+          "wallMs": 1631,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 308,
+          "longTaskMax": 168,
+          "cls": 0,
+          "missedFrames": 21,
+          "maxFrameGapMs": 183.3,
+          "gapsOver50": 3,
+          "frames": 251
+        },
+        "interactResult": "city chip edited; 10:14직접 수정 · 도시 없음 → 골드코스트경로표를 다시 계산했어요",
+        "interact": {
+          "wallMs": 4895,
+          "longTaskCount": 5,
+          "longTaskTotalMs": 595,
+          "longTaskMax": 341,
+          "cls": 0,
+          "missedFrames": 30,
+          "maxFrameGapMs": 350,
+          "gapsOver50": 2,
+          "frames": 938
+        }
+      },
+      {
+        "hostLoadPct": 26,
+        "askResult": "mobile chat view: AI reply rendered, sumbar filled; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, engli",
+        "ask": {
+          "wallMs": 1686,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 405,
+          "longTaskMax": 260,
+          "cls": 0,
+          "missedFrames": 24,
+          "maxFrameGapMs": 283.4,
+          "gapsOver50": 3,
+          "frames": 251
+        },
+        "interactResult": "city chip edited; 10:15직접 수정 · 도시 없음 → 골드코스트경로표를 다시 계산했어요",
+        "interact": {
+          "wallMs": 4937,
+          "longTaskCount": 5,
+          "longTaskTotalMs": 732,
+          "longTaskMax": 422,
+          "cls": 0,
+          "missedFrames": 41,
+          "maxFrameGapMs": 433.2,
+          "gapsOver50": 4,
+          "frames": 303
+        }
+      }
+    ]
+  }
+}

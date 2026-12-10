@@ -1,0 +1,5583 @@
+{
+  "ahead": {
+    "slug": "ahead",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:44:29.456Z",
+    "load": {
+      "unthrottledDesktop": [
+        {
+          "run": 1,
+          "loadWallMs": 686,
+          "fcp": 1576,
+          "lcp": {
+            "t": 1576,
+            "size": 57018,
+            "el": "span.span-n",
+            "url": ""
+          },
+          "cls": 0,
+          "shifts": [],
+          "longtasks": [
+            {
+              "t": 454,
+              "d": 138
+            },
+            {
+              "t": 663,
+              "d": 76
+            },
+            {
+              "t": 1497,
+              "d": 50
+            }
+          ],
+          "ttfb": 121,
+          "dcl": 589,
+          "load": 663,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 232
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=sw",
+              "end": 447
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-ahead/css/ahead.css",
+              "end": 199
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 9,
+          "framesFirstSeconds": {
+            "frames": 188,
+            "ms": 3216,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 50,
+            "over33": 2,
+            "over50": 0,
+            "estMissedFrames": 5
+          },
+          "longTaskTotalMs": 264,
+          "longTaskCount": 3,
+          "net": {
+            "requests": 23,
+            "totalBytes": 429384,
+            "byType": {
+              "Document": 3785,
+              "Image": 2908,
+              "Stylesheet": 22994,
+              "Script": 74068,
+              "Font": 325629
+            },
+            "jsBytes": 74068,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1469
+              },
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+                "bytes": 1439
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+                "bytes": 28597
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/ahead.js",
+                "bytes": 25383
+              },
+              {
+                "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+                "bytes": 18656
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/photos.js",
+                "bytes": 1432
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 769,
+          "fcp": 556,
+          "lcp": {
+            "t": 780,
+            "size": 57018,
+            "el": "span.span-n",
+            "url": ""
+          },
+          "cls": 0.1134,
+          "shifts": [
+            {
+              "t": 724,
+              "v": 0.1134
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 431,
+              "d": 110
+            },
+            {
+              "t": 553,
+              "d": 53
+            },
+            {
+              "t": 614,
+              "d": 117
+            }
+          ],
+          "ttfb": 118,
+          "dcl": 601,
+          "load": 737,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 251
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-ahead/css/ahead.css",
+              "end": 200
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=sw",
+              "end": 430
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-ahead/vendor/ey-engine.js",
+              "end": 208
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 9,
+          "framesFirstSeconds": {
+            "frames": 245,
+            "ms": 4350,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 183.3,
+            "over33": 2,
+            "over50": 2,
+            "estMissedFrames": 16
+          },
+          "longTaskTotalMs": 280,
+          "longTaskCount": 3,
+          "net": {
+            "requests": 23,
+            "totalBytes": 429261,
+            "byType": {
+              "Document": 3784,
+              "Stylesheet": 22825,
+              "Image": 3017,
+              "Script": 74005,
+              "Font": 325630
+            },
+            "jsBytes": 74005,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1618
+              },
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+                "bytes": 1399
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+                "bytes": 28553
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/ahead.js",
+                "bytes": 25380
+              },
+              {
+                "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+                "bytes": 18852
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/photos.js",
+                "bytes": 1220
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "loadWallMs": 3377,
+          "fcp": 3148,
+          "lcp": {
+            "t": 3364,
+            "size": 57018,
+            "el": "span.span-n",
+            "url": ""
+          },
+          "cls": 0.1091,
+          "shifts": [
+            {
+              "t": 3322,
+              "v": 0.1091
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 2984,
+              "d": 141
+            },
+            {
+              "t": 3146,
+              "d": 56
+            },
+            {
+              "t": 3207,
+              "d": 120
+            }
+          ],
+          "ttfb": 2662,
+          "dcl": 3199,
+          "load": 3362,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 2785
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=sw",
+              "end": 2983
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-ahead/css/ahead.css",
+              "end": 2730
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 9,
+          "framesFirstSeconds": {
+            "frames": 248,
+            "ms": 4433,
+            "p50": 16.7,
+            "p95": 16.7,
+            "max": 183.2,
+            "over33": 2,
+            "over50": 2,
+            "estMissedFrames": 18
+          },
+          "longTaskTotalMs": 317,
+          "longTaskCount": 3,
+          "net": {
+            "requests": 23,
+            "totalBytes": 429411,
+            "byType": {
+              "Document": 3785,
+              "Stylesheet": 22830,
+              "Script": 74261,
+              "Image": 2845,
+              "Font": 325690
+            },
+            "jsBytes": 74261,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1445
+              },
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+                "bytes": 1400
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+                "bytes": 28767
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/ahead.js",
+                "bytes": 25577
+              },
+              {
+                "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+                "bytes": 18657
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/photos.js",
+                "bytes": 1260
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "run": 1,
+          "loadWallMs": 3961,
+          "fcp": 2348,
+          "lcp": {
+            "t": 2348,
+            "size": 19500,
+            "el": "p.human-line",
+            "url": ""
+          },
+          "cls": 0.0006,
+          "shifts": [
+            {
+              "t": 3397,
+              "v": 0.0001
+            },
+            {
+              "t": 3594,
+              "v": 0.0002
+            },
+            {
+              "t": 4367,
+              "v": 0.0004
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1716,
+              "d": 615
+            },
+            {
+              "t": 2411,
+              "d": 348
+            },
+            {
+              "t": 2759,
+              "d": 127
+            },
+            {
+              "t": 3211,
+              "d": 206
+            },
+            {
+              "t": 3428,
+              "d": 167
+            },
+            {
+              "t": 3598,
+              "d": 137
+            },
+            {
+              "t": 3762,
+              "d": 157
+            },
+            {
+              "t": 3944,
+              "d": 409
+            },
+            {
+              "t": 4357,
+              "d": 56
+            }
+          ],
+          "ttfb": 622,
+          "dcl": 2707,
+          "load": 3948,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 1646
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=sw",
+              "end": 1532
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-ahead/css/ahead.css",
+              "end": 1707
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 9,
+          "framesFirstSeconds": {
+            "frames": 424,
+            "ms": 9266,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 616.7,
+            "over33": 7,
+            "over50": 7,
+            "estMissedFrames": 132
+          },
+          "longTaskTotalMs": 2222,
+          "longTaskCount": 9,
+          "net": {
+            "requests": 21,
+            "totalBytes": 377637,
+            "byType": {
+              "Document": 3786,
+              "Stylesheet": 22745,
+              "Script": 74214,
+              "Image": 2867,
+              "Font": 274025
+            },
+            "jsBytes": 74214,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1444
+              },
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+                "bytes": 1423
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+                "bytes": 28603
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/ahead.js",
+                "bytes": 25559
+              },
+              {
+                "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+                "bytes": 18653
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/photos.js",
+                "bytes": 1399
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 4087,
+          "fcp": 2164,
+          "lcp": {
+            "t": 2164,
+            "size": 19500,
+            "el": "p.human-line",
+            "url": ""
+          },
+          "cls": 0.0006,
+          "shifts": [
+            {
+              "t": 3435,
+              "v": 0.0001
+            },
+            {
+              "t": 3667,
+              "v": 0.0002
+            },
+            {
+              "t": 4444,
+              "v": 0.0004
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1632,
+              "d": 515
+            },
+            {
+              "t": 2229,
+              "d": 325
+            },
+            {
+              "t": 2556,
+              "d": 149
+            },
+            {
+              "t": 3143,
+              "d": 81
+            },
+            {
+              "t": 3344,
+              "d": 106
+            },
+            {
+              "t": 3455,
+              "d": 226
+            },
+            {
+              "t": 3685,
+              "d": 174
+            },
+            {
+              "t": 3862,
+              "d": 149
+            },
+            {
+              "t": 4039,
+              "d": 394
+            },
+            {
+              "t": 4437,
+              "d": 52
+            },
+            {
+              "t": 6661,
+              "d": 94
+            },
+            {
+              "t": 8544,
+              "d": 53
+            },
+            {
+              "t": 11626,
+              "d": 157
+            }
+          ],
+          "ttfb": 613,
+          "dcl": 2482,
+          "load": 4039,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 1588
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=sw",
+              "end": 1454
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-ahead/css/ahead.css",
+              "end": 1613
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 9,
+          "framesFirstSeconds": {
+            "frames": 414,
+            "ms": 10266,
+            "p50": 16.7,
+            "p95": 33.3,
+            "max": 516.6,
+            "over33": 20,
+            "over50": 17,
+            "estMissedFrames": 202
+          },
+          "longTaskTotalMs": 2475,
+          "longTaskCount": 13,
+          "net": {
+            "requests": 21,
+            "totalBytes": 377632,
+            "byType": {
+              "Document": 3786,
+              "Stylesheet": 22745,
+              "Image": 3078,
+              "Script": 73998,
+              "Font": 274025
+            },
+            "jsBytes": 73998,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+                "bytes": 1574
+              },
+              {
+                "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1504
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+                "bytes": 28669
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/ahead.js",
+                "bytes": 25406
+              },
+              {
+                "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+                "bytes": 18653
+              },
+              {
+                "url": "/eduyoung-2027-ahead/js/photos.js",
+                "bytes": 1270
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ]
+    },
+    "interaction": [
+      {
+        "mobile": false,
+        "constrained": false,
+        "askResult": "completed plan after 3 typed turns; 13 months; focused month index 7 (2027년 7월, 오늘부터 7개월 뒤: 시작 희망 달, 오리엔테이션·개강, 장면 1개)",
+        "ask": {
+          "wallMs": 6593,
+          "longTaskCount": 12,
+          "longTaskTotalMs": 4275,
+          "longTaskMax": 769,
+          "cls": 0.0005,
+          "frames": {
+            "frames": 265,
+            "ms": 7416,
+            "p50": 0,
+            "p95": 66.7,
+            "max": 1516.6,
+            "over33": 14,
+            "over50": 14,
+            "estMissedFrames": 313
+          },
+          "longtasks": [
+            {
+              "t": 4990,
+              "d": 155
+            },
+            {
+              "t": 5305,
+              "d": 57
+            },
+            {
+              "t": 5490,
+              "d": 638
+            },
+            {
+              "t": 6131,
+              "d": 466
+            },
+            {
+              "t": 6605,
+              "d": 769
+            },
+            {
+              "t": 7377,
+              "d": 70
+            },
+            {
+              "t": 7472,
+              "d": 698
+            },
+            {
+              "t": 8661,
+              "d": 162
+            },
+            {
+              "t": 8838,
+              "d": 156
+            },
+            {
+              "t": 9026,
+              "d": 660
+            },
+            {
+              "t": 9689,
+              "d": 313
+            },
+            {
+              "t": 10192,
+              "d": 131
+            }
+          ]
+        },
+        "interactResult": "scrub mouse drag: month index 7 -> 12 (2027년 12월, 오늘부터 12개월 뒤: 첫 학기가 끝나는 달, 확인 필요 1개)",
+        "interact": {
+          "wallMs": 2950,
+          "longTaskCount": 2,
+          "longTaskTotalMs": 892,
+          "longTaskMax": 582,
+          "cls": 0,
+          "frames": {
+            "frames": 129,
+            "ms": 3733,
+            "p50": 16.7,
+            "p95": 33.3,
+            "max": 616.7,
+            "over33": 4,
+            "over50": 4,
+            "estMissedFrames": 95
+          },
+          "longtasks": [
+            {
+              "t": 12039,
+              "d": 582
+            },
+            {
+              "t": 13405,
+              "d": 310
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 28,
+          "totalBytes": 817316,
+          "byType": {
+            "Document": 3785,
+            "Stylesheet": 22825,
+            "Image": 335261,
+            "Script": 73999,
+            "Font": 381446
+          },
+          "jsBytes": 73999,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/img/seoul-winter.webp",
+              "bytes": 132841
+            },
+            {
+              "url": "/eduyoung-2027-ahead/img/incheon.webp",
+              "bytes": 105265
+            },
+            {
+              "url": "/eduyoung-2027-ahead/img/brisbane.webp",
+              "bytes": 94078
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1597
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1480
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+              "bytes": 28568
+            },
+            {
+              "url": "/eduyoung-2027-ahead/js/ahead.js",
+              "bytes": 25518
+            },
+            {
+              "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+              "bytes": 18655
+            },
+            {
+              "url": "/eduyoung-2027-ahead/js/photos.js",
+              "bytes": 1258
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "completed plan after 3 typed turns; 13 months; focused month index 7 (2027년 7월, 오늘부터 7개월 뒤: 시작 희망 달, 오리엔테이션·개강, 장면 1개)",
+        "ask": {
+          "wallMs": 22771,
+          "longTaskCount": 44,
+          "longTaskTotalMs": 14334,
+          "longTaskMax": 2119,
+          "cls": 0.0259,
+          "frames": {
+            "frames": 411,
+            "ms": 23649,
+            "p50": 0,
+            "p95": 300,
+            "max": 2466.6,
+            "over33": 49,
+            "over50": 47,
+            "estMissedFrames": 1214
+          },
+          "longtasks": [
+            {
+              "t": 13661,
+              "d": 553
+            },
+            {
+              "t": 14313,
+              "d": 107
+            },
+            {
+              "t": 14540,
+              "d": 284
+            },
+            {
+              "t": 14904,
+              "d": 71
+            },
+            {
+              "t": 14975,
+              "d": 152
+            },
+            {
+              "t": 15458,
+              "d": 302
+            },
+            {
+              "t": 15835,
+              "d": 89
+            },
+            {
+              "t": 15929,
+              "d": 141
+            },
+            {
+              "t": 16074,
+              "d": 68
+            },
+            {
+              "t": 16169,
+              "d": 101
+            },
+            {
+              "t": 16273,
+              "d": 249
+            },
+            {
+              "t": 16572,
+              "d": 118
+            },
+            {
+              "t": 16698,
+              "d": 300
+            },
+            {
+              "t": 17091,
+              "d": 211
+            },
+            {
+              "t": 17324,
+              "d": 161
+            }
+          ]
+        },
+        "interactResult": "rail touch drag: month index 7 -> 12 (2027년 12월, 오늘부터 12개월 뒤: 첫 학기가 끝나는 달, 확인 필요 1개)",
+        "interact": {
+          "wallMs": 6491,
+          "longTaskCount": 14,
+          "longTaskTotalMs": 4120,
+          "longTaskMax": 812,
+          "cls": 0.0009,
+          "frames": {
+            "frames": 116,
+            "ms": 7333,
+            "p50": 16.7,
+            "p95": 333.3,
+            "max": 800.1,
+            "over33": 25,
+            "over50": 22,
+            "estMissedFrames": 324
+          },
+          "longtasks": [
+            {
+              "t": 33952,
+              "d": 60
+            },
+            {
+              "t": 34013,
+              "d": 812
+            },
+            {
+              "t": 34901,
+              "d": 242
+            },
+            {
+              "t": 35426,
+              "d": 337
+            },
+            {
+              "t": 35774,
+              "d": 104
+            },
+            {
+              "t": 36026,
+              "d": 382
+            },
+            {
+              "t": 36420,
+              "d": 515
+            },
+            {
+              "t": 37026,
+              "d": 721
+            },
+            {
+              "t": 37886,
+              "d": 315
+            },
+            {
+              "t": 38492,
+              "d": 170
+            },
+            {
+              "t": 38698,
+              "d": 81
+            },
+            {
+              "t": 39486,
+              "d": 55
+            },
+            {
+              "t": 40714,
+              "d": 248
+            },
+            {
+              "t": 41092,
+              "d": 78
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 26,
+          "totalBytes": 670601,
+          "byType": {
+            "Document": 3784,
+            "Stylesheet": 22694,
+            "Image": 229873,
+            "Script": 74280,
+            "Font": 339970
+          },
+          "jsBytes": 74280,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/img/seoul-winter.webp",
+              "bytes": 132840
+            },
+            {
+              "url": "/eduyoung-2027-ahead/img/brisbane.webp",
+              "bytes": 94170
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1436
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1427
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+              "bytes": 28752
+            },
+            {
+              "url": "/eduyoung-2027-ahead/js/ahead.js",
+              "bytes": 25553
+            },
+            {
+              "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+              "bytes": 18698
+            },
+            {
+              "url": "/eduyoung-2027-ahead/js/photos.js",
+              "bytes": 1277
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "completed plan after 3 typed turns; 13 months; focused month index 7 (2027년 7월, 오늘부터 7개월 뒤: 시작 희망 달, 오리엔테이션·개강, 장면 1개)",
+        "ask": {
+          "wallMs": 27684,
+          "longTaskCount": 48,
+          "longTaskTotalMs": 19789,
+          "longTaskMax": 3840,
+          "cls": 0.0259,
+          "frames": {
+            "frames": 389,
+            "ms": 28599,
+            "p50": 0,
+            "p95": 300.1,
+            "max": 5483.1,
+            "over33": 44,
+            "over50": 36,
+            "estMissedFrames": 1522
+          },
+          "longtasks": [
+            {
+              "t": 8748,
+              "d": 537
+            },
+            {
+              "t": 11480,
+              "d": 499
+            },
+            {
+              "t": 12096,
+              "d": 58
+            },
+            {
+              "t": 12247,
+              "d": 526
+            },
+            {
+              "t": 12796,
+              "d": 68
+            },
+            {
+              "t": 12898,
+              "d": 53
+            },
+            {
+              "t": 13031,
+              "d": 66
+            },
+            {
+              "t": 13148,
+              "d": 330
+            },
+            {
+              "t": 13548,
+              "d": 160
+            },
+            {
+              "t": 13899,
+              "d": 192
+            },
+            {
+              "t": 14106,
+              "d": 277
+            },
+            {
+              "t": 14450,
+              "d": 50
+            },
+            {
+              "t": 14510,
+              "d": 107
+            },
+            {
+              "t": 14674,
+              "d": 59
+            },
+            {
+              "t": 14738,
+              "d": 92
+            }
+          ]
+        },
+        "interactResult": "rail touch drag: month index 7 -> 12 (2027년 12월, 오늘부터 12개월 뒤: 첫 학기가 끝나는 달, 확인 필요 1개)",
+        "interact": {
+          "wallMs": 6184,
+          "longTaskCount": 11,
+          "longTaskTotalMs": 2739,
+          "longTaskMax": 758,
+          "cls": 0.0009,
+          "frames": {
+            "frames": 186,
+            "ms": 6866,
+            "p50": 16.7,
+            "p95": 100,
+            "max": 1200,
+            "over33": 18,
+            "over50": 14,
+            "estMissedFrames": 226
+          },
+          "longtasks": [
+            {
+              "t": 37992,
+              "d": 102
+            },
+            {
+              "t": 38172,
+              "d": 437
+            },
+            {
+              "t": 38762,
+              "d": 206
+            },
+            {
+              "t": 39085,
+              "d": 223
+            },
+            {
+              "t": 39467,
+              "d": 185
+            },
+            {
+              "t": 40754,
+              "d": 137
+            },
+            {
+              "t": 41224,
+              "d": 758
+            },
+            {
+              "t": 42073,
+              "d": 66
+            },
+            {
+              "t": 42393,
+              "d": 424
+            },
+            {
+              "t": 43028,
+              "d": 110
+            },
+            {
+              "t": 43160,
+              "d": 91
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 26,
+          "totalBytes": 670626,
+          "byType": {
+            "Document": 3786,
+            "Image": 229881,
+            "Script": 74259,
+            "Stylesheet": 22726,
+            "Font": 339974
+          },
+          "jsBytes": 74259,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-ahead/img/seoul-winter.webp",
+              "bytes": 132848
+            },
+            {
+              "url": "/eduyoung-2027-ahead/img/brisbane.webp",
+              "bytes": 94187
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1445
+            },
+            {
+              "url": "/eduyoung-2027-ahead/brand/eduyoung-inline-color.svg",
+              "bytes": 1401
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-ahead/vendor/gsap.min.js",
+              "bytes": 28765
+            },
+            {
+              "url": "/eduyoung-2027-ahead/js/ahead.js",
+              "bytes": 25577
+            },
+            {
+              "url": "/eduyoung-2027-ahead/vendor/ey-engine.js",
+              "bytes": 18657
+            },
+            {
+              "url": "/eduyoung-2027-ahead/js/photos.js",
+              "bytes": 1260
+            }
+          ],
+          "hosts": [
+            "fonts.googleapis.com",
+            "cdn.jsdelivr.net",
+            "fonts.gstatic.com"
+          ]
+        }
+      }
+    ]
+  },
+  "atlas": {
+    "slug": "atlas",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-atlas/",
+    "date": "2026-12-09T23:47:02.686Z",
+    "load": {
+      "unthrottledDesktop": [
+        {
+          "run": 1,
+          "loadWallMs": 3357,
+          "fcp": 1860,
+          "lcp": {
+            "t": 2560,
+            "size": 11620,
+            "el": "h1#qTitle.qcard__title",
+            "url": ""
+          },
+          "cls": 0.001,
+          "shifts": [
+            {
+              "t": 2442,
+              "v": 0.001
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1582,
+              "d": 200
+            },
+            {
+              "t": 1784,
+              "d": 359
+            },
+            {
+              "t": 2143,
+              "d": 131
+            },
+            {
+              "t": 2325,
+              "d": 133
+            }
+          ],
+          "ttfb": 947,
+          "dcl": 2480,
+          "load": 3348,
+          "blocking": [
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-atlas/css/atlas.css",
+              "end": 1501
+            }
+          ],
+          "fonts": 2,
+          "resourceCount": 7,
+          "framesFirstSeconds": {
+            "frames": 291,
+            "ms": 5800,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 683.3,
+            "over33": 4,
+            "over50": 4,
+            "estMissedFrames": 57
+          },
+          "longTaskTotalMs": 823,
+          "longTaskCount": 4,
+          "net": {
+            "requests": 8,
+            "totalBytes": 636086,
+            "byType": {
+              "Document": 3393,
+              "Stylesheet": 10670,
+              "Script": 57034,
+              "Font": 561971,
+              "Image": 3018
+            },
+            "jsBytes": 57034,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1562
+              },
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+                "bytes": 1456
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-atlas/js/atlas.js",
+                "bytes": 38263
+              },
+              {
+                "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+                "bytes": 18771
+              }
+            ],
+            "hosts": []
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 5829,
+          "fcp": 5176,
+          "lcp": {
+            "t": 5176,
+            "size": 19845,
+            "el": "",
+            "url": ""
+          },
+          "cls": 0.002,
+          "shifts": [
+            {
+              "t": 4321,
+              "v": 0.0011
+            },
+            {
+              "t": 5764,
+              "v": 0.0009
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 533,
+              "d": 3040
+            },
+            {
+              "t": 3592,
+              "d": 97
+            },
+            {
+              "t": 4255,
+              "d": 90
+            },
+            {
+              "t": 5282,
+              "d": 325
+            },
+            {
+              "t": 5607,
+              "d": 205
+            },
+            {
+              "t": 7837,
+              "d": 72
+            }
+          ],
+          "ttfb": 117,
+          "dcl": 3696,
+          "load": 5339,
+          "blocking": [
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-atlas/css/atlas.css",
+              "end": 468
+            }
+          ],
+          "fonts": 2,
+          "resourceCount": 7,
+          "framesFirstSeconds": {
+            "frames": 264,
+            "ms": 6266,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 866.6,
+            "over33": 9,
+            "over50": 7,
+            "estMissedFrames": 112
+          },
+          "longTaskTotalMs": 3829,
+          "longTaskCount": 6,
+          "net": {
+            "requests": 8,
+            "totalBytes": 635883,
+            "byType": {
+              "Document": 3393,
+              "Stylesheet": 10688,
+              "Image": 2834,
+              "Script": 57041,
+              "Font": 561927
+            },
+            "jsBytes": 57041,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1459
+              },
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+                "bytes": 1375
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-atlas/js/atlas.js",
+                "bytes": 38398
+              },
+              {
+                "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+                "bytes": 18643
+              }
+            ],
+            "hosts": []
+          }
+        },
+        {
+          "run": 3,
+          "loadWallMs": 5984,
+          "fcp": 4584,
+          "lcp": {
+            "t": 4584,
+            "size": 19845,
+            "el": "",
+            "url": ""
+          },
+          "cls": 0.002,
+          "shifts": [
+            {
+              "t": 4458,
+              "v": 0.0011
+            },
+            {
+              "t": 5909,
+              "v": 0.0009
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 540,
+              "d": 2776
+            },
+            {
+              "t": 3318,
+              "d": 172
+            },
+            {
+              "t": 3828,
+              "d": 89
+            },
+            {
+              "t": 4266,
+              "d": 199
+            },
+            {
+              "t": 5826,
+              "d": 80
+            },
+            {
+              "t": 7646,
+              "d": 108
+            },
+            {
+              "t": 8161,
+              "d": 180
+            },
+            {
+              "t": 9145,
+              "d": 58
+            },
+            {
+              "t": 9895,
+              "d": 73
+            }
+          ],
+          "ttfb": 115,
+          "dcl": 3497,
+          "load": 5835,
+          "blocking": [
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-atlas/css/atlas.css",
+              "end": 296
+            }
+          ],
+          "fonts": 2,
+          "resourceCount": 7,
+          "framesFirstSeconds": {
+            "frames": 348,
+            "ms": 9600,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 2949.9,
+            "over33": 10,
+            "over50": 7,
+            "estMissedFrames": 228
+          },
+          "longTaskTotalMs": 3735,
+          "longTaskCount": 9,
+          "net": {
+            "requests": 8,
+            "totalBytes": 636077,
+            "byType": {
+              "Document": 3393,
+              "Stylesheet": 10852,
+              "Image": 3026,
+              "Script": 56893,
+              "Font": 561913
+            },
+            "jsBytes": 56893,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+                "bytes": 1588
+              },
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1438
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-atlas/js/atlas.js",
+                "bytes": 38274
+              },
+              {
+                "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+                "bytes": 18619
+              }
+            ],
+            "hosts": []
+          }
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "run": 1,
+          "loadWallMs": 13130,
+          "fcp": 3532,
+          "lcp": {
+            "t": 13264,
+            "size": 15030,
+            "el": "p.l-sub",
+            "url": ""
+          },
+          "cls": 0,
+          "shifts": [],
+          "longtasks": [
+            {
+              "t": 909,
+              "d": 70
+            },
+            {
+              "t": 1540,
+              "d": 101
+            },
+            {
+              "t": 1913,
+              "d": 81
+            },
+            {
+              "t": 2001,
+              "d": 1414
+            },
+            {
+              "t": 3462,
+              "d": 51
+            },
+            {
+              "t": 3520,
+              "d": 73
+            },
+            {
+              "t": 3596,
+              "d": 5721
+            },
+            {
+              "t": 9324,
+              "d": 160
+            },
+            {
+              "t": 9485,
+              "d": 60
+            },
+            {
+              "t": 9546,
+              "d": 3397
+            },
+            {
+              "t": 12966,
+              "d": 52
+            },
+            {
+              "t": 13099,
+              "d": 85
+            },
+            {
+              "t": 13397,
+              "d": 138
+            },
+            {
+              "t": 13817,
+              "d": 173
+            },
+            {
+              "t": 15406,
+              "d": 174
+            },
+            {
+              "t": 15627,
+              "d": 51
+            },
+            {
+              "t": 15786,
+              "d": 221
+            },
+            {
+              "t": 16203,
+              "d": 294
+            },
+            {
+              "t": 16560,
+              "d": 167
+            },
+            {
+              "t": 17146,
+              "d": 73
+            },
+            {
+              "t": 17290,
+              "d": 51
+            },
+            {
+              "t": 17442,
+              "d": 143
+            },
+            {
+              "t": 17935,
+              "d": 287
+            },
+            {
+              "t": 18287,
+              "d": 186
+            },
+            {
+              "t": 19291,
+              "d": 55
+            },
+            {
+              "t": 19657,
+              "d": 178
+            }
+          ],
+          "ttfb": 627,
+          "dcl": 12964,
+          "load": 12964,
+          "blocking": [
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-atlas/css/atlas.css",
+              "end": 1823
+            }
+          ],
+          "fonts": 2,
+          "resourceCount": 7,
+          "framesFirstSeconds": {
+            "frames": 248,
+            "ms": 17999,
+            "p50": 16.7,
+            "p95": 150,
+            "max": 9333,
+            "over33": 27,
+            "over50": 22,
+            "estMissedFrames": 832
+          },
+          "longTaskTotalMs": 13456,
+          "longTaskCount": 26,
+          "net": {
+            "requests": 8,
+            "totalBytes": 635945,
+            "byType": {
+              "Document": 3394,
+              "Stylesheet": 10712,
+              "Image": 2911,
+              "Script": 57021,
+              "Font": 561907
+            },
+            "jsBytes": 57021,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1536
+              },
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+                "bytes": 1375
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-atlas/js/atlas.js",
+                "bytes": 38243
+              },
+              {
+                "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+                "bytes": 18778
+              }
+            ],
+            "hosts": []
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 7837,
+          "fcp": 2588,
+          "lcp": {
+            "t": 5344,
+            "size": 15456,
+            "el": "p.l-sub",
+            "url": ""
+          },
+          "cls": 0.0019,
+          "shifts": [
+            {
+              "t": 7651,
+              "v": 0.0019
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 2191,
+              "d": 383
+            },
+            {
+              "t": 2636,
+              "d": 2578
+            },
+            {
+              "t": 5215,
+              "d": 105
+            },
+            {
+              "t": 5369,
+              "d": 308
+            },
+            {
+              "t": 6098,
+              "d": 74
+            },
+            {
+              "t": 6174,
+              "d": 80
+            },
+            {
+              "t": 6271,
+              "d": 1381
+            },
+            {
+              "t": 8075,
+              "d": 283
+            },
+            {
+              "t": 9735,
+              "d": 217
+            },
+            {
+              "t": 9953,
+              "d": 97
+            },
+            {
+              "t": 10054,
+              "d": 233
+            },
+            {
+              "t": 11460,
+              "d": 254
+            },
+            {
+              "t": 13601,
+              "d": 206
+            },
+            {
+              "t": 14051,
+              "d": 293
+            }
+          ],
+          "ttfb": 880,
+          "dcl": 5323,
+          "load": 7653,
+          "blocking": [
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-atlas/css/atlas.css",
+              "end": 2050
+            }
+          ],
+          "fonts": 2,
+          "resourceCount": 7,
+          "framesFirstSeconds": {
+            "frames": 169,
+            "ms": 12783,
+            "p50": 16.7,
+            "p95": 299.9,
+            "max": 2699.9,
+            "over33": 28,
+            "over50": 26,
+            "estMissedFrames": 598
+          },
+          "longTaskTotalMs": 6492,
+          "longTaskCount": 14,
+          "net": {
+            "requests": 8,
+            "totalBytes": 635918,
+            "byType": {
+              "Document": 3393,
+              "Stylesheet": 10710,
+              "Image": 2862,
+              "Script": 57016,
+              "Font": 561937
+            },
+            "jsBytes": 57016,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+                "bytes": 1469
+              },
+              {
+                "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+                "bytes": 1393
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-atlas/js/atlas.js",
+                "bytes": 38264
+              },
+              {
+                "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+                "bytes": 18752
+              }
+            ],
+            "hosts": []
+          }
+        }
+      ]
+    },
+    "interaction": [
+      {
+        "mobile": false,
+        "constrained": false,
+        "askResult": "completed plan rendered (map view): 3 route lanes / 3 list options; follow-ups answered: 브리즈번 -> 점수 없음",
+        "ask": {
+          "wallMs": 9650,
+          "longTaskCount": 18,
+          "longTaskTotalMs": 2207,
+          "longTaskMax": 282,
+          "cls": 0,
+          "frames": {
+            "frames": 535,
+            "ms": 10650,
+            "p50": 0,
+            "p95": 66.8,
+            "max": 1033.2,
+            "over33": 35,
+            "over50": 32,
+            "estMissedFrames": 372
+          },
+          "longtasks": [
+            {
+              "t": 6978,
+              "d": 98
+            },
+            {
+              "t": 7823,
+              "d": 96
+            },
+            {
+              "t": 8106,
+              "d": 282
+            },
+            {
+              "t": 8424,
+              "d": 128
+            },
+            {
+              "t": 8857,
+              "d": 183
+            },
+            {
+              "t": 9968,
+              "d": 122
+            },
+            {
+              "t": 10100,
+              "d": 128
+            },
+            {
+              "t": 10567,
+              "d": 62
+            },
+            {
+              "t": 10629,
+              "d": 55
+            },
+            {
+              "t": 10685,
+              "d": 85
+            },
+            {
+              "t": 10850,
+              "d": 87
+            },
+            {
+              "t": 10946,
+              "d": 134
+            },
+            {
+              "t": 11225,
+              "d": 133
+            },
+            {
+              "t": 12300,
+              "d": 83
+            },
+            {
+              "t": 12647,
+              "d": 105
+            }
+          ]
+        },
+        "interactResult": "map panned 295px on screen by mouse drag and zoomed in once via #zoomIn (58% -> 78%); camera settled",
+        "interact": {
+          "wallMs": 6012,
+          "longTaskCount": 6,
+          "longTaskTotalMs": 563,
+          "longTaskMax": 147,
+          "cls": 0,
+          "frames": {
+            "frames": 348,
+            "ms": 7033,
+            "p50": 16.7,
+            "p95": 33.3,
+            "max": 466.5,
+            "over33": 11,
+            "over50": 7,
+            "estMissedFrames": 74
+          },
+          "longtasks": [
+            {
+              "t": 17106,
+              "d": 56
+            },
+            {
+              "t": 20073,
+              "d": 126
+            },
+            {
+              "t": 21111,
+              "d": 121
+            },
+            {
+              "t": 21918,
+              "d": 147
+            },
+            {
+              "t": 22141,
+              "d": 54
+            },
+            {
+              "t": 23005,
+              "d": 59
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 8,
+          "totalBytes": 636099,
+          "byType": {
+            "Document": 3392,
+            "Stylesheet": 10652,
+            "Script": 57106,
+            "Font": 561909,
+            "Image": 3040
+          },
+          "jsBytes": 57106,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1601
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1439
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-atlas/js/atlas.js",
+              "bytes": 38240
+            },
+            {
+              "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+              "bytes": 18866
+            }
+          ],
+          "hosts": []
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "completed plan rendered (list view): 3 route lanes / 3 list options; follow-ups answered: 브리즈번 -> 점수 없음",
+        "ask": {
+          "wallMs": 10253,
+          "longTaskCount": 16,
+          "longTaskTotalMs": 2559,
+          "longTaskMax": 516,
+          "cls": 0,
+          "frames": {
+            "frames": 409,
+            "ms": 11050,
+            "p50": 0,
+            "p95": 116.6,
+            "max": 933.3,
+            "over33": 41,
+            "over50": 36,
+            "estMissedFrames": 459
+          },
+          "longtasks": [
+            {
+              "t": 11568,
+              "d": 408
+            },
+            {
+              "t": 13185,
+              "d": 99
+            },
+            {
+              "t": 13306,
+              "d": 95
+            },
+            {
+              "t": 13634,
+              "d": 77
+            },
+            {
+              "t": 14018,
+              "d": 188
+            },
+            {
+              "t": 14451,
+              "d": 51
+            },
+            {
+              "t": 14704,
+              "d": 333
+            },
+            {
+              "t": 16388,
+              "d": 64
+            },
+            {
+              "t": 16713,
+              "d": 87
+            },
+            {
+              "t": 16826,
+              "d": 101
+            },
+            {
+              "t": 16928,
+              "d": 54
+            },
+            {
+              "t": 17052,
+              "d": 107
+            },
+            {
+              "t": 17161,
+              "d": 172
+            },
+            {
+              "t": 17354,
+              "d": 516
+            },
+            {
+              "t": 20516,
+              "d": 130
+            }
+          ]
+        },
+        "interactResult": "map panned 200px on screen by one-finger touch drag and zoomed in once via #zoomIn (55% -> 74%); camera settled",
+        "interact": {
+          "wallMs": 11806,
+          "longTaskCount": 8,
+          "longTaskTotalMs": 4564,
+          "longTaskMax": 1441,
+          "cls": 0,
+          "frames": {
+            "frames": 224,
+            "ms": 12616,
+            "p50": 16.7,
+            "p95": 250,
+            "max": 1416.6,
+            "over33": 22,
+            "over50": 18,
+            "estMissedFrames": 533
+          },
+          "longtasks": [
+            {
+              "t": 22953,
+              "d": 120
+            },
+            {
+              "t": 23147,
+              "d": 1441
+            },
+            {
+              "t": 26778,
+              "d": 370
+            },
+            {
+              "t": 29251,
+              "d": 153
+            },
+            {
+              "t": 29404,
+              "d": 1205
+            },
+            {
+              "t": 31876,
+              "d": 769
+            },
+            {
+              "t": 32725,
+              "d": 135
+            },
+            {
+              "t": 33331,
+              "d": 371
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 8,
+          "totalBytes": 636079,
+          "byType": {
+            "Document": 3393,
+            "Stylesheet": 10651,
+            "Image": 3000,
+            "Script": 57065,
+            "Font": 561970
+          },
+          "jsBytes": 57065,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1567
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1433
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-atlas/js/atlas.js",
+              "bytes": 38266
+            },
+            {
+              "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+              "bytes": 18799
+            }
+          ],
+          "hosts": []
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "completed plan rendered (list view): 3 route lanes / 3 list options; follow-ups answered: 브리즈번 -> 점수 없음",
+        "ask": {
+          "wallMs": 3922,
+          "longTaskCount": 5,
+          "longTaskTotalMs": 2122,
+          "longTaskMax": 1517,
+          "cls": 0,
+          "frames": {
+            "frames": 203,
+            "ms": 4266,
+            "p50": 0,
+            "p95": 33.3,
+            "max": 1499.9,
+            "over33": 7,
+            "over50": 7,
+            "estMissedFrames": 155
+          },
+          "longtasks": [
+            {
+              "t": 6309,
+              "d": 67
+            },
+            {
+              "t": 6657,
+              "d": 87
+            },
+            {
+              "t": 6812,
+              "d": 291
+            },
+            {
+              "t": 7255,
+              "d": 1517
+            },
+            {
+              "t": 9082,
+              "d": 160
+            }
+          ]
+        },
+        "interactResult": "map panned 200px on screen by one-finger touch drag and zoomed in once via #zoomIn (55% -> 74%); camera settled",
+        "interact": {
+          "wallMs": 9965,
+          "longTaskCount": 7,
+          "longTaskTotalMs": 2070,
+          "longTaskMax": 727,
+          "cls": 0,
+          "frames": {
+            "frames": 137,
+            "ms": 10766,
+            "p50": 16.7,
+            "p95": 416.6,
+            "max": 2266.6,
+            "over33": 15,
+            "over50": 15,
+            "estMissedFrames": 509
+          },
+          "longtasks": [
+            {
+              "t": 12914,
+              "d": 727
+            },
+            {
+              "t": 13716,
+              "d": 420
+            },
+            {
+              "t": 14163,
+              "d": 77
+            },
+            {
+              "t": 14256,
+              "d": 57
+            },
+            {
+              "t": 14314,
+              "d": 595
+            },
+            {
+              "t": 15409,
+              "d": 90
+            },
+            {
+              "t": 17045,
+              "d": 104
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 8,
+          "totalBytes": 636075,
+          "byType": {
+            "Document": 3393,
+            "Stylesheet": 10651,
+            "Script": 57114,
+            "Image": 3000,
+            "Font": 561917
+          },
+          "jsBytes": 57114,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-inline-reverse.svg",
+              "bytes": 1577
+            },
+            {
+              "url": "/eduyoung-2027-atlas/brand/eduyoung-stacked-core-color.svg",
+              "bytes": 1423
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-atlas/js/atlas.js",
+              "bytes": 38267
+            },
+            {
+              "url": "/eduyoung-2027-atlas/vendor/ey-engine.js",
+              "bytes": 18847
+            }
+          ],
+          "hosts": []
+        }
+      }
+    ]
+  },
+  "dossier": {
+    "slug": "dossier",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-dossier/",
+    "date": "2026-12-09T23:50:07.226Z",
+    "load": {
+      "unthrottledDesktop": [
+        {
+          "run": 1,
+          "loadWallMs": 4152,
+          "fcp": 2896,
+          "lcp": {
+            "t": 2896,
+            "size": 44184,
+            "el": "p.goal-line",
+            "url": ""
+          },
+          "cls": 0.0188,
+          "shifts": [
+            {
+              "t": 3125,
+              "v": 0.0034
+            },
+            {
+              "t": 4121,
+              "v": 0.0154
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1480,
+              "d": 354
+            },
+            {
+              "t": 1841,
+              "d": 942
+            },
+            {
+              "t": 2853,
+              "d": 316
+            },
+            {
+              "t": 3258,
+              "d": 55
+            },
+            {
+              "t": 3375,
+              "d": 55
+            },
+            {
+              "t": 3453,
+              "d": 677
+            },
+            {
+              "t": 4135,
+              "d": 56
+            },
+            {
+              "t": 4204,
+              "d": 405
+            }
+          ],
+          "ttfb": 910,
+          "dcl": 1481,
+          "load": 4135,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto",
+              "end": 1456
+            },
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 1234
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-dossier/css/dossier.css",
+              "end": 1205
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 15,
+          "framesFirstSeconds": {
+            "frames": 199,
+            "ms": 6650,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 1266.6,
+            "over33": 5,
+            "over50": 5,
+            "estMissedFrames": 200
+          },
+          "longTaskTotalMs": 2860,
+          "longTaskCount": 8,
+          "net": {
+            "requests": 55,
+            "totalBytes": 1310412,
+            "byType": {
+              "Document": 5006,
+              "Image": 59946,
+              "Stylesheet": 116953,
+              "Script": 39109,
+              "Font": 1089398
+            },
+            "jsBytes": 39109,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+                "bytes": 17094
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+                "bytes": 12308
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+                "bytes": 9344
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/simon.webp",
+                "bytes": 8375
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jane.webp",
+                "bytes": 6557
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+                "bytes": 18629
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+                "bytes": 12405
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+                "bytes": 8075
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 4234,
+          "fcp": 3256,
+          "lcp": {
+            "t": 3256,
+            "size": 44184,
+            "el": "p.goal-line",
+            "url": ""
+          },
+          "cls": 0.0227,
+          "shifts": [
+            {
+              "t": 3367,
+              "v": 0.0007
+            },
+            {
+              "t": 3802,
+              "v": 0.0221
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1929,
+              "d": 1214
+            },
+            {
+              "t": 3213,
+              "d": 177
+            },
+            {
+              "t": 3433,
+              "d": 385
+            },
+            {
+              "t": 3820,
+              "d": 483
+            }
+          ],
+          "ttfb": 621,
+          "dcl": 3188,
+          "load": 3821,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto",
+              "end": 1886
+            },
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 966
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-dossier/css/dossier.css",
+              "end": 849
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 15,
+          "framesFirstSeconds": {
+            "frames": 215,
+            "ms": 6466,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 1216.7,
+            "over33": 6,
+            "over50": 5,
+            "estMissedFrames": 173
+          },
+          "longTaskTotalMs": 2259,
+          "longTaskCount": 4,
+          "net": {
+            "requests": 55,
+            "totalBytes": 1311045,
+            "byType": {
+              "Document": 5006,
+              "Stylesheet": 116946,
+              "Image": 59936,
+              "Script": 39079,
+              "Font": 1090078
+            },
+            "jsBytes": 39079,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+                "bytes": 17096
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+                "bytes": 12345
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+                "bytes": 9206
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/simon.webp",
+                "bytes": 8373
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jane.webp",
+                "bytes": 6655
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+                "bytes": 18816
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+                "bytes": 12176
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+                "bytes": 8087
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "loadWallMs": 7546,
+          "fcp": 6500,
+          "lcp": {
+            "t": 8592,
+            "size": 48116,
+            "el": "p.goal-line",
+            "url": ""
+          },
+          "cls": 0.2884,
+          "shifts": [
+            {
+              "t": 7483,
+              "v": 0.2884
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 4198,
+              "d": 1686
+            },
+            {
+              "t": 5899,
+              "d": 50
+            },
+            {
+              "t": 5951,
+              "d": 100
+            },
+            {
+              "t": 6475,
+              "d": 1035
+            },
+            {
+              "t": 7536,
+              "d": 460
+            },
+            {
+              "t": 8000,
+              "d": 1328
+            }
+          ],
+          "ttfb": 1158,
+          "dcl": 5951,
+          "load": 7537,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto",
+              "end": 2617
+            },
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 2330
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-dossier/css/dossier.css",
+              "end": 2128
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 15,
+          "framesFirstSeconds": {
+            "frames": 106,
+            "ms": 7533,
+            "p50": 16.7,
+            "p95": 166.7,
+            "max": 1833.2,
+            "over33": 7,
+            "over50": 7,
+            "estMissedFrames": 346
+          },
+          "longTaskTotalMs": 4659,
+          "longTaskCount": 6,
+          "net": {
+            "requests": 55,
+            "totalBytes": 1310221,
+            "byType": {
+              "Document": 5006,
+              "Stylesheet": 116972,
+              "Script": 39053,
+              "Image": 59937,
+              "Font": 1089253
+            },
+            "jsBytes": 39053,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+                "bytes": 17105
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+                "bytes": 12323
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+                "bytes": 9292
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/simon.webp",
+                "bytes": 8398
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jane.webp",
+                "bytes": 6559
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+                "bytes": 18629
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+                "bytes": 12225
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+                "bytes": 8199
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "run": 1,
+          "loadWallMs": 21964,
+          "fcp": 10744,
+          "lcp": {
+            "t": 10744,
+            "size": 26850,
+            "el": "p#introLede.intro__lede",
+            "url": ""
+          },
+          "cls": 0.0148,
+          "shifts": [
+            {
+              "t": 21095,
+              "v": 0.0109
+            },
+            {
+              "t": 31597,
+              "v": 0.0039
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 3964,
+              "d": 104
+            },
+            {
+              "t": 6718,
+              "d": 84
+            },
+            {
+              "t": 6820,
+              "d": 3719
+            },
+            {
+              "t": 10946,
+              "d": 140
+            },
+            {
+              "t": 11090,
+              "d": 6373
+            },
+            {
+              "t": 17485,
+              "d": 3707
+            },
+            {
+              "t": 21326,
+              "d": 90
+            },
+            {
+              "t": 21417,
+              "d": 483
+            },
+            {
+              "t": 21934,
+              "d": 8702
+            },
+            {
+              "t": 30638,
+              "d": 2254
+            }
+          ],
+          "ttfb": 2672,
+          "dcl": 17471,
+          "load": 21935,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto",
+              "end": 5509
+            },
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 4853
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-dossier/css/dossier.css",
+              "end": 4932
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 15,
+          "framesFirstSeconds": {
+            "frames": 7,
+            "ms": 26099,
+            "p50": 3683.2,
+            "p95": 11682.9,
+            "max": 11682.9,
+            "over33": 5,
+            "over50": 5,
+            "estMissedFrames": 1559
+          },
+          "longTaskTotalMs": 25656,
+          "longTaskCount": 10,
+          "net": {
+            "requests": 55,
+            "totalBytes": 1310053,
+            "byType": {
+              "Document": 5007,
+              "Stylesheet": 116930,
+              "Image": 59906,
+              "Script": 39159,
+              "Font": 1089051
+            },
+            "jsBytes": 39159,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+                "bytes": 17119
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+                "bytes": 12363
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+                "bytes": 9254
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/simon.webp",
+                "bytes": 8406
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jane.webp",
+                "bytes": 6559
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+                "bytes": 18740
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+                "bytes": 12194
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+                "bytes": 8225
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 23973,
+          "fcp": 11084,
+          "lcp": {
+            "t": 11084,
+            "size": 26850,
+            "el": "p#introLede.intro__lede",
+            "url": ""
+          },
+          "cls": 0.0476,
+          "shifts": [
+            {
+              "t": 22972,
+              "v": 0.0476
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 4603,
+              "d": 106
+            },
+            {
+              "t": 4710,
+              "d": 6333
+            },
+            {
+              "t": 11045,
+              "d": 658
+            },
+            {
+              "t": 11705,
+              "d": 3395
+            },
+            {
+              "t": 15110,
+              "d": 380
+            },
+            {
+              "t": 15490,
+              "d": 348
+            },
+            {
+              "t": 15912,
+              "d": 7065
+            },
+            {
+              "t": 22988,
+              "d": 510
+            },
+            {
+              "t": 23564,
+              "d": 371
+            },
+            {
+              "t": 23963,
+              "d": 1805
+            },
+            {
+              "t": 25769,
+              "d": 2937
+            },
+            {
+              "t": 29136,
+              "d": 1556
+            }
+          ],
+          "ttfb": 1887,
+          "dcl": 15489,
+          "load": 23966,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto",
+              "end": 4596
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-dossier/css/dossier.css",
+              "end": 3982
+            },
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 4575
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 15,
+          "framesFirstSeconds": {
+            "frames": 34,
+            "ms": 26066,
+            "p50": 16.7,
+            "p95": 6333.1,
+            "max": 7133.1,
+            "over33": 7,
+            "over50": 7,
+            "estMissedFrames": 1530
+          },
+          "longTaskTotalMs": 25464,
+          "longTaskCount": 12,
+          "net": {
+            "requests": 55,
+            "totalBytes": 1309776,
+            "byType": {
+              "Document": 5006,
+              "Stylesheet": 116890,
+              "Image": 59937,
+              "Script": 39078,
+              "Font": 1088865
+            },
+            "jsBytes": 39078,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+                "bytes": 17096
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+                "bytes": 12323
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+                "bytes": 9230
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/simon.webp",
+                "bytes": 8460
+              },
+              {
+                "url": "/eduyoung-2027-dossier/img/team/jane.webp",
+                "bytes": 6568
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+                "bytes": 18655
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+                "bytes": 12306
+              },
+              {
+                "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+                "bytes": 8117
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "cdn.jsdelivr.net",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ]
+    },
+    "interaction": [
+      {
+        "mobile": false,
+        "constrained": false,
+        "askResult": "plan rewritten (7 sections, TOC \"질문 1개 남음\", mode draft); title \"간호 · 도시 미정 · 2027년 7월\"; status \"1·2·3·4·5·6·7절을 고쳤어요. 질문: 도시(1절 옆).\"",
+        "ask": {
+          "wallMs": 9088,
+          "longTaskCount": 13,
+          "longTaskTotalMs": 5237,
+          "longTaskMax": 2011,
+          "cls": 0.0001,
+          "frames": {
+            "frames": 175,
+            "ms": 9716,
+            "p50": 0,
+            "p95": 316.7,
+            "max": 2633.2,
+            "over33": 18,
+            "over50": 17,
+            "estMissedFrames": 496
+          },
+          "longtasks": [
+            {
+              "t": 25432,
+              "d": 610
+            },
+            {
+              "t": 27707,
+              "d": 432
+            },
+            {
+              "t": 28140,
+              "d": 271
+            },
+            {
+              "t": 28774,
+              "d": 264
+            },
+            {
+              "t": 29086,
+              "d": 181
+            },
+            {
+              "t": 29551,
+              "d": 209
+            },
+            {
+              "t": 29993,
+              "d": 395
+            },
+            {
+              "t": 30525,
+              "d": 419
+            },
+            {
+              "t": 30944,
+              "d": 60
+            },
+            {
+              "t": 31395,
+              "d": 73
+            },
+            {
+              "t": 31933,
+              "d": 2011
+            },
+            {
+              "t": 33946,
+              "d": 144
+            },
+            {
+              "t": 34101,
+              "d": 168
+            }
+          ]
+        },
+        "interactResult": "follow-up via TOC follow-up composer #moreForm: title \"간호 · 골드코스트 · 2027년 7월\"; TOC \"질문 1개 남음\"; status \"1·2·5·6·7절을 고쳤어요. 질문: 영어 점수(2절 옆).\"",
+        "interact": {
+          "wallMs": 2241,
+          "longTaskCount": 7,
+          "longTaskTotalMs": 1732,
+          "longTaskMax": 782,
+          "cls": 0,
+          "frames": {
+            "frames": 116,
+            "ms": 3483,
+            "p50": 0,
+            "p95": 116.6,
+            "max": 800,
+            "over33": 12,
+            "over50": 12,
+            "estMissedFrames": 171
+          },
+          "longtasks": [
+            {
+              "t": 35927,
+              "d": 147
+            },
+            {
+              "t": 36076,
+              "d": 59
+            },
+            {
+              "t": 36357,
+              "d": 103
+            },
+            {
+              "t": 36472,
+              "d": 782
+            },
+            {
+              "t": 37282,
+              "d": 67
+            },
+            {
+              "t": 37352,
+              "d": 63
+            },
+            {
+              "t": 38383,
+              "d": 511
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 57,
+          "totalBytes": 1379810,
+          "byType": {
+            "Document": 5006,
+            "Stylesheet": 116974,
+            "Image": 59970,
+            "Script": 39027,
+            "Font": 1158833
+          },
+          "jsBytes": 39027,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17097
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12323
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9247
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/simon.webp",
+              "bytes": 8456
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jane.webp",
+              "bytes": 6556
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+              "bytes": 18735
+            },
+            {
+              "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+              "bytes": 12194
+            },
+            {
+              "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+              "bytes": 8098
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "plan rewritten (7 sections, TOC \"질문 1개 남음\", mode draft); title \"간호 · 도시 미정 · 2027년 7월\"; status \"1·2·3·4·5·6·7절을 고쳤어요. 질문: 도시(1절 옆).\"",
+        "ask": {
+          "wallMs": 6043,
+          "longTaskCount": 10,
+          "longTaskTotalMs": 5628,
+          "longTaskMax": 2022,
+          "cls": 0.0016,
+          "frames": {
+            "frames": 129,
+            "ms": 7083,
+            "p50": 0,
+            "p95": 116.7,
+            "max": 2233.3,
+            "over33": 14,
+            "over50": 11,
+            "estMissedFrames": 361
+          },
+          "longtasks": [
+            {
+              "t": 11350,
+              "d": 161
+            },
+            {
+              "t": 11591,
+              "d": 77
+            },
+            {
+              "t": 11741,
+              "d": 176
+            },
+            {
+              "t": 12157,
+              "d": 196
+            },
+            {
+              "t": 12393,
+              "d": 2022
+            },
+            {
+              "t": 14498,
+              "d": 1790
+            },
+            {
+              "t": 16290,
+              "d": 437
+            },
+            {
+              "t": 16971,
+              "d": 98
+            },
+            {
+              "t": 17069,
+              "d": 84
+            },
+            {
+              "t": 17184,
+              "d": 587
+            }
+          ]
+        },
+        "interactResult": "follow-up via top composer #askText (TOC hidden at this width): title \"간호 · 골드코스트 · 2027년 7월\"; TOC \"질문 1개 남음\"; status \"1·2·5·6·7절을 고쳤어요. 질문: 영어 점수(2절 옆).\"",
+        "interact": {
+          "wallMs": 3195,
+          "longTaskCount": 6,
+          "longTaskTotalMs": 999,
+          "longTaskMax": 277,
+          "cls": 0,
+          "frames": {
+            "frames": 64,
+            "ms": 4166,
+            "p50": 16.7,
+            "p95": 250.1,
+            "max": 1333.3,
+            "over33": 6,
+            "over50": 6,
+            "estMissedFrames": 186
+          },
+          "longtasks": [
+            {
+              "t": 19843,
+              "d": 209
+            },
+            {
+              "t": 20053,
+              "d": 55
+            },
+            {
+              "t": 20164,
+              "d": 219
+            },
+            {
+              "t": 20624,
+              "d": 277
+            },
+            {
+              "t": 21029,
+              "d": 124
+            },
+            {
+              "t": 21259,
+              "d": 115
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 51,
+          "totalBytes": 1276558,
+          "byType": {
+            "Document": 5012,
+            "Stylesheet": 116961,
+            "Image": 6203,
+            "Script": 39127,
+            "Font": 1109255
+          },
+          "jsBytes": 39127,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry-face.webp",
+              "bytes": 2061
+            },
+            {
+              "url": "/eduyoung-2027-dossier/brand/eduyoung-inline-color.svg",
+              "bytes": 1420
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/simon-face.webp",
+              "bytes": 1361
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jane-face.webp",
+              "bytes": 1361
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+              "bytes": 18735
+            },
+            {
+              "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+              "bytes": 12304
+            },
+            {
+              "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+              "bytes": 8088
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "plan rewritten (7 sections, TOC \"질문 1개 남음\", mode draft); title \"간호 · 도시 미정 · 2027년 7월\"; status \"1·2·3·4·5·6·7절을 고쳤어요. 질문: 도시(1절 옆).\"",
+        "ask": {
+          "wallMs": 4126,
+          "longTaskCount": 10,
+          "longTaskTotalMs": 3119,
+          "longTaskMax": 881,
+          "cls": 0,
+          "frames": {
+            "frames": 181,
+            "ms": 4900,
+            "p50": 0,
+            "p95": 66.6,
+            "max": 1150,
+            "over33": 11,
+            "over50": 11,
+            "estMissedFrames": 204
+          },
+          "longtasks": [
+            {
+              "t": 14629,
+              "d": 69
+            },
+            {
+              "t": 14741,
+              "d": 97
+            },
+            {
+              "t": 14981,
+              "d": 164
+            },
+            {
+              "t": 15256,
+              "d": 147
+            },
+            {
+              "t": 15429,
+              "d": 679
+            },
+            {
+              "t": 16127,
+              "d": 551
+            },
+            {
+              "t": 16686,
+              "d": 881
+            },
+            {
+              "t": 17568,
+              "d": 285
+            },
+            {
+              "t": 17854,
+              "d": 65
+            },
+            {
+              "t": 18128,
+              "d": 181
+            }
+          ]
+        },
+        "interactResult": "follow-up via top composer #askText (TOC hidden at this width): title \"간호 · 골드코스트 · 2027년 7월\"; TOC \"질문 1개 남음\"; status \"1·2·5·6·7절을 고쳤어요. 질문: 영어 점수(2절 옆).\"",
+        "interact": {
+          "wallMs": 3923,
+          "longTaskCount": 8,
+          "longTaskTotalMs": 2499,
+          "longTaskMax": 863,
+          "cls": 0.0016,
+          "frames": {
+            "frames": 67,
+            "ms": 4650,
+            "p50": 16.7,
+            "p95": 283.4,
+            "max": 866.6,
+            "over33": 13,
+            "over50": 12,
+            "estMissedFrames": 212
+          },
+          "longtasks": [
+            {
+              "t": 19272,
+              "d": 326
+            },
+            {
+              "t": 19853,
+              "d": 863
+            },
+            {
+              "t": 20781,
+              "d": 159
+            },
+            {
+              "t": 21017,
+              "d": 597
+            },
+            {
+              "t": 21780,
+              "d": 52
+            },
+            {
+              "t": 21846,
+              "d": 153
+            },
+            {
+              "t": 22283,
+              "d": 85
+            },
+            {
+              "t": 22446,
+              "d": 264
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 57,
+          "totalBytes": 1378367,
+          "byType": {
+            "Document": 5005,
+            "Stylesheet": 116899,
+            "Script": 39078,
+            "Image": 59930,
+            "Font": 1157455
+          },
+          "jsBytes": 39078,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-dossier/img/team/harry.webp",
+              "bytes": 17095
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jimmy.webp",
+              "bytes": 12363
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/tevin.webp",
+              "bytes": 9292
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/simon.webp",
+              "bytes": 8400
+            },
+            {
+              "url": "/eduyoung-2027-dossier/img/team/jane.webp",
+              "bytes": 6519
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-dossier/vendor/ey-engine.js",
+              "bytes": 18628
+            },
+            {
+              "url": "/eduyoung-2027-dossier/js/dossier-core.js",
+              "bytes": 12176
+            },
+            {
+              "url": "/eduyoung-2027-dossier/js/dossier-home.js",
+              "bytes": 8274
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      }
+    ]
+  },
+  "guide": {
+    "slug": "guide",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:54:05.827Z",
+    "load": {
+      "unthrottledDesktop": [
+        {
+          "run": 1,
+          "loadWallMs": 5211,
+          "fcp": 2064,
+          "lcp": {
+            "t": 2064,
+            "size": 56852,
+            "el": "h1#hero-title",
+            "url": ""
+          },
+          "cls": 0.0119,
+          "shifts": [
+            {
+              "t": 3085,
+              "v": 0.0023
+            },
+            {
+              "t": 3424,
+              "v": 0
+            },
+            {
+              "t": 3557,
+              "v": 0.0089
+            },
+            {
+              "t": 4159,
+              "v": 0.0006
+            },
+            {
+              "t": 4192,
+              "v": 0
+            },
+            {
+              "t": 5009,
+              "v": 0
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1185,
+              "d": 851
+            },
+            {
+              "t": 3011,
+              "d": 79
+            },
+            {
+              "t": 3442,
+              "d": 121
+            },
+            {
+              "t": 4111,
+              "d": 51
+            },
+            {
+              "t": 4925,
+              "d": 91
+            },
+            {
+              "t": 5193,
+              "d": 391
+            },
+            {
+              "t": 5585,
+              "d": 337
+            }
+          ],
+          "ttfb": 501,
+          "dcl": 2092,
+          "load": 5193,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700",
+              "end": 1028
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-guide/assets/css/guide.css",
+              "end": 1091
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 14,
+          "framesFirstSeconds": {
+            "frames": 363,
+            "ms": 8033,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 833.3,
+            "over33": 7,
+            "over50": 6,
+            "estMissedFrames": 119
+          },
+          "longTaskTotalMs": 1921,
+          "longTaskCount": 7,
+          "net": {
+            "requests": 56,
+            "totalBytes": 939689,
+            "byType": {
+              "Document": 7444,
+              "Stylesheet": 68744,
+              "Image": 226484,
+              "Script": 24418,
+              "Font": 612599
+            },
+            "jsBytes": 24418,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+                "bytes": 116777
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+                "bytes": 62818
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+                "bytes": 26669
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/harry-160.webp",
+                "bytes": 4736
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/tevin-160.webp",
+                "bytes": 3511
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+                "bytes": 18677
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/js/site.js",
+                "bytes": 5741
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 5760,
+          "fcp": 2104,
+          "lcp": {
+            "t": 2104,
+            "size": 56852,
+            "el": "h1#hero-title",
+            "url": ""
+          },
+          "cls": 0.0106,
+          "shifts": [
+            {
+              "t": 2800,
+              "v": 0.0002
+            },
+            {
+              "t": 3339,
+              "v": 0.0103
+            },
+            {
+              "t": 3442,
+              "v": 0
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1230,
+              "d": 52
+            },
+            {
+              "t": 1282,
+              "d": 764
+            },
+            {
+              "t": 3153,
+              "d": 189
+            },
+            {
+              "t": 3356,
+              "d": 98
+            },
+            {
+              "t": 3872,
+              "d": 116
+            },
+            {
+              "t": 4237,
+              "d": 59
+            },
+            {
+              "t": 4315,
+              "d": 461
+            }
+          ],
+          "ttfb": 664,
+          "dcl": 1235,
+          "load": 4316,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700",
+              "end": 1196
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-guide/assets/css/guide.css",
+              "end": 729
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 14,
+          "framesFirstSeconds": {
+            "frames": 504,
+            "ms": 10400,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 800,
+            "over33": 9,
+            "over50": 7,
+            "estMissedFrames": 120
+          },
+          "longTaskTotalMs": 1739,
+          "longTaskCount": 7,
+          "net": {
+            "requests": 56,
+            "totalBytes": 938285,
+            "byType": {
+              "Document": 7443,
+              "Stylesheet": 68719,
+              "Image": 226421,
+              "Script": 24436,
+              "Font": 611266
+            },
+            "jsBytes": 24436,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+                "bytes": 116733
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+                "bytes": 62788
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+                "bytes": 26829
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/harry-160.webp",
+                "bytes": 4672
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/tevin-160.webp",
+                "bytes": 3499
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+                "bytes": 18829
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/js/site.js",
+                "bytes": 5607
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "loadWallMs": 3993,
+          "fcp": 1400,
+          "lcp": {
+            "t": 1400,
+            "size": 56852,
+            "el": "h1#hero-title",
+            "url": ""
+          },
+          "cls": 0.0132,
+          "shifts": [
+            {
+              "t": 3874,
+              "v": 0.0132
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 682,
+              "d": 54
+            },
+            {
+              "t": 737,
+              "d": 623
+            },
+            {
+              "t": 1360,
+              "d": 50
+            },
+            {
+              "t": 3457,
+              "d": 428
+            }
+          ],
+          "ttfb": 139,
+          "dcl": 707,
+          "load": 3982,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700",
+              "end": 628
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-guide/assets/css/guide.css",
+              "end": 173
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 14,
+          "framesFirstSeconds": {
+            "frames": 328,
+            "ms": 7300,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 633.3,
+            "over33": 8,
+            "over50": 7,
+            "estMissedFrames": 110
+          },
+          "longTaskTotalMs": 1155,
+          "longTaskCount": 4,
+          "net": {
+            "requests": 56,
+            "totalBytes": 939837,
+            "byType": {
+              "Document": 7444,
+              "Stylesheet": 68722,
+              "Image": 226570,
+              "Script": 24245,
+              "Font": 612856
+            },
+            "jsBytes": 24245,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+                "bytes": 116735
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+                "bytes": 62843
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+                "bytes": 26774
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/harry-160.webp",
+                "bytes": 4861
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/tevin-160.webp",
+                "bytes": 3647
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+                "bytes": 18660
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/js/site.js",
+                "bytes": 5585
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "run": 1,
+          "loadWallMs": 10497,
+          "fcp": 4568,
+          "lcp": {
+            "t": 4568,
+            "size": 33401,
+            "el": "h1#hero-title",
+            "url": ""
+          },
+          "cls": 0,
+          "shifts": [],
+          "longtasks": [
+            {
+              "t": 2714,
+              "d": 113
+            },
+            {
+              "t": 2827,
+              "d": 1687
+            },
+            {
+              "t": 4515,
+              "d": 130
+            },
+            {
+              "t": 4652,
+              "d": 836
+            },
+            {
+              "t": 5660,
+              "d": 59
+            },
+            {
+              "t": 5795,
+              "d": 160
+            },
+            {
+              "t": 5956,
+              "d": 150
+            },
+            {
+              "t": 6106,
+              "d": 1068
+            },
+            {
+              "t": 7197,
+              "d": 108
+            },
+            {
+              "t": 9299,
+              "d": 440
+            },
+            {
+              "t": 9931,
+              "d": 287
+            },
+            {
+              "t": 10219,
+              "d": 79
+            },
+            {
+              "t": 10298,
+              "d": 187
+            },
+            {
+              "t": 11838,
+              "d": 330
+            },
+            {
+              "t": 14224,
+              "d": 158
+            },
+            {
+              "t": 15036,
+              "d": 220
+            },
+            {
+              "t": 16585,
+              "d": 54
+            }
+          ],
+          "ttfb": 1195,
+          "dcl": 2717,
+          "load": 7305,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700",
+              "end": 2553
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-guide/assets/css/guide.css",
+              "end": 2649
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 13,
+          "framesFirstSeconds": {
+            "frames": 394,
+            "ms": 17749,
+            "p50": 16.7,
+            "p95": 50,
+            "max": 1783.2,
+            "over33": 21,
+            "over50": 18,
+            "estMissedFrames": 671
+          },
+          "longTaskTotalMs": 6066,
+          "longTaskCount": 17,
+          "net": {
+            "requests": 55,
+            "totalBytes": 659308,
+            "byType": {
+              "Document": 7431,
+              "Image": 225096,
+              "Stylesheet": 68653,
+              "Script": 24426,
+              "Font": 333702
+            },
+            "jsBytes": 24426,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+                "bytes": 116823
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+                "bytes": 62917
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+                "bytes": 26700
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/harry-160.webp",
+                "bytes": 4789
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/tevin-160.webp",
+                "bytes": 3490
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+                "bytes": 18797
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/js/site.js",
+                "bytes": 5629
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 13111,
+          "fcp": 13048,
+          "lcp": {
+            "t": 13048,
+            "size": 33401,
+            "el": "h1#hero-title",
+            "url": ""
+          },
+          "cls": 0,
+          "shifts": [],
+          "longtasks": [
+            {
+              "t": 3099,
+              "d": 122
+            },
+            {
+              "t": 3222,
+              "d": 2208
+            },
+            {
+              "t": 5430,
+              "d": 81
+            },
+            {
+              "t": 5512,
+              "d": 7517
+            },
+            {
+              "t": 13107,
+              "d": 1239
+            },
+            {
+              "t": 14364,
+              "d": 76
+            },
+            {
+              "t": 17608,
+              "d": 68
+            },
+            {
+              "t": 17870,
+              "d": 468
+            }
+          ],
+          "ttfb": 1891,
+          "dcl": 13107,
+          "load": 13108,
+          "blocking": [
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700",
+              "end": 3500
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-guide/assets/css/guide.css",
+              "end": 2932
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 13,
+          "framesFirstSeconds": {
+            "frames": 120,
+            "ms": 14866,
+            "p50": 16.7,
+            "p95": 466.6,
+            "max": 7516.4,
+            "over33": 16,
+            "over50": 14,
+            "estMissedFrames": 772
+          },
+          "longTaskTotalMs": 11779,
+          "longTaskCount": 8,
+          "net": {
+            "requests": 55,
+            "totalBytes": 659057,
+            "byType": {
+              "Document": 7443,
+              "Image": 225128,
+              "Stylesheet": 68631,
+              "Font": 333536,
+              "Script": 24319
+            },
+            "jsBytes": 24319,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+                "bytes": 116784
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+                "bytes": 62794
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+                "bytes": 26758
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/harry-160.webp",
+                "bytes": 4740
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/img/tevin-160.webp",
+                "bytes": 3496
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+                "bytes": 18679
+              },
+              {
+                "url": "/eduyoung-2027-guide/assets/js/site.js",
+                "bytes": 5640
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ]
+    },
+    "interaction": [
+      {
+        "mobile": false,
+        "constrained": false,
+        "askResult": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+        "ask": {
+          "wallMs": 10576,
+          "longTaskCount": 0,
+          "longTaskTotalMs": 0,
+          "longTaskMax": 0,
+          "cls": 0,
+          "frames": {
+            "frames": 3,
+            "ms": 1983,
+            "p50": 783.3,
+            "p95": 833.3,
+            "max": 833.3,
+            "over33": 3,
+            "over50": 3,
+            "estMissedFrames": 116
+          },
+          "longtasks": []
+        },
+        "interactResult": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.",
+        "interact": {
+          "wallMs": 509,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 430,
+          "longTaskMax": 234,
+          "cls": 0,
+          "frames": {
+            "frames": 21,
+            "ms": 1117,
+            "p50": 16.7,
+            "p95": 116.8,
+            "max": 416.6,
+            "over33": 4,
+            "over50": 4,
+            "estMissedFrames": 46
+          },
+          "longtasks": [
+            {
+              "t": 4552,
+              "d": 114
+            },
+            {
+              "t": 5003,
+              "d": 234
+            },
+            {
+              "t": 5262,
+              "d": 82
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 161,
+          "totalBytes": 2710509,
+          "byType": {
+            "Document": 18729,
+            "Image": 519080,
+            "Script": 94772,
+            "Stylesheet": 205525,
+            "Font": 1872403
+          },
+          "jsBytes": 94772,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116898
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116826
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/university-800.webp",
+              "bytes": 95763
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62951
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/english-800.webp",
+              "bytes": 48797
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18820
+            },
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18808
+            },
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18699
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/answer.js",
+              "bytes": 11113
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/journey.js",
+              "bytes": 10452
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5638
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5632
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5610
+            }
+          ],
+          "hosts": [
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+        "ask": {
+          "wallMs": 45428,
+          "longTaskCount": 0,
+          "longTaskTotalMs": 0,
+          "longTaskMax": 0,
+          "cls": 0,
+          "frames": {
+            "frames": 45,
+            "ms": 7333,
+            "p50": 16.7,
+            "p95": 1433.4,
+            "max": 2316.5,
+            "over33": 8,
+            "over50": 8,
+            "estMissedFrames": 395
+          },
+          "longtasks": []
+        },
+        "interactResult": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.",
+        "interact": {
+          "wallMs": 538,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 302,
+          "longTaskMax": 177,
+          "cls": 0,
+          "frames": {
+            "frames": 83,
+            "ms": 1183,
+            "p50": 0,
+            "p95": 50.1,
+            "max": 183.4,
+            "over33": 6,
+            "over50": 5,
+            "estMissedFrames": 30
+          },
+          "longtasks": [
+            {
+              "t": 12088,
+              "d": 58
+            },
+            {
+              "t": 12232,
+              "d": 67
+            },
+            {
+              "t": 12690,
+              "d": 177
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 156,
+          "totalBytes": 1573629,
+          "byType": {
+            "Document": 18752,
+            "Image": 229422,
+            "Stylesheet": 205543,
+            "Script": 94611,
+            "Font": 1025301
+          },
+          "jsBytes": 94611,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116878
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62781
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26636
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/harry-160.webp",
+              "bytes": 4800
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/tevin-160.webp",
+              "bytes": 3471
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18729
+            },
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18678
+            },
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18628
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/answer.js",
+              "bytes": 11096
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/journey.js",
+              "bytes": 10498
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5702
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5665
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5615
+            }
+          ],
+          "hosts": [
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "journey itinerary rendered: \"브리즈번 간호 여정\", 3 options, timeline present",
+        "ask": {
+          "wallMs": 31635,
+          "longTaskCount": 0,
+          "longTaskTotalMs": 0,
+          "longTaskMax": 0,
+          "cls": 0,
+          "frames": {
+            "frames": 76,
+            "ms": 5300,
+            "p50": 16.7,
+            "p95": 333.3,
+            "max": 1833.3,
+            "over33": 8,
+            "over50": 8,
+            "estMissedFrames": 242
+          },
+          "longtasks": []
+        },
+        "interactResult": "city changed to Gold Coast on journey; plan recalculated: \"골드코스트 간호 여정\"; 바뀐 점: 도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.",
+        "interact": {
+          "wallMs": 680,
+          "longTaskCount": 3,
+          "longTaskTotalMs": 339,
+          "longTaskMax": 171,
+          "cls": 0,
+          "frames": {
+            "frames": 55,
+            "ms": 1000,
+            "p50": 0,
+            "p95": 100.1,
+            "max": 250,
+            "over33": 4,
+            "over50": 3,
+            "estMissedFrames": 33
+          },
+          "longtasks": [
+            {
+              "t": 7947,
+              "d": 113
+            },
+            {
+              "t": 8134,
+              "d": 171
+            },
+            {
+              "t": 8307,
+              "d": 55
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 157,
+          "totalBytes": 1575100,
+          "byType": {
+            "Document": 18624,
+            "Stylesheet": 205674,
+            "Image": 231025,
+            "Script": 94404,
+            "Font": 1025373
+          },
+          "jsBytes": 94404,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-guide/assets/img/brisbane-800.webp",
+              "bytes": 116734
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/melbourne-800.webp",
+              "bytes": 62781
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/goldcoast-800.webp",
+              "bytes": 26837
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/harry-160.webp",
+              "bytes": 4696
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/img/tevin-160.webp",
+              "bytes": 3468
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18841
+            },
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18665
+            },
+            {
+              "url": "/eduyoung-2027-guide/vendor/ey-engine.js",
+              "bytes": 18630
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/answer.js",
+              "bytes": 11011
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/journey.js",
+              "bytes": 10451
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5620
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5598
+            },
+            {
+              "url": "/eduyoung-2027-guide/assets/js/site.js",
+              "bytes": 5588
+            }
+          ],
+          "hosts": [
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      }
+    ]
+  },
+  "route": {
+    "slug": "route",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-09T23:57:59.821Z",
+    "load": {
+      "unthrottledDesktop": [
+        {
+          "run": 1,
+          "loadWallMs": 4061,
+          "fcp": 2468,
+          "lcp": {
+            "t": 2468,
+            "size": 23596,
+            "el": "p.msg__text",
+            "url": ""
+          },
+          "cls": 0.0047,
+          "shifts": [
+            {
+              "t": 2457,
+              "v": 0.0005
+            },
+            {
+              "t": 3497,
+              "v": 0.0027
+            },
+            {
+              "t": 4051,
+              "v": 0.0015
+            },
+            {
+              "t": 4076,
+              "v": 0
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1242,
+              "d": 521
+            },
+            {
+              "t": 1764,
+              "d": 614
+            },
+            {
+              "t": 2509,
+              "d": 989
+            },
+            {
+              "t": 3501,
+              "d": 551
+            }
+          ],
+          "ttfb": 326,
+          "dcl": 2394,
+          "load": 4053,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 426
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&displa",
+              "end": 956
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-route/css/route.css",
+              "end": 720
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 6,
+          "framesFirstSeconds": {
+            "frames": 233,
+            "ms": 6916,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 1133.3,
+            "over33": 6,
+            "over50": 4,
+            "estMissedFrames": 182
+          },
+          "longTaskTotalMs": 2675,
+          "longTaskCount": 4,
+          "net": {
+            "requests": 22,
+            "totalBytes": 437180,
+            "byType": {
+              "Document": 3654,
+              "Stylesheet": 21197,
+              "Image": 1376,
+              "Script": 48240,
+              "Font": 362713
+            },
+            "jsBytes": 48240,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+                "bytes": 1376
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-route/js/route.js",
+                "bytes": 29636
+              },
+              {
+                "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+                "bytes": 18604
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 5499,
+          "fcp": 4036,
+          "lcp": {
+            "t": 4036,
+            "size": 23596,
+            "el": "p.msg__text",
+            "url": ""
+          },
+          "cls": 0.0057,
+          "shifts": [
+            {
+              "t": 5461,
+              "v": 0.0004
+            },
+            {
+              "t": 5685,
+              "v": 0.0052
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 2566,
+              "d": 1131
+            },
+            {
+              "t": 3698,
+              "d": 292
+            },
+            {
+              "t": 5182,
+              "d": 281
+            },
+            {
+              "t": 5486,
+              "d": 193
+            },
+            {
+              "t": 5683,
+              "d": 130
+            },
+            {
+              "t": 6646,
+              "d": 55
+            }
+          ],
+          "ttfb": 562,
+          "dcl": 3994,
+          "load": 5487,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 2552
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&displa",
+              "end": 916
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-route/css/route.css",
+              "end": 890
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 6,
+          "framesFirstSeconds": {
+            "frames": 289,
+            "ms": 6933,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 1416.6,
+            "over33": 5,
+            "over50": 4,
+            "estMissedFrames": 127
+          },
+          "longTaskTotalMs": 2082,
+          "longTaskCount": 6,
+          "net": {
+            "requests": 22,
+            "totalBytes": 437108,
+            "byType": {
+              "Document": 3649,
+              "Stylesheet": 20971,
+              "Script": 48394,
+              "Image": 1442,
+              "Font": 362652
+            },
+            "jsBytes": 48394,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+                "bytes": 1442
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-route/js/route.js",
+                "bytes": 29741
+              },
+              {
+                "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+                "bytes": 18653
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "cdn.jsdelivr.net",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "loadWallMs": 6389,
+          "fcp": 1536,
+          "lcp": {
+            "t": 2112,
+            "size": 23596,
+            "el": "p.msg__text",
+            "url": ""
+          },
+          "cls": 0.0207,
+          "shifts": [
+            {
+              "t": 2075,
+              "v": 0.0147
+            },
+            {
+              "t": 4825,
+              "v": 0.0045
+            },
+            {
+              "t": 6372,
+              "v": 0.0014
+            },
+            {
+              "t": 6471,
+              "v": 0
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 847,
+              "d": 668
+            },
+            {
+              "t": 1516,
+              "d": 388
+            },
+            {
+              "t": 1905,
+              "d": 171
+            },
+            {
+              "t": 4622,
+              "d": 206
+            },
+            {
+              "t": 6407,
+              "d": 67
+            }
+          ],
+          "ttfb": 213,
+          "dcl": 2088,
+          "load": 6374,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 590
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&displa",
+              "end": 710
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-route/css/route.css",
+              "end": 288
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 6,
+          "framesFirstSeconds": {
+            "frames": 487,
+            "ms": 9600,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 666.7,
+            "over33": 4,
+            "over50": 4,
+            "estMissedFrames": 89
+          },
+          "longTaskTotalMs": 1500,
+          "longTaskCount": 5,
+          "net": {
+            "requests": 22,
+            "totalBytes": 437074,
+            "byType": {
+              "Document": 3648,
+              "Image": 1374,
+              "Script": 48253,
+              "Stylesheet": 21177,
+              "Font": 362622
+            },
+            "jsBytes": 48253,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+                "bytes": 1374
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-route/js/route.js",
+                "bytes": 29623
+              },
+              {
+                "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+                "bytes": 18630
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ],
+      "constrainedMobile": [
+        {
+          "run": 1,
+          "loadWallMs": 10535,
+          "fcp": 7356,
+          "lcp": {
+            "t": 8172,
+            "size": 23943,
+            "el": "p.msg__text",
+            "url": ""
+          },
+          "cls": 0.0005,
+          "shifts": [
+            {
+              "t": 11445,
+              "v": 0.0005
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 4648,
+              "d": 61
+            },
+            {
+              "t": 4716,
+              "d": 2624
+            },
+            {
+              "t": 7344,
+              "d": 794
+            },
+            {
+              "t": 8381,
+              "d": 1014
+            },
+            {
+              "t": 9747,
+              "d": 736
+            },
+            {
+              "t": 10500,
+              "d": 944
+            },
+            {
+              "t": 14236,
+              "d": 1063
+            }
+          ],
+          "ttfb": 1507,
+          "dcl": 8154,
+          "load": 10500,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 2652
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&displa",
+              "end": 2512
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-route/css/route.css",
+              "end": 2671
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 6,
+          "framesFirstSeconds": {
+            "frames": 129,
+            "ms": 14216,
+            "p50": 16.7,
+            "p95": 966.6,
+            "max": 2616.6,
+            "over33": 16,
+            "over50": 15,
+            "estMissedFrames": 724
+          },
+          "longTaskTotalMs": 7236,
+          "longTaskCount": 7,
+          "net": {
+            "requests": 18,
+            "totalBytes": 333210,
+            "byType": {
+              "Document": 3653,
+              "Stylesheet": 20885,
+              "Image": 1447,
+              "Script": 48365,
+              "Font": 258860
+            },
+            "jsBytes": 48365,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+                "bytes": 1447
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-route/js/route.js",
+                "bytes": 29737
+              },
+              {
+                "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+                "bytes": 18628
+              }
+            ],
+            "hosts": [
+              "cdn.jsdelivr.net",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com"
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "loadWallMs": 6327,
+          "fcp": 2148,
+          "lcp": {
+            "t": 2232,
+            "size": 23943,
+            "el": "p.msg__text",
+            "url": ""
+          },
+          "cls": 0.0004,
+          "shifts": [
+            {
+              "t": 6316,
+              "v": 0.0004
+            }
+          ],
+          "longtasks": [
+            {
+              "t": 1890,
+              "d": 231
+            },
+            {
+              "t": 2128,
+              "d": 93
+            },
+            {
+              "t": 4621,
+              "d": 84
+            },
+            {
+              "t": 4760,
+              "d": 1557
+            },
+            {
+              "t": 11511,
+              "d": 976
+            }
+          ],
+          "ttfb": 682,
+          "dcl": 2227,
+          "load": 6320,
+          "blocking": [
+            {
+              "url": "cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pr",
+              "end": 1680
+            },
+            {
+              "url": "fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&displa",
+              "end": 1540
+            },
+            {
+              "url": "jkoptico-creator.github.io/eduyoung-2027-route/css/route.css",
+              "end": 1523
+            }
+          ],
+          "fonts": 0,
+          "resourceCount": 6,
+          "framesFirstSeconds": {
+            "frames": 320,
+            "ms": 11450,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 1549.9,
+            "over33": 11,
+            "over50": 10,
+            "estMissedFrames": 367
+          },
+          "longTaskTotalMs": 2941,
+          "longTaskCount": 5,
+          "net": {
+            "requests": 18,
+            "totalBytes": 333128,
+            "byType": {
+              "Document": 3647,
+              "Stylesheet": 20895,
+              "Image": 1373,
+              "Script": 48434,
+              "Font": 258779
+            },
+            "jsBytes": 48434,
+            "largestImages": [
+              {
+                "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+                "bytes": 1373
+              }
+            ],
+            "scripts": [
+              {
+                "url": "/eduyoung-2027-route/js/route.js",
+                "bytes": 29608
+              },
+              {
+                "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+                "bytes": 18826
+              }
+            ],
+            "hosts": [
+              "fonts.googleapis.com",
+              "cdn.jsdelivr.net",
+              "fonts.gstatic.com"
+            ]
+          }
+        }
+      ]
+    },
+    "interaction": [
+      {
+        "mobile": false,
+        "constrained": false,
+        "askResult": "desktop: AI reply + route slip rendered; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, english=정하기, applicant=정하기; city asked as quick reply",
+        "ask": {
+          "wallMs": 3969,
+          "longTaskCount": 9,
+          "longTaskTotalMs": 1646,
+          "longTaskMax": 599,
+          "cls": 0,
+          "frames": {
+            "frames": 241,
+            "ms": 4816,
+            "p50": 0,
+            "p95": 33.3,
+            "max": 1016.6,
+            "over33": 9,
+            "over50": 9,
+            "estMissedFrames": 169
+          },
+          "longtasks": [
+            {
+              "t": 13504,
+              "d": 138
+            },
+            {
+              "t": 13999,
+              "d": 60
+            },
+            {
+              "t": 14061,
+              "d": 51
+            },
+            {
+              "t": 14187,
+              "d": 599
+            },
+            {
+              "t": 14787,
+              "d": 147
+            },
+            {
+              "t": 14939,
+              "d": 161
+            },
+            {
+              "t": 16473,
+              "d": 138
+            },
+            {
+              "t": 16611,
+              "d": 300
+            },
+            {
+              "t": 16912,
+              "d": 52
+            }
+          ]
+        },
+        "interactResult": "city chip edited; 10:00 직접 수정 · 도시 없음 → 골드코스트 경로표를 다시 계산했어요",
+        "interact": {
+          "wallMs": 4791,
+          "longTaskCount": 1,
+          "longTaskTotalMs": 101,
+          "longTaskMax": 101,
+          "cls": 0.0003,
+          "frames": {
+            "frames": 250,
+            "ms": 5616,
+            "p50": 16.7,
+            "p95": 16.8,
+            "max": 933.3,
+            "over33": 5,
+            "over50": 4,
+            "estMissedFrames": 87
+          },
+          "longtasks": [
+            {
+              "t": 19167,
+              "d": 101
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 24,
+          "totalBytes": 492932,
+          "byType": {
+            "Document": 3648,
+            "Stylesheet": 20995,
+            "Script": 48462,
+            "Image": 1373,
+            "Font": 418454
+          },
+          "jsBytes": 48462,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1373
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29831
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18631
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "mobile chat view: AI reply rendered, sumbar filled; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, english=정하기, applicant=정하기; city asked as qui",
+        "ask": {
+          "wallMs": 17846,
+          "longTaskCount": 43,
+          "longTaskTotalMs": 14016,
+          "longTaskMax": 4679,
+          "cls": 0,
+          "frames": {
+            "frames": 213,
+            "ms": 18649,
+            "p50": 0,
+            "p95": 533.4,
+            "max": 4549.8,
+            "over33": 40,
+            "over50": 37,
+            "estMissedFrames": 1013
+          },
+          "longtasks": [
+            {
+              "t": 11793,
+              "d": 56
+            },
+            {
+              "t": 13034,
+              "d": 52
+            },
+            {
+              "t": 13106,
+              "d": 533
+            },
+            {
+              "t": 13742,
+              "d": 142
+            },
+            {
+              "t": 13902,
+              "d": 101
+            },
+            {
+              "t": 14081,
+              "d": 53
+            },
+            {
+              "t": 14134,
+              "d": 230
+            },
+            {
+              "t": 14556,
+              "d": 53
+            },
+            {
+              "t": 14637,
+              "d": 214
+            },
+            {
+              "t": 14887,
+              "d": 343
+            },
+            {
+              "t": 15284,
+              "d": 76
+            },
+            {
+              "t": 15396,
+              "d": 78
+            },
+            {
+              "t": 15521,
+              "d": 514
+            },
+            {
+              "t": 16075,
+              "d": 57
+            },
+            {
+              "t": 16133,
+              "d": 59
+            }
+          ]
+        },
+        "interactResult": "city chip edited; 10:01직접 수정 · 도시 없음 → 골드코스트경로표를 다시 계산했어요",
+        "interact": {
+          "wallMs": 16977,
+          "longTaskCount": 17,
+          "longTaskTotalMs": 12568,
+          "longTaskMax": 5522,
+          "cls": 0,
+          "frames": {
+            "frames": 161,
+            "ms": 17799,
+            "p50": 16.7,
+            "p95": 516.6,
+            "max": 7249.7,
+            "over33": 26,
+            "over50": 22,
+            "estMissedFrames": 907
+          },
+          "longtasks": [
+            {
+              "t": 30425,
+              "d": 569
+            },
+            {
+              "t": 31807,
+              "d": 5522
+            },
+            {
+              "t": 37482,
+              "d": 1599
+            },
+            {
+              "t": 39309,
+              "d": 521
+            },
+            {
+              "t": 40017,
+              "d": 63
+            },
+            {
+              "t": 40140,
+              "d": 418
+            },
+            {
+              "t": 40729,
+              "d": 653
+            },
+            {
+              "t": 41718,
+              "d": 57
+            },
+            {
+              "t": 41775,
+              "d": 493
+            },
+            {
+              "t": 42269,
+              "d": 112
+            },
+            {
+              "t": 42398,
+              "d": 545
+            },
+            {
+              "t": 43075,
+              "d": 274
+            },
+            {
+              "t": 43509,
+              "d": 210
+            },
+            {
+              "t": 44724,
+              "d": 104
+            },
+            {
+              "t": 44833,
+              "d": 417
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 22,
+          "totalBytes": 424481,
+          "byType": {
+            "Document": 3647,
+            "Script": 48278,
+            "Stylesheet": 21077,
+            "Image": 1374,
+            "Font": 350105
+          },
+          "jsBytes": 48278,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1374
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29623
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18655
+            }
+          ],
+          "hosts": [
+            "fonts.googleapis.com",
+            "cdn.jsdelivr.net",
+            "fonts.gstatic.com"
+          ]
+        }
+      },
+      {
+        "mobile": true,
+        "constrained": true,
+        "askResult": "mobile chat view: AI reply rendered, sumbar filled; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, english=정하기, applicant=정하기; city asked as qui",
+        "ask": {
+          "wallMs": 2797,
+          "longTaskCount": 8,
+          "longTaskTotalMs": 1613,
+          "longTaskMax": 383,
+          "cls": 0,
+          "frames": {
+            "frames": 219,
+            "ms": 4733,
+            "p50": 0,
+            "p95": 66.6,
+            "max": 1149.9,
+            "over33": 12,
+            "over50": 11,
+            "estMissedFrames": 175
+          },
+          "longtasks": [
+            {
+              "t": 9537,
+              "d": 106
+            },
+            {
+              "t": 9648,
+              "d": 85
+            },
+            {
+              "t": 9829,
+              "d": 66
+            },
+            {
+              "t": 10029,
+              "d": 140
+            },
+            {
+              "t": 10228,
+              "d": 348
+            },
+            {
+              "t": 10578,
+              "d": 204
+            },
+            {
+              "t": 10784,
+              "d": 383
+            },
+            {
+              "t": 12673,
+              "d": 281
+            }
+          ]
+        },
+        "interactResult": "city chip edited; 10:01직접 수정 · 도시 없음 → 골드코스트경로표를 다시 계산했어요",
+        "interact": {
+          "wallMs": 13346,
+          "longTaskCount": 8,
+          "longTaskTotalMs": 5992,
+          "longTaskMax": 3762,
+          "cls": 0,
+          "frames": {
+            "frames": 224,
+            "ms": 14166,
+            "p50": 16.7,
+            "p95": 50,
+            "max": 3833.2,
+            "over33": 13,
+            "over50": 11,
+            "estMissedFrames": 626
+          },
+          "longtasks": [
+            {
+              "t": 15586,
+              "d": 132
+            },
+            {
+              "t": 15777,
+              "d": 3762
+            },
+            {
+              "t": 19543,
+              "d": 115
+            },
+            {
+              "t": 21267,
+              "d": 53
+            },
+            {
+              "t": 21873,
+              "d": 1147
+            },
+            {
+              "t": 23035,
+              "d": 53
+            },
+            {
+              "t": 25945,
+              "d": 156
+            },
+            {
+              "t": 26983,
+              "d": 574
+            }
+          ]
+        },
+        "sessionNet": {
+          "requests": 22,
+          "totalBytes": 424550,
+          "byType": {
+            "Document": 3648,
+            "Stylesheet": 20870,
+            "Script": 48247,
+            "Image": 1589,
+            "Font": 350196
+          },
+          "jsBytes": 48247,
+          "largestImages": [
+            {
+              "url": "/eduyoung-2027-route/brand/eduyoung-inline-color.svg",
+              "bytes": 1589
+            }
+          ],
+          "scripts": [
+            {
+              "url": "/eduyoung-2027-route/js/route.js",
+              "bytes": 29617
+            },
+            {
+              "url": "/eduyoung-2027-route/vendor/ey-engine.js",
+              "bytes": 18630
+            }
+          ],
+          "hosts": [
+            "cdn.jsdelivr.net",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ]
+        }
+      }
+    ]
+  }
+}

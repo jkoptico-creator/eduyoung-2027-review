@@ -1,0 +1,251 @@
+{
+  "960": {
+    "label": "1440x900 at 150% zoom",
+    "load": {
+      "view": "route",
+      "composer": {
+        "w": 309,
+        "h": 64,
+        "disp": "block",
+        "paneDisp": "flex"
+      },
+      "tabs": {
+        "w": 0,
+        "h": 0,
+        "disp": "none",
+        "paneDisp": "none"
+      },
+      "views": {
+        "w": 196,
+        "h": 55,
+        "disp": "flex",
+        "paneDisp": "flex"
+      },
+      "chatPane": {
+        "w": 420,
+        "h": 544,
+        "disp": "flex",
+        "paneDisp": "flex"
+      }
+    },
+    "tabToComposer": 11,
+    "firstTab": {
+      "tag": "button",
+      "id": "",
+      "cls": "chip chip--empty",
+      "act": "edit",
+      "key": "city",
+      "role": "",
+      "name": "도시: 아직 모름, 눌러서 정하기",
+      "expanded": "false",
+      "selected": null,
+      "pressed": null,
+      "inEditor": false,
+      "view": "route",
+      "hash": "#route",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        444,
+        93,
+        107,
+        34
+      ],
+      "inViewport": true
+    },
+    "afterSkip": {
+      "tag": "button",
+      "id": "",
+      "cls": "opt",
+      "act": "pick",
+      "key": "",
+      "role": "option",
+      "name": "멜버른",
+      "expanded": null,
+      "selected": "false",
+      "pressed": null,
+      "inEditor": true,
+      "view": "route",
+      "hash": "#route",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        463,
+        220,
+        103,
+        40
+      ],
+      "inViewport": true
+    }
+  },
+  "1024": {
+    "label": "small laptop/tablet landscape",
+    "load": {
+      "view": "route",
+      "composer": {
+        "w": 309,
+        "h": 64,
+        "disp": "block",
+        "paneDisp": "flex"
+      },
+      "tabs": {
+        "w": 0,
+        "h": 0,
+        "disp": "none",
+        "paneDisp": "none"
+      },
+      "views": {
+        "w": 196,
+        "h": 55,
+        "disp": "flex",
+        "paneDisp": "flex"
+      },
+      "chatPane": {
+        "w": 420,
+        "h": 712,
+        "disp": "flex",
+        "paneDisp": "flex"
+      }
+    },
+    "tabToComposer": 11,
+    "firstTab": {
+      "tag": "button",
+      "id": "",
+      "cls": "chip chip--empty",
+      "act": "edit",
+      "key": "city",
+      "role": "",
+      "name": "도시: 아직 모름, 눌러서 정하기",
+      "expanded": "false",
+      "selected": null,
+      "pressed": null,
+      "inEditor": false,
+      "view": "route",
+      "hash": "#route",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        444,
+        93,
+        107,
+        34
+      ],
+      "inViewport": true
+    },
+    "afterSkip": {
+      "tag": "button",
+      "id": "",
+      "cls": "opt",
+      "act": "pick",
+      "key": "",
+      "role": "option",
+      "name": "멜버른",
+      "expanded": null,
+      "selected": "false",
+      "pressed": null,
+      "inEditor": true,
+      "view": "route",
+      "hash": "#route",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        463,
+        220,
+        103,
+        40
+      ],
+      "inViewport": true
+    }
+  },
+  "1152": {
+    "label": "1440x900 at 125% zoom",
+    "load": {
+      "view": "route",
+      "composer": {
+        "w": 309,
+        "h": 64,
+        "disp": "block",
+        "paneDisp": "flex"
+      },
+      "tabs": {
+        "w": 0,
+        "h": 0,
+        "disp": "none",
+        "paneDisp": "none"
+      },
+      "views": {
+        "w": 196,
+        "h": 55,
+        "disp": "flex",
+        "paneDisp": "flex"
+      },
+      "chatPane": {
+        "w": 420,
+        "h": 664,
+        "disp": "flex",
+        "paneDisp": "flex"
+      }
+    },
+    "tabToComposer": 11,
+    "firstTab": {
+      "tag": "button",
+      "id": "",
+      "cls": "chip chip--empty",
+      "act": "edit",
+      "key": "city",
+      "role": "",
+      "name": "도시: 아직 모름, 눌러서 정하기",
+      "expanded": "false",
+      "selected": null,
+      "pressed": null,
+      "inEditor": false,
+      "view": "route",
+      "hash": "#route",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        444,
+        93,
+        107,
+        34
+      ],
+      "inViewport": true
+    },
+    "afterSkip": {
+      "tag": "button",
+      "id": "",
+      "cls": "opt",
+      "act": "pick",
+      "key": "",
+      "role": "option",
+      "name": "멜버른",
+      "expanded": null,
+      "selected": "false",
+      "pressed": null,
+      "inEditor": true,
+      "view": "route",
+      "hash": "#route",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        463,
+        220,
+        103,
+        40
+      ],
+      "inViewport": true
+    }
+  }
+}

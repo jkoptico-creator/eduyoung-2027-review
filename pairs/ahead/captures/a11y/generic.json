@@ -1,0 +1,908 @@
+{
+  "slug": "ahead",
+  "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+  "date": "2026-12-09T22:58:57.053Z",
+  "env": "headless Chromium via Playwright, Windows 11 laptop (i7-11370H, 8 logical cores), shared with parallel review jobs",
+  "axeVersion": "4.14.1",
+  "meta": {
+    "title": "EduYoung · 오늘부터 첫 학기까지, 달마다 보는 호주 유학 (데모)",
+    "lang": "ko",
+    "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content",
+    "h1": [
+      "내 여정표",
+      "무엇을, 어디서, 언제부터 공부하고 싶어요?"
+    ],
+    "landmarks": {
+      "main": 1,
+      "nav": 1
+    },
+    "skipLink": "질문 입력으로 바로 가기"
+  },
+  "motionDesktop": {
+    "runningAnimations": 0,
+    "infinite": 0,
+    "list": [],
+    "styleMutations": 0,
+    "mutatedTargets": [],
+    "canvases": 0,
+    "smoothScroll": "auto"
+  },
+  "visibleTextDesktop": 666,
+  "axeHome": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 5,
+        "targets": [
+          ".is-today > .mo-items > .mo-season[aria-hidden=\"true\"]",
+          ".is-empty-future[data-i=\"3\"][data-season=\"autumn\"] > .mo-items > .mo-season[aria-hidden=\"true\"]",
+          ".is-empty-future[data-i=\"6\"][data-season=\"winter\"] > .mo-items > .mo-season[aria-hidden=\"true\"]",
+          ".is-empty-future[data-i=\"9\"][data-season=\"spring\"] > .mo-items > .mo-season[aria-hidden=\"true\"]"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+      }
+    ]
+  },
+  "tabWalk": [
+    {
+      "tag": "a",
+      "path": "a.skip",
+      "role": "",
+      "name": "질문 입력으로 바로 가기",
+      "tabindex": null,
+      "rect": [
+        16,
+        8,
+        182,
+        42
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 1
+    },
+    {
+      "tag": "a",
+      "path": "header.top > a.brand",
+      "role": "",
+      "name": "EduYoung 처음 화면",
+      "tabindex": null,
+      "rect": [
+        40,
+        15,
+        138,
+        29
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 2
+    },
+    {
+      "tag": "a",
+      "path": "header.top > nav.top-nav > a#human-top",
+      "role": "",
+      "name": "상담사와 바로 이야기하기",
+      "tabindex": null,
+      "rect": [
+        1210,
+        8,
+        190,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 3
+    },
+    {
+      "tag": "textarea",
+      "path": "form#ask-form > div.ask-box > textarea#ask-field",
+      "role": "",
+      "name": "질문",
+      "tabindex": null,
+      "rect": [
+        82,
+        285,
+        299,
+        62
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "",
+      "shadow": "",
+      "indicator": false,
+      "focusVisible": true,
+      "i": 4
+    },
+    {
+      "tag": "button",
+      "path": "form#ask-form > div.ask-box > button#ask-send",
+      "role": "",
+      "name": "보내기",
+      "tabindex": null,
+      "rect": [
+        389,
+        302,
+        70,
+        44
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 5
+    },
+    {
+      "tag": "button",
+      "path": "ul.starters-list > li > button.chip",
+      "role": "",
+      "name": "멜버른 회계 · 3월 시작",
+      "tabindex": null,
+      "rect": [
+        65,
+        422,
+        157,
+        40
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 6
+    },
+    {
+      "tag": "button",
+      "path": "ul.starters-list > li > button.chip",
+      "role": "",
+      "name": "골드코스트 · 중학교 2학년 딸",
+      "tabindex": null,
+      "rect": [
+        230,
+        422,
+        193,
+        40
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 7
+    },
+    {
+      "tag": "button",
+      "path": "ul.starters-list > li > button.chip",
+      "role": "",
+      "name": "브리즈번 간호 · 영어 먼저? 바로 입학?",
+      "tabindex": null,
+      "rect": [
+        65,
+        470,
+        241,
+        40
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 8
+    },
+    {
+      "tag": "a",
+      "path": "div#starters > p.human-line > a.text-link",
+      "role": "",
+      "name": "상담사와 바로 이야기하기",
+      "tabindex": null,
+      "rect": [
+        145,
+        529,
+        140,
+        16
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 9
+    },
+    {
+      "tag": "div",
+      "path": "div.work > section#stage > div#stage-body",
+      "role": "region",
+      "name": "보고 있는 달 자세히",
+      "tabindex": "0",
+      "rect": [
+        532,
+        84,
+        868,
+        592
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 10
+    },
+    {
+      "tag": "div",
+      "path": "section#band > div#ruler-wrap > div#scrub",
+      "role": "slider",
+      "name": "보고 있는 달",
+      "tabindex": "0",
+      "rect": [
+        70,
+        847,
+        44,
+        28
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 11
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "12 오늘 2026년 12월 오늘: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        40,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 12
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "01 2027 2027년 1월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        145,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 13
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "02 2027년 2월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        249,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 14
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "03 2027년 3월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        354,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 15
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "04 2027년 4월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        458,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 16
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "05 2027년 5월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        563,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 17
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "06 2027년 6월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        668,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 18
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "07 2027년 7월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        772,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 19
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "08 2027년 8월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        877,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 20
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "09 2027년 9월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        982,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 21
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "10 2027년 10월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        1086,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 22
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "11 2027년 11월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        1191,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 23
+    },
+    {
+      "tag": "button",
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "role": "",
+      "name": "12 2027년 12월: 비어 있는 달",
+      "tabindex": null,
+      "rect": [
+        1295,
+        789,
+        105,
+        54
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 24
+    },
+    {
+      "tag": "a",
+      "path": "div.foot-demo > p#credits > a",
+      "role": "",
+      "name": "멜버른 Nick-D CC BY-SA 4.0",
+      "tabindex": null,
+      "rect": [
+        772,
+        816,
+        148,
+        14
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 25
+    },
+    {
+      "tag": "a",
+      "path": "div.foot-demo > p#credits > a",
+      "role": "",
+      "name": "브리즈번 J. R. McPherson CC BY-SA 4.0",
+      "tabindex": null,
+      "rect": [
+        929,
+        816,
+        208,
+        14
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 26
+    },
+    {
+      "tag": "a",
+      "path": "div.foot-demo > p#credits > a",
+      "role": "",
+      "name": "골드코스트 Jack Bain CC BY 4.0",
+      "tabindex": null,
+      "rect": [
+        1146,
+        816,
+        164,
+        14
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 27
+    },
+    {
+      "tag": "a",
+      "path": "div.foot-demo > p#credits > a",
+      "role": "",
+      "name": "시드니 J. R. McPherson CC BY-SA 4.0",
+      "tabindex": null,
+      "rect": [
+        745,
+        816,
+        630,
+        33
+      ],
+      "visible": true,
+      "obscured": true,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 28
+    },
+    {
+      "tag": "a",
+      "path": "div.foot-demo > p#credits > a",
+      "role": "",
+      "name": "서울 Kang Byeong Kee CC BY 3.0",
+      "tabindex": null,
+      "rect": [
+        892,
+        835,
+        176,
+        14
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 29
+    },
+    {
+      "tag": "a",
+      "path": "div.foot-demo > p#credits > a",
+      "role": "",
+      "name": "인천공항 Kanchi1979 CC BY 2.5",
+      "tabindex": null,
+      "rect": [
+        1077,
+        835,
+        165,
+        14
+      ],
+      "visible": true,
+      "obscured": false,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "shadow": "",
+      "indicator": true,
+      "focusVisible": true,
+      "i": 30
+    }
+  ],
+  "motionReducedDesktop": {
+    "runningAnimations": 0,
+    "infinite": 0,
+    "list": [],
+    "styleMutations": 0,
+    "mutatedTargets": [],
+    "canvases": 0,
+    "smoothScroll": "auto"
+  },
+  "visibleTextReducedDesktop": 666,
+  "motionReducedMobile": {
+    "runningAnimations": 0,
+    "infinite": 0,
+    "list": [],
+    "styleMutations": 0,
+    "mutatedTargets": [],
+    "canvases": 0,
+    "smoothScroll": "auto"
+  },
+  "visibleTextReducedMobile": 379,
+  "reflow360": {
+    "viewport": 360,
+    "scrollWidth": 360,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0
+  },
+  "zoom200": {
+    "viewport": 720,
+    "scrollWidth": 720,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0,
+    "visibleText": 297,
+    "tab": [
+      {
+        "i": 1,
+        "path": "a.skip",
+        "name": "질문 입력으로 바로 가기",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 2,
+        "path": "header.top > a.brand",
+        "name": "EduYoung 처음 화면",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 3,
+        "path": "header.top > nav.top-nav > a#human-top",
+        "name": "상담사와 바로 이야기하기",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 4,
+        "path": "form#ask-form > div.ask-box > textarea#ask-field",
+        "name": "질문",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 5,
+        "path": "form#ask-form > div.ask-box > button#ask-send",
+        "name": "보내기",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 6,
+        "path": "ul.starters-list > li > button.chip",
+        "name": "멜버른 회계 · 3월 시작",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 7,
+        "path": "ul.starters-list > li > button.chip",
+        "name": "골드코스트 · 중학교 2학년 딸",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 8,
+        "path": "ul.starters-list > li > button.chip",
+        "name": "브리즈번 간호 · 영어 먼저? 바로 입학?",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 9,
+        "path": "div#starters > p.human-line > a.text-link",
+        "name": "상담사와 바로 이야기하기",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 10,
+        "path": "div#ruler > div.mo > button.mo-tick",
+        "name": "12 오늘 2026년 12월 오늘: 비어 있는 달",
+        "visible": true,
+        "obscured": true
+      },
+      {
+        "i": 11,
+        "path": "div#ruler > div.mo > button.mo-tick",
+        "name": "01 2027 2027년 1월: 비어 있는 달",
+        "visible": true,
+        "obscured": true
+      },
+      {
+        "i": 12,
+        "path": "div#ruler > div.mo > button.mo-tick",
+        "name": "02 2027년 2월: 비어 있는 달",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 13,
+        "path": "div#ruler > div.mo > button.mo-tick",
+        "name": "03 2027년 3월: 비어 있는 달",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 14,
+        "path": "div#ruler > div.mo > button.mo-tick",
+        "name": "04 2027년 4월: 비어 있는 달",
+        "visible": true,
+        "obscured": false
+      },
+      {
+        "i": 15,
+        "path": "div#ruler > div.mo > button.mo-tick",
+        "name": "05 2027년 5월: 비어 있는 달",
+        "visible": true,
+        "obscured": true
+      }
+    ]
+  },
+  "textSpacing1440": {
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0
+  },
+  "textSpacing390": {
+    "viewport": 390,
+    "scrollWidth": 390,
+    "horizontalScroll": false,
+    "offenders": [],
+    "offenderCount": 0,
+    "clipped": [],
+    "clippedCount": 0
+  },
+  "mobileGestures": {
+    "reflow390": {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "horizontalScroll": false,
+      "offenders": [],
+      "offenderCount": 0,
+      "clipped": [],
+      "clippedCount": 0
+    },
+    "before": {
+      "x": 0,
+      "y": 0,
+      "vv": 1,
+      "inner": []
+    },
+    "afterVerticalSwipe": {
+      "x": 0,
+      "y": 385,
+      "vv": 1,
+      "inner": []
+    },
+    "afterHorizontalSwipe": {
+      "x": 0,
+      "y": 385,
+      "vv": 1,
+      "inner": []
+    },
+    "afterSwipeBack": {
+      "x": 0,
+      "y": 0,
+      "vv": 1,
+      "inner": []
+    },
+    "afterDoubleTap": {
+      "x": 0,
+      "y": 97,
+      "vv": 1,
+      "inner": []
+    },
+    "touchAction": [
+      "a.skip:manipulation",
+      "a.brand:manipulation",
+      "a.nav-link:manipulation",
+      "button#print-btn:manipulation",
+      "a#human-top:manipulation",
+      "select:manipulation",
+      "select.is-empty:manipulation",
+      "button.chip:manipulation",
+      "button#ask-send:manipulation",
+      "a.text-link:manipulation",
+      "button#log-open:manipulation",
+      "div#scrub:manipulation",
+      "button.mo-tick:manipulation",
+      "div#rail:none",
+      "div#rail-thumb:manipulation"
+    ],
+    "targets": {
+      "checked": 32,
+      "under24": 4,
+      "examples": [
+        {
+          "el": "button#log-open",
+          "name": "대화 전체 보기 (1)",
+          "w": 101,
+          "h": 22
+        },
+        {
+          "el": "a",
+          "name": "멜버른 Nick-D CC BY-SA 4.0",
+          "w": 148,
+          "h": 14
+        },
+        {
+          "el": "a",
+          "name": "골드코스트 Jack Bain CC BY 4.",
+          "w": 164,
+          "h": 14
+        },
+        {
+          "el": "a",
+          "name": "인천공항 Kanchi1979 CC BY 2.",
+          "w": 165,
+          "h": 14
+        }
+      ]
+    }
+  }
+}

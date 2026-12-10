@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-10T00:15:54.228Z",
+  "sites": {
+    "ahead": [
+      {
+        "ls": [],
+        "fontsLoaded": [
+          "Pretendard Variable",
+          "IBM Plex Mono"
+        ]
+      },
+      {
+        "ls": [
+          {
+            "t": 539,
+            "v": 0.1134,
+            "src": [
+              {
+                "el": "div#stage-body.stage-body",
+                "prev": [
+                  84,
+                  616
+                ],
+                "cur": [
+                  84,
+                  592
+                ]
+              },
+              {
+                "el": "section#band.band",
+                "prev": [
+                  822,
+                  78
+                ],
+                "cur": [
+                  700,
+                  200
+                ]
+              },
+              {
+                "el": "p.human-line",
+                "prev": [
+                  440,
+                  67
+                ],
+                "cur": [
+                  527,
+                  67
+                ]
+              },
+              {
+                "el": "#text:무엇을, 어디서, 언제부터 공부하고 ",
+                "prev": [
+                  117,
+                  83
+                ],
+                "cur": [
+                  120,
+                  83
+                ]
+              }
+            ]
+          }
+        ],
+        "fontsLoaded": [
+          "Pretendard Variable",
+          "IBM Plex Mono"
+        ]
+      },
+      {
+        "ls": [
+          {
+            "t": 571,
+            "v": 0.1134,
+            "src": [
+              {
+                "el": "div#stage-body.stage-body",
+                "prev": [
+                  84,
+                  616
+                ],
+                "cur": [
+                  84,
+                  592
+                ]
+              },
+              {
+                "el": "section#band.band",
+                "prev": [
+                  822,
+                  78
+                ],
+                "cur": [
+                  700,
+                  200
+                ]
+              },
+              {
+                "el": "p.human-line",
+                "prev": [
+                  440,
+                  67
+                ],
+                "cur": [
+                  527,
+                  67
+                ]
+              },
+              {
+                "el": "#text:무엇을, 어디서, 언제부터 공부하고 ",
+                "prev": [
+                  117,
+                  83
+                ],
+                "cur": [
+                  120,
+                  83
+                ]
+              }
+            ]
+          }
+        ],
+        "fontsLoaded": [
+          "Pretendard Variable",
+          "IBM Plex Mono"
+        ]
+      }
+    ],
+    "dossier": [
+      {
+        "ls": [
+          {
+            "t": 1071,
+            "v": 0.1046,
+            "src": [
+              {
+                "el": "footer.doc-foot",
+                "prev": [
+                  189,
+                  100
+                ],
+                "cur": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "el": "nav.nav",
+                "prev": [
+                  18,
+                  40
+                ],
+                "cur": [
+                  18,
+                  40
+                ]
+              },
+              {
+                "el": "a.btn",
+                "prev": [
+                  871,
+                  29
+                ],
+                "cur": [
+                  850,
+                  48
+                ]
+              },
+              {
+                "el": "li",
+                "prev": [
+                  650,
+                  32
+                ],
+                "cur": [
+                  651,
+                  32
+                ]
+              }
+            ]
+          },
+          {
+            "t": 1202,
+            "v": 0.0096,
+            "src": [
+              {
+                "el": "section#s2.sec",
+                "prev": [
+                  777,
+                  123
+                ],
+                "cur": [
+                  754,
+                  146
+                ]
+              },
+              {
+                "el": "#text:받게 될 유학 계획서를 먼저 보여 드",
+                "prev": [
+                  105,
+                  139
+                ],
+                "cur": [
+                  97,
+                  139
+                ]
+              },
+              {
+                "el": "#text:고등학교 1학년 자녀 · 브리즈번 ·",
+                "prev": [
+                  211,
+                  44
+                ],
+                "cur": [
+                  204,
+                  44
+                ]
+              },
+              {
+                "el": "div#note-2.note",
+                "prev": [
+                  647,
+                  130
+                ],
+                "cur": [
+                  624,
+                  130
+                ]
+              }
+            ]
+          },
+          {
+            "t": 1321,
+            "v": 0.0063,
+            "src": [
+              {
+                "el": "form#askForm.ask",
+                "prev": [
+                  352,
+                  257
+                ],
+                "cur": [
+                  307,
+                  257
+                ]
+              },
+              {
+                "el": "section.person",
+                "prev": [
+                  739,
+                  159
+                ],
+                "cur": [
+                  694,
+                  159
+                ]
+              },
+              {
+                "el": "div#examples.examples",
+                "prev": [
+                  625,
+                  90
+                ],
+                "cur": [
+                  580,
+                  90
+                ]
+              },
+              {
+                "el": "p#introLede.intro__lede",
+                "prev": [
+                  251,
+                  82
+                ],
+                "cur": [
+                  206,
+                  82
+                ]
+              }
+            ]
+          }
+        ],
+        "fontsLoaded": [
+          "Gowun Batang",
+          "Noto Serif KR",
+          "Pretendard Variable"
+        ]
+      },
+      {
+        "ls": [
+          {
+            "t": 931,
+            "v": 0.0705,
+            "src": [
+              {
+                "el": "footer.doc-foot",
+                "prev": [
+                  189,
+                  100
+                ],
+                "cur": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "t": 1187,
+            "v": 0.0169,
+            "src": [
+              {
+                "el": "form#askForm.ask",
+                "prev": [
+                  352,
+                  256
+                ],
+                "cur": [
+                  307,
+                  257
+                ]
+              },
+              {
+                "el": "section.person",
+                "prev": [
+                  738,
+                  162
+                ],
+                "cur": [
+                  694,
+                  159
+                ]
+              },
+              {
+                "el": "div#examples.examples",
+                "prev": [
+                  624,
+                  90
+                ],
+                "cur": [
+                  580,
+                  90
+                ]
+              },
+              {
+                "el": "#text:고등학교 1학년 자녀 · 브리즈번 ·",
+                "prev": [
+                  211,
+                  44
+                ],
+                "cur": [
+                  204,
+                  44
+                ]
+              }
+            ]
+          },
+          {
+            "t": 1355,
+            "v": 0.0023,
+            "src": [
+              {
+                "el": "section#s2.sec",
+                "prev": [
+                  778,
+                  122
+                ],
+                "cur": [
+                  754,
+                  146
+                ]
+              },
+              {
+                "el": "div#note-2.note",
+                "prev": [
+                  648,
+                  130
+                ],
+                "cur": [
+                  624,
+                  130
+                ]
+              },
+              {
+                "el": "div.seals",
+                "prev": [
+                  598,
+                  26
+                ],
+                "cur": [
+                  574,
+                  26
+                ]
+              },
+              {
+                "el": null,
+                "prev": [
+                  636,
+                  44
+                ],
+                "cur": [
+                  612,
+                  44
+                ]
+              }
+            ]
+          }
+        ],
+        "fontsLoaded": [
+          "Gowun Batang",
+          "Noto Serif KR",
+          "Pretendard Variable"
+        ]
+      },
+      {
+        "ls": [
+          {
+            "t": 1040,
+            "v": 0.1045,
+            "src": [
+              {
+                "el": "footer.doc-foot",
+                "prev": [
+                  189,
+                  100
+                ],
+                "cur": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "el": "nav.nav",
+                "prev": [
+                  18,
+                  40
+                ],
+                "cur": [
+                  18,
+                  40
+                ]
+              },
+              {
+                "el": "a.btn",
+                "prev": [
+                  871,
+                  29
+                ],
+                "cur": [
+                  850,
+                  48
+                ]
+              },
+              {
+                "el": "li",
+                "prev": [
+                  650,
+                  32
+                ],
+                "cur": [
+                  651,
+                  32
+                ]
+              }
+            ]
+          },
+          {
+            "t": 1228,
+            "v": 0.0157,
+            "src": [
+              {
+                "el": "section#s2.sec",
+                "prev": [
+                  777,
+                  123
+                ],
+                "cur": [
+                  754,
+                  146
+                ]
+              },
+              {
+                "el": "form#askForm.ask",
+                "prev": [
+                  352,
+                  257
+                ],
+                "cur": [
+                  307,
+                  257
+                ]
+              },
+              {
+                "el": "section.person",
+                "prev": [
+                  739,
+                  159
+                ],
+                "cur": [
+                  694,
+                  159
+                ]
+              },
+              {
+                "el": "div#examples.examples",
+                "prev": [
+                  625,
+                  90
+                ],
+                "cur": [
+                  580,
+                  90
+                ]
+              }
+            ]
+          }
+        ],
+        "fontsLoaded": [
+          "Gowun Batang",
+          "Noto Serif KR",
+          "Pretendard Variable"
+        ]
+      }
+    ]
+  }
+}

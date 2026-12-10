@@ -1,0 +1,290 @@
+[
+  {
+    "file": "home-desktop.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:03.553Z",
+    "viewport": "1440x900",
+    "action": "first stable desktop viewport (1440x900), 4.5 s after load",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "reduced-motion-desktop.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:20.918Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion:reduce, 1440x900, 2.5 s after load",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "reduced-motion-mobile.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:26.934Z",
+    "viewport": "390x844",
+    "action": "reducedMotion:reduce, 390x844 touch, 2.5 s after load",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "reflow-360.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:31.707Z",
+    "viewport": "360x740",
+    "action": "360x740 touch, first viewport",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "reflow-360-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:31.849Z",
+    "viewport": "360x740",
+    "action": "360x740 touch, full page",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "zoom200-720x450.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:36.085Z",
+    "viewport": "720x450",
+    "action": "200% zoom equivalent: 720x450 CSS viewport at DPR 2",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "text-spacing-1440.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:42.891Z",
+    "viewport": "1440x900",
+    "action": "WCAG 1.4.12 text-spacing bookmarklet values injected, 1440x900",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "text-spacing-390.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:47.659Z",
+    "viewport": "390x844",
+    "action": "WCAG 1.4.12 text-spacing bookmarklet values injected, 390x844",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "mobile-home.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:59:52.734Z",
+    "viewport": "390x844",
+    "action": "Chromium device emulation (390x844, touch), first viewport",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "mobile-after-gestures.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan",
+    "date": "2026-12-09T23:00:01.311Z",
+    "viewport": "390x844",
+    "action": "after vertical swipe, horizontal swipe, swipe back and double tap (CDP touch events)",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "kbd-d01-composer-focus.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:43.608Z",
+    "viewport": "1440x900",
+    "action": "Tab x4 from load: composer focused (ring = .ask-box:focus-within border + shadow)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d02-completed-plan.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:19:48.623Z",
+    "viewport": "1440x900",
+    "action": "completed plan after typed nursing question + typed follow-up answers (브리즈번, 점수 없음)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d03-scrub-focus.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:19:58.965Z",
+    "viewport": "1440x900",
+    "action": "scrubber (#scrub role=slider) focused by Tab",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d04-scrub-end.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-12",
+    "date": "2026-12-09T23:20:01.786Z",
+    "viewport": "1440x900",
+    "action": "scrubber after End key (focus ring should follow the moved handle)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d05-log-dialog.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-05",
+    "date": "2026-12-09T23:20:04.628Z",
+    "viewport": "1440x900",
+    "action": "conversation log <dialog> opened with Enter on 대화 전체 보기",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d05b-log-dialog-tab.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-05",
+    "date": "2026-12-09T23:20:04.754Z",
+    "viewport": "1440x900",
+    "action": "Tab inside the log dialog (focus ring check)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d06-list-view.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/list",
+    "date": "2026-12-09T23:20:06.231Z",
+    "viewport": "1440x900",
+    "action": "list view opened with Enter on 목록으로 보기 (linear alternative to the band)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d07-handover.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:24:08.912Z",
+    "viewport": "1440x900",
+    "action": "handover (상담사에게 보낼 내용 고르기) opened with Enter; focus moved to heading",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d08-consent-checkbox-focus.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:24:14.376Z",
+    "viewport": "1440x900",
+    "action": "first consent checkbox toggled with Space; focus indicator check",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "kbd-d09-contact-radio-focus.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:24:15.579Z",
+    "viewport": "1440x900",
+    "action": "contact-method radio moved with ArrowDown; focus indicator check",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "mob-k01-simkbd-home.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:30:31.751Z",
+    "viewport": "390x500",
+    "action": "SIMULATED keyboard: composer focused, viewport shrunk 390x844 -> 390x500 (home)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "mob-k02-simkbd-plan.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:30:38.067Z",
+    "viewport": "390x500",
+    "action": "SIMULATED keyboard in plan state: composer focused, viewport 390x500",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "mob-g00-plan.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:30:38.653Z",
+    "viewport": "390x844",
+    "action": "mobile plan state after typed nursing question (Chromium device emulation 390x844, touch)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "mob-g01-after-list-swipes.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:30:44.210Z",
+    "viewport": "390x844",
+    "action": "after vertical + horizontal one-finger swipes starting on the month list",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "mob-g02-after-rail-drag.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-04",
+    "date": "2026-12-09T23:30:46.653Z",
+    "viewport": "390x844",
+    "action": "after one-finger vertical drag on the right-edge rail (#rail, touch-action:none)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "mob-g03-after-pinch.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2026-12",
+    "date": "2026-12-09T23:30:54.832Z",
+    "viewport": "390x844",
+    "action": "after two-finger pinch-out on the month list",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "tab-g01-after-band-gestures.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-08",
+    "date": "2026-12-09T23:31:12.175Z",
+    "viewport": "1024x768",
+    "action": "tablet emulation (1024x768, touch): after touch drags on the scrub/band",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "rm-d01-after-send.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-06",
+    "date": "2026-12-09T23:31:39.376Z",
+    "viewport": "1440x900",
+    "action": "reduced motion (prefers-reduced-motion: reduce): state ~immediately after send + 2 s probe",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "rm-m01-after-send.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:31:52.106Z",
+    "viewport": "390x844",
+    "action": "reduced motion (prefers-reduced-motion: reduce): state ~immediately after send + 2 s probe (Chromium device emulation 390x844, touch)",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "mob-g04-after-tap-month.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-05",
+    "date": "2026-12-09T23:33:24.057Z",
+    "viewport": "390x844",
+    "action": "tap on the 2027-05 month tick (tap alternative to the rail drag), Chromium device emulation 390x844 touch",
+    "source": "LIVE capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "perf-mobile-constrained-after-interact.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-12",
+    "date": "2026-12-09T23:47:02.645Z",
+    "viewport": "390x844",
+    "action": "end state after ask()+interact() under CPU 4x + Fast 3G",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  },
+  {
+    "file": "interrupt-double-send.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-10T00:08:43.956Z",
+    "viewport": "1440x900",
+    "action": "two follow-ups sent 150 ms apart after the completed plan; 8 s later",
+    "source": "LIVE · headless Chromium (Playwright) · A11Y-PERF owner",
+    "note": ""
+  }
+]

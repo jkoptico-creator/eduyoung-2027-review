@@ -1,0 +1,488 @@
+[
+  {
+    "file": "proto-d-open-0.7s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:02.442Z",
+    "viewport": "1440x900",
+    "action": "desktop load ~0.7s after DOMContentLoaded",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-01-open.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:05.864Z",
+    "viewport": "1440x900",
+    "action": "first stable desktop viewport (~4s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-midscroll-450.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:06.858Z",
+    "viewport": "1440x900",
+    "action": "paused halfway through first scroll (wheel 450px)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-02-below.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:09.074Z",
+    "viewport": "1440x900",
+    "action": "exactly one viewport below opening (900px)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-home-2.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:10.386Z",
+    "viewport": "1440x900",
+    "action": "home scrolled to 1800px",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-home-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:11.575Z",
+    "viewport": "1440x900",
+    "action": "home full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-rm-open.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:16.127Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion:reduce first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-rm-below.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:17.465Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion:reduce, 900px",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-01-open.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:23.022Z",
+    "viewport": "390x844",
+    "action": "mobile opening, Chromium device emulation (390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-02-below.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:25.931Z",
+    "viewport": "390x844",
+    "action": "mobile, one viewport below (844px)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m360-open.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:44.345Z",
+    "viewport": "360x780",
+    "action": "360x780 width check, Chromium device emulation",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-zoom200-open.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:24:50.451Z",
+    "viewport": "720x450",
+    "action": "200% zoom equivalent (720x450 viewport)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-10-typed.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:29:26.327Z",
+    "viewport": "1440x900",
+    "action": "typed mandatory nursing question into home search (not an example button)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-11-answer-0.3s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:29:26.835Z",
+    "viewport": "1440x900",
+    "action": "0.3s after Enter (transition search -> answer)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-11-answer-1.2s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:29:27.942Z",
+    "viewport": "1440x900",
+    "action": "1.2s after Enter",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-12-answer.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:29:30.847Z",
+    "viewport": "1440x900",
+    "action": "answer stable ~4s after Enter",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-12-answer-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:29:31.218Z",
+    "viewport": "1440x900",
+    "action": "answer page full",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-13-city-0.4s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:31:17.921Z",
+    "viewport": "1440x900",
+    "action": "clicked 브리즈번 chip, 0.4s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-13-city.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:31:20.937Z",
+    "viewport": "1440x900",
+    "action": "after choosing 브리즈번 chip (~3s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-13-city-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:31:21.589Z",
+    "viewport": "1440x900",
+    "action": "after city chip, full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-14-journey-0.4s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:31:23.833Z",
+    "viewport": "1440x900",
+    "action": "clicked 내 여정 link, 0.4s after load",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-14-journey.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:31:26.697Z",
+    "viewport": "1440x900",
+    "action": "journey (itinerary) first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-14-journey-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:31:27.340Z",
+    "viewport": "1440x900",
+    "action": "journey full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-15-edit-before.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:33:35.172Z",
+    "viewport": "1440x900",
+    "action": "journey: 조건 바꾸기 panel before edit",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-15-edit-0.25s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:33:35.593Z",
+    "viewport": "1440x900",
+    "action": "0.25s after city changed to 골드코스트",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-15-edit-city.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:33:37.307Z",
+    "viewport": "1440x900",
+    "action": "after city -> 골드코스트",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-15-edit-date.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:33:39.227Z",
+    "viewport": "1440x900",
+    "action": "after start -> 2028년 2월",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-15-dbl-0.12s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:33:42.316Z",
+    "viewport": "1440x900",
+    "action": "three edits in <50ms (city 브리즈번->멜버른, start 2027-07), 0.12s after",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-16-saved.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#id=jmxgrl9w3g0bc",
+    "date": "2026-12-09T23:33:51.357Z",
+    "viewport": "1440x900",
+    "action": "clicked 내 여정에 저장",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-16-print-media.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#id=jmxgrl9w3g0bc",
+    "date": "2026-12-09T23:33:54.082Z",
+    "viewport": "1440x900",
+    "action": "print media emulation of saved journey (parent view proxy), full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-17-handover.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/consult.html",
+    "date": "2026-12-09T23:34:00.892Z",
+    "viewport": "1440x900",
+    "action": "상담사에게 보내기 -> consult page first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-17-handover-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/consult.html",
+    "date": "2026-12-09T23:34:04.108Z",
+    "viewport": "1440x900",
+    "action": "consult page full",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-18-handover-checked.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/consult.html",
+    "date": "2026-12-09T23:37:42.199Z",
+    "viewport": "1440x900",
+    "action": "consult: checked 5 of 6 items (대화 기록 전체 left unchecked), 카카오톡, fictional name, before demo send",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-18-handover-checked-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/consult.html",
+    "date": "2026-12-09T23:37:42.487Z",
+    "viewport": "1440x900",
+    "action": "same, full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-19-handover-after.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/consult.html",
+    "date": "2026-12-09T23:37:45.157Z",
+    "viewport": "1440x900",
+    "action": "after clicking 데모로 보내 보기 (prototype sends nothing)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-20-portal.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/portal.html",
+    "date": "2026-12-09T23:37:48.304Z",
+    "viewport": "1440x900",
+    "action": "portal.html first viewport (same browser storage)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-20-portal-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/portal.html",
+    "date": "2026-12-09T23:37:48.464Z",
+    "viewport": "1440x900",
+    "action": "portal full",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-10-typed.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:37:54.365Z",
+    "viewport": "390x844",
+    "action": "mobile: typed nursing question in home search (simulated keyboard; no on-screen keyboard rendered)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-11-answer.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:37:57.437Z",
+    "viewport": "390x844",
+    "action": "mobile: answer ~3s after Enter",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-12-midconv.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:38:00.134Z",
+    "viewport": "390x844",
+    "action": "mobile: mid-conversation after tapping 브리즈번 chip",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-13-journey.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:38:02.767Z",
+    "viewport": "390x844",
+    "action": "mobile: journey first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-13b-journey-scroll.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:38:03.623Z",
+    "viewport": "390x844",
+    "action": "mobile: journey 900px",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-13c-journey-life.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#draft",
+    "date": "2026-12-09T23:38:04.463Z",
+    "viewport": "390x844",
+    "action": "mobile: journey 생활 상상하기 section",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-14-handover.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/consult.html",
+    "date": "2026-12-09T23:38:06.683Z",
+    "viewport": "390x844",
+    "action": "mobile: consult/handover first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-14b-handover-scroll.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/consult.html",
+    "date": "2026-12-09T23:38:07.823Z",
+    "viewport": "390x844",
+    "action": "mobile: handover after checking first item, 700px",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-15-portal.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/portal.html",
+    "date": "2026-12-09T23:38:09.965Z",
+    "viewport": "390x844",
+    "action": "mobile: portal",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-spot-melb.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EA%B2%BD%EC%98%81%ED%95%99%EA%B3%BC%20%EC%A1%B8%EC%97%85%ED%96%88%EC%96%B4%EC%9A%94.%20%EB%A9%9C%EB%B2%84%EB%A5%B8%EC%97%90%EC%84%9C%20%ED%9A%8C%EA%B3%84%20%EC%84%9D%EC%82%AC%EB%A5%BC%20%EB%82%B4%EB%85%84%203%EC%9B%94%EC%97%90%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:41:32.608Z",
+    "viewport": "1440x900",
+    "action": "spot-check journey \"melb\" typed into home search, answer ~3s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-spot-gc.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EC%A4%91%ED%95%99%EA%B5%90%202%ED%95%99%EB%85%84%20%EB%94%B8%EC%9D%B4%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C%20%ED%95%99%EA%B5%90%EB%A5%BC%20%EB%8B%A4%EB%8B%88%EB%A9%B4%20%EC%A2%8B%EA%B2%A0%EC%96%B4%EC%9A%94.%20%EB%B6%80%EB%AA%A8%EA%B0%80%20%EA%B0%99%EC%9D%B4%20%EA%B0%80%EC%95%BC%20%ED%95%98%EB%82%98%EC%9A%94%3F",
+    "date": "2026-12-09T23:41:40.902Z",
+    "viewport": "1440x900",
+    "action": "spot-check journey \"gc\" typed into home search, answer ~3s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-spot-bne.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EC%97%90%EC%84%9C%20%EA%B0%84%ED%98%B8%ED%95%99%20%EA%B3%B5%EB%B6%80%ED%95%98%EB%A0%A4%EB%8A%94%EB%8D%B0%20IELTS%206.0%EC%9D%B4%EC%97%90%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EA%B3%BC%EC%A0%95%20%EB%A8%BC%EC%A0%80%20%ED%95%A0%EC%A7%80%20%EB%B0%94%EB%A1%9C%20%EC%9E%85%ED%95%99%ED%95%A0%EC%A7%80%20%EB%B9%84%EA%B5%90%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:41:54.668Z",
+    "viewport": "1440x900",
+    "action": "spot-check journey \"bne\" typed into home search, answer ~3s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-kb-tab4.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/",
+    "date": "2026-12-09T23:42:01.346Z",
+    "viewport": "1440x900",
+    "action": "keyboard: 4th Tab from load, focus ring check (reducedMotion)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-rm-answer.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:42:08.030Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion: answer",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-back-nav.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC%A6%88%EB%B2%88%EA%B3%BC%20%EA%B3%A8%EB%93%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%20%EC%A4%91%20%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A0%9C%20%EC%98%88%EC%82%B0%EC%97%90%20%EB%8D%94%20%EB%A7%9E%EC%9D%84%EA%B9%8C%EC%9A%94%3F%20%EB%82%B4%EB%85%84%207%EC%9B%94%EC%97%90%20%EA%B0%84%ED%98%B8%ED%95%99%EC%9D%84%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B3%A0%20%EC%8B%B6%EA%B3%A0%2C%20%EC%B2%AB%ED%95%B4%20%EC%98%88%EC%82%B0%EC%9D%80%2035%2C000%ED%98%B8%EC%A3%BC%EB%8B%AC%EB%9F%AC%EC%98%88%EC%9A%94.%20%EC%98%81%EC%96%B4%20%EC%8B%9C%ED%97%98%EC%9D%80%20%EC%95%84%EC%A7%81%20%EC%95%88%20%EB%B4%A4%EC%96%B4%EC%9A%94.",
+    "date": "2026-12-09T23:42:13.722Z",
+    "viewport": "1440x900",
+    "action": "journey -> browser Back: state of the answer page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-21-city-brisbane.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/guides/city/brisbane.html",
+    "date": "2026-12-10T00:05:17.974Z",
+    "viewport": "1440x900",
+    "action": "deeper state: directory page first viewport (prototype equivalent of reference region pages)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-22-city-index.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/guides/city/index.html",
+    "date": "2026-12-10T00:05:19.951Z",
+    "viewport": "1440x900",
+    "action": "deeper state: directory page first viewport (prototype equivalent of reference region pages)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  }
+]

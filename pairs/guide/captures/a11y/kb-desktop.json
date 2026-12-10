@@ -1,0 +1,885 @@
+{
+  "date": "2026-12-09T23:21:09.450Z",
+  "viewport": "1440x900",
+  "steps": [
+    {
+      "k": "tab-to-composer",
+      "count": 9,
+      "found": true,
+      "stops": [
+        "a 본문으로 건너뛰기",
+        "a EduYoung 호주 유학 안내 홈",
+        "button 도시",
+        "button 공부 종류",
+        "button 준비 단계",
+        "button 상담",
+        "a 내 여정",
+        "a 상담사 연결",
+        "input#q 예: 멜버른 회계 3월"
+      ],
+      "focus": {
+        "tag": "input",
+        "id": "q",
+        "cls": "",
+        "name": "예: 멜버른 회계 3월",
+        "rect": [
+          246,
+          392,
+          535,
+          81
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "",
+        "shadow": "",
+        "focusVisible": true,
+        "url": ""
+      }
+    },
+    {
+      "k": "skip-link",
+      "skip": {
+        "tag": "a",
+        "id": "",
+        "cls": "skip",
+        "name": "본문으로 건너뛰기",
+        "rect": [
+          12,
+          12,
+          157,
+          49
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": ""
+      },
+      "afterSkip": {
+        "tag": "main",
+        "id": "main",
+        "cls": "",
+        "name": "호주 유학, 궁금한 것을 그대로 검색하세요 도시와 공부, 시작 시기를 평소 말투로 적으면 관련 가이드와 내 ",
+        "rect": [
+          0,
+          73,
+          1440,
+          1907
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "#main"
+      }
+    },
+    {
+      "k": "tab-to-composer-after-skip",
+      "count": 1
+    },
+    {
+      "k": "after-submit",
+      "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%EB%A6%AC%EC",
+      "focus": {
+        "tag": "body"
+      },
+      "title": "“브리즈번과 골드코스트 중 어디가 제 예산에 더 맞을까…” 검색 결과 — EduYoung 호주 유학 안내"
+    },
+    {
+      "k": "ask-1",
+      "q": "골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 여정표를 만들까요? 나중에 바꿔서 비교할 수 있어요.",
+      "opts": [
+        "골드코스트",
+        "브리즈번"
+      ],
+      "key": "city"
+    },
+    {
+      "k": "tab-to-option-1",
+      "pick": "브리즈번",
+      "count": 20,
+      "found": true,
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "chip",
+        "name": "브리즈번",
+        "rect": [
+          327,
+          764,
+          84,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "stops": [
+        "a 본문으로 건너뛰기",
+        "a EduYoung 호주 유학 안내 홈",
+        "button 도시",
+        "button 공부 종류",
+        "button 준비 단계",
+        "button 상담",
+        "input#hsearch-q 예: 브리즈번 간호 영어",
+        "button 검색",
+        "a 내 여정",
+        "a 상담사 연결",
+        "a 홈",
+        "input#rq 브리즈번과 골드코스트 중 어디가 제 예산에 더 맞을까요",
+        "button 검색",
+        "button 분야: 간호, 바꾸기",
+        "button 도시: 아직 정하지 않았어요, 바꾸기",
+        "button 시작 시기: 2027년 7월, 바꾸기",
+        "button 영어: 아직 몰라요, 바꾸기",
+        "button 현재 상황: 아직 몰라요, 바꾸기",
+        "button 골드코스트",
+        "button 브리즈번"
+      ]
+    },
+    {
+      "k": "after-option-1",
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "name": "내 여정으로 저장",
+        "rect": [
+          170,
+          1202,
+          181,
+          44
+        ],
+        "visible": false,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      }
+    },
+    {
+      "k": "completed-answer",
+      "text": "검색\n브리즈번과 골드코스트 중 어디가 제 예산에 더 맞을까요? 내년 7월에 간호학을 시작하고 싶고, 첫해 예산은 35,000호주달러예요. 영어 시험은 아직 안 봤어요.\n선택\n브리즈번\n필요한 정보가 모였어요. 아래 여정 초안에서 선택지를 비교해 보세요.\n\n이렇게 이해했어요\n\n브리즈번에서 간호를 공부하려고 해요. 시작은 2027년 7월이에요. 영어 점수는 아직 몰라요. 현재 상황은 아직 몰라요.\n\n밑줄 친 말을 누르면 바로 고칠 수 있어요.방금 바꾼 것 되돌리기\n\n비용은 학교·과정·도시마다 차이가 커요. 여정표에는 비교용 샘플 수치만 보여 드리고, 실제 학비는 학교 확인 후 상담사가 알려 드려요.\n여정 초안\n금액은 샘플 수치\n\n브리즈번에서 간호 공부 · 2027년 7월 시작 희망 · 시작까지 약 7개월\n\n영어 과정 → 간호학 학사\n영어 과정(진단 후 결정, 예: 10~30주) + 학사 과정\n지금 조건에 가장 가까움\n간호학 학사 바로 입학\n학사 과정만(일반적으로 3년 내외) \n학교 확인 필요\n조건 확인 필요\n간호 디플로마 → 학사 연계\n디플로마 + 학사(학점 인정 범위에 따라 달라짐)\n대안\n\n영어 점수를 몰라서 영어 과정이 필요한 경우를 앞에 두었어요. 점수를 알려 주시면 순서가 바뀔 수 있어요.\n\n내 여정으로 저장\n저장하지 않고 열어 보기\n\n비교표, 준비 일정, 확인할 것, 다음 단계까지 정리돼요. 연락처는 필요 없어요.\n\n더 정확하게\n\n지금 영어 점수가 있어요?선택 · 알려 주시면 더 정확해져요\n\n점수에 따라 영어 과정을 먼저 할지, 바로 입학을 노릴지가 달라져요. 없으면 \"점수 없음\"을 고르세요.\n\nIELTS 5.5\nIELTS 6.0\nIELTS 6.5\nIELTS 7.0 이상\n점수 없음\n직접 입력\n보내기",
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "name": "내 여정으로 저장",
+        "rect": [
+          170,
+          1202,
+          181,
+          44
+        ],
+        "visible": false,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      }
+    },
+    {
+      "k": "axe-search-completed",
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+          "tags": [],
+          "count": 1,
+          "targets": [
+            ".hsearch"
+          ],
+          "sample": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ]
+    },
+    {
+      "k": "tab-to-city-token",
+      "count": 6,
+      "found": true,
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "token is-new",
+        "name": "도시: 브리즈번, 바꾸기",
+        "rect": [
+          170,
+          531,
+          93,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "rgb(11, 107, 80) 0px -2px 0px 0px inset",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      }
+    },
+    {
+      "k": "token-editor-open",
+      "focus": {
+        "tag": "select",
+        "id": "ed-city",
+        "cls": "select",
+        "name": "멜버른 시드니 브리즈번 골드코스트 퍼스 애들레이드 호바트 캔버라 케언즈 선샤인코스트",
+        "rect": [
+          184,
+          675,
+          567,
+          50
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "editor": true
+    },
+    {
+      "k": "token-editor-escape",
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "token",
+        "name": "도시: 브리즈번, 바꾸기",
+        "rect": [
+          170,
+          531,
+          93,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "rgb(11, 107, 80) 0px -2px 0px 0px inset",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "editorStillOpen": false
+    },
+    {
+      "k": "token-editor-apply",
+      "before": "brisbane",
+      "mid": "sydney",
+      "applyFocus": {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--primary",
+        "name": "적용",
+        "rect": [
+          759,
+          681,
+          68,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "focusAfter": {
+        "tag": "button",
+        "id": "",
+        "cls": "token is-new",
+        "name": "도시: 시드니, 바꾸기",
+        "rect": [
+          170,
+          561,
+          70,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "rgb(11, 107, 80) 0px -2px 0px 0px inset",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "sentence": "시드니에서 간호를 공부하려고 해요. 시작은 2027년 7월이에요. 영어 점수는 아직 몰라요. 현재 상황은 아직 몰라요."
+    },
+    {
+      "k": "undo",
+      "found": true,
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "token",
+        "name": "도시: 브리즈번, 바꾸기",
+        "rect": [
+          170,
+          531,
+          93,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "rgb(11, 107, 80) 0px -2px 0px 0px inset",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      },
+      "sentence": "브리즈번에서 간호를 공부하려고 해요. 시작은 2027년 7월이에요. 영어 점수는 아직 몰라요. 현재 상황은 아직 몰라요."
+    },
+    {
+      "k": "tab-to-save",
+      "count": 5,
+      "found": true
+    },
+    {
+      "k": "after-save",
+      "focus": {
+        "tag": "a",
+        "id": "",
+        "cls": "btn btn--primary is-saved",
+        "name": "저장됨 · 내 여정 열기",
+        "rect": [
+          170,
+          472,
+          211,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "search.html#q=%EB%B8%8C%EB%A6%A"
+      }
+    },
+    {
+      "k": "journey-loaded",
+      "url": "2027-guide/journey.html#id=jmxgr5w4ivo3x",
+      "focus": {
+        "tag": "body"
+      },
+      "title": "브리즈번 간호 여정 — 내 여정 · EduYoung 호주 유학 안내"
+    },
+    {
+      "k": "goBack-from-journey",
+      "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/search.html#q=%EB%B8%8C%E",
+      "hasPreview": true,
+      "sentence": "브리즈번에서 간호를 공부하려고 해요. 시작은 2027년 7월이에요. 영어 점수는 아직 몰라요. 현재 상황은 아직 몰라요."
+    },
+    {
+      "k": "goForward",
+      "url": "2027-guide/journey.html#id=jmxgr5w4ivo3x",
+      "h1": "브리즈번 간호 여정"
+    },
+    {
+      "k": "alt-left-from-journey",
+      "url": "https://jkoptico-creator.github.io/eduyoung-2027-guide/journey.html#id=jmxgr5w4i",
+      "hasPreview": false
+    },
+    {
+      "k": "alt-right",
+      "url": "2027-guide/journey.html#id=jmxgr5w4ivo3x"
+    },
+    {
+      "k": "axe-journey",
+      "violations": []
+    },
+    {
+      "k": "journey-tabwalk",
+      "stops": [
+        "1 a 본문으로 건너뛰기 vis=true obs=false ind=true",
+        "2 a EduYoung 호주 유학 안내 홈 vis=true obs=false ind=true",
+        "3 button 도시 vis=true obs=false ind=true",
+        "4 button 공부 종류 vis=true obs=false ind=true",
+        "5 button 준비 단계 vis=true obs=false ind=true",
+        "6 button 상담 vis=true obs=false ind=true",
+        "7 input 가이드 검색 vis=true obs=false ind=true",
+        "8 button 검색 vis=true obs=false ind=true",
+        "9 a 내 여정 1 개 저장함 vis=true obs=false ind=true",
+        "10 a 상담사 연결 vis=true obs=false ind=true",
+        "11 a 홈 vis=true obs=false ind=true",
+        "12 button 저장됨 vis=true obs=false ind=true",
+        "13 button 인쇄 vis=true obs=false ind=true",
+        "14 a 상담사에게 보내기 vis=true obs=false ind=true",
+        "15 summary 조건 바꾸기 브리즈번 · 2027년 7월 · 영어  vis=true obs=false ind=true",
+        "16 select 도시 vis=true obs=false ind=true",
+        "17 select 분야 vis=true obs=false ind=true",
+        "18 select 시작 시기 vis=true obs=false ind=true",
+        "19 select 영어 vis=true obs=false ind=true",
+        "20 a 목표 vis=true obs=false ind=true",
+        "21 a 선택지 vis=true obs=false ind=true",
+        "22 a 비교표 vis=true obs=false ind=true",
+        "23 a 준비 일정 vis=true obs=false ind=true",
+        "24 a 확인할 것 vis=true obs=false ind=true",
+        "25 a 다음 단계 vis=true obs=false ind=true",
+        "26 a 생활 상상하기 vis=true obs=false ind=true",
+        "27 a 연결된 가이드 vis=true obs=false ind=true",
+        "28 a 과정 설명 보기 vis=true obs=false ind=true",
+        "29 a 브리즈번에서 학교 찾기 vis=true obs=false ind=true",
+        "30 a 과정 설명 보기 vis=true obs=false ind=true",
+        "31 a 과정 설명 보기 vis=true obs=false ind=true",
+        "32 div 선택지 비교표, 가로로 스크롤할 수 있어요 vis=true obs=false ind=true",
+        "33 a 일정 거꾸로 계산하기 vis=true obs=false ind=true",
+        "34 button 정하기 vis=true obs=false ind=true",
+        "35 a 상담사에게 다음 단계 묻기 vis=true obs=false ind=true",
+        "36 a 브리즈번 유학 가이드에서 더 보기 vis=true obs=false ind=true",
+        "37 a 브리즈번 유학 가이드 도시 생활과 학교 찾기 vis=true obs=false ind=true",
+        "38 a 대학·대학원 유학 가이드 학교에 확인할 것 vis=true obs=false ind=true",
+        "39 a 유학 준비 단계: 시작 시기에서 거꾸로 계산하기 준 vis=true obs=false ind=true",
+        "40 a 가이드 전체 vis=true obs=false ind=true",
+        "41 a 도시별 가이드 vis=true obs=false ind=true",
+        "42 a 공부 종류별 가이드 vis=true obs=false ind=true",
+        "43 a 준비 단계 vis=true obs=false ind=true",
+        "44 a 내 여정 vis=true obs=false ind=true",
+        "45 a 상담사 연결 vis=true obs=false ind=true"
+      ]
+    },
+    {
+      "k": "tab-to-cond-city",
+      "count": 16,
+      "found": true,
+      "focus": {
+        "tag": "select",
+        "id": "c-city",
+        "cls": "select",
+        "name": "멜버른 시드니 브리즈번 골드코스트 퍼스 애들레이드 호바트 캔버라 케언즈 선샤인코스트",
+        "rect": [
+          165,
+          452,
+          250,
+          50
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "journey.html#id=jmxgr5w4ivo3x"
+      }
+    },
+    {
+      "k": "cond-city-change",
+      "v0": "brisbane",
+      "v1": "sydney",
+      "focus": {
+        "tag": "select",
+        "id": "c-city",
+        "cls": "select",
+        "name": "멜버른 시드니 브리즈번 골드코스트 퍼스 애들레이드 호바트 캔버라 케언즈 선샤인코스트",
+        "rect": [
+          165,
+          452,
+          250,
+          50
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "journey.html#id=jmxgr5w4ivo3x"
+      },
+      "changes": "바뀐 점\n도시가 브리즈번에서 시드니(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.\n\n이전 조건으로 되돌리기",
+      "h1": "시드니 간호 여정"
+    },
+    {
+      "k": "tab-to-journey-undo",
+      "count": 12,
+      "found": true,
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "undo",
+        "name": "이전 조건으로 되돌리기",
+        "rect": [
+          498,
+          137,
+          163,
+          30
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "journey.html#id=jmxgr5w4ivo3x"
+      },
+      "stops": [
+        "select#c-field 회계 간호 중·고등학교 초등학교 영어 과정 IT 경영 ",
+        "select#c-start 2027년 1월 2027년 2월 2027년 3월 202",
+        "select#c-english 아직 몰라요 점수 없음 IELTS 5.0 IELTS 5",
+        "a 목표",
+        "a 선택지",
+        "a 비교표",
+        "a 준비 일정",
+        "a 확인할 것",
+        "a 다음 단계",
+        "a 생활 상상하기",
+        "a 연결된 가이드",
+        "button 이전 조건으로 되돌리기"
+      ]
+    },
+    {
+      "k": "journey-undo",
+      "focus": {
+        "tag": "body"
+      },
+      "h1": "브리즈번 간호 여정"
+    },
+    {
+      "k": "compare-table",
+      "sw": 861,
+      "cw": 826
+    },
+    {
+      "k": "mega-menu",
+      "trigFound": true,
+      "megaOpen": true,
+      "inMega": {
+        "tag": "a",
+        "id": "",
+        "cls": "",
+        "name": "멜버른 트램과 도서관, 대학이 모인 빅토리아주의 주도",
+        "rect": [
+          448,
+          108,
+          410,
+          89
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "journey.html#id=jmxgr5w4ivo3x"
+      },
+      "afterEsc": {
+        "tag": "button",
+        "id": "",
+        "cls": "nav__trigger",
+        "name": "도시",
+        "rect": [
+          296,
+          13,
+          76,
+          45
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "journey.html#id=jmxgr5w4ivo3x"
+      },
+      "stillOpen": false
+    },
+    {
+      "k": "tab-to-send-to-adviser",
+      "count": 11,
+      "found": true
+    },
+    {
+      "k": "consult-loaded",
+      "focus": {
+        "tag": "body"
+      }
+    },
+    {
+      "k": "consult-form",
+      "firstCb": {
+        "tag": "input",
+        "id": "",
+        "cls": "",
+        "name": "on",
+        "rect": [
+          159,
+          552,
+          22,
+          22
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "consult.html"
+      },
+      "cbState": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "radioFocus": {
+        "tag": "input",
+        "id": "",
+        "cls": "",
+        "name": "kakao",
+        "rect": [
+          155,
+          882,
+          18,
+          18
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "consult.html"
+      },
+      "ch": "phone",
+      "subFocus": {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--service",
+        "name": "데모로 보내 보기",
+        "rect": [
+          140,
+          696,
+          193,
+          52
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "consult.html"
+      },
+      "pvCount": "4개 항목",
+      "axe": []
+    },
+    {
+      "k": "handover-done",
+      "focus": {
+        "tag": "div",
+        "id": "",
+        "cls": "done",
+        "name": "보낼 준비가 끝났어요 데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요. 입력한 연락처는 ",
+        "rect": [
+          140,
+          90,
+          1160,
+          853
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "",
+        "focusVisible": true,
+        "url": "consult.html"
+      },
+      "text": "보낼 준비가 끝났어요\n\n데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요. 입력한 연락처는 저장하지 않았어요.\n\n공유하기로 고른 내용\n4개 항목\n분야\n간호\n도시\n브리즈번\n시작 희망 시기\n2027년 7월\n여정표(선택지·비교·일정)\n3개 선택지\n연락 방법\n전화\n실제 서비스라면 다음에 일어나는 일\n상담사는 체크한 항목만 볼 수 있어요. 체크하지 않은 내용은 공유되지 않아요.\n담당 상담사가 여정표를 먼저 읽고, 전화로 연락할 시간을 제안해요.\n첫 상담에서는 여정표의 확인 필요 항목부터 함께 정리해요. 상담과 학교 지원은 무료예요.\n등록하면 같은 여정표가 학생 포털로 이어져요.\n등록했다고 보고 포털 미리보기로 이어가기\n내 여정으로 돌아가기\n보낼 항목 다시 고르기",
+      "axe": []
+    },
+    {
+      "k": "goBack-from-consult-done",
+      "url": "/eduyoung-2027-guide/journey.html#id=jmxgr5w4ivo3x",
+      "h1": "브리즈번 간호 여정"
+    },
+    {
+      "k": "goForward-to-consult",
+      "url": "creator.github.io/eduyoung-2027-guide/consult.html",
+      "doneVisible": false
+    },
+    {
+      "k": "portal-tab-focus",
+      "count": 13,
+      "found": true,
+      "focus": {
+        "tag": "button",
+        "id": "tab-overview",
+        "cls": "",
+        "name": "개요",
+        "rect": [
+          140,
+          373,
+          240,
+          49
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "rgb(11, 93, 70) 3px 0px 0px 0px inset",
+        "focusVisible": true,
+        "url": "portal.html"
+      }
+    },
+    {
+      "k": "portal-tabs",
+      "afterRight": {
+        "tag": "button",
+        "id": "tab-review",
+        "cls": "",
+        "name": "학교 비교 검토 1",
+        "rect": [
+          140,
+          424,
+          240,
+          49
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "rgb(11, 93, 70) 3px 0px 0px 0px inset",
+        "focusVisible": true,
+        "url": "portal.html#tab=review"
+      },
+      "afterEnd": {
+        "tag": "button",
+        "id": "tab-review",
+        "cls": "",
+        "name": "학교 비교 검토 1",
+        "rect": [
+          140,
+          139,
+          240,
+          49
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "3px solid rgb(20, 32, 28) off 2px",
+        "shadow": "rgb(11, 93, 70) 3px 0px 0px 0px inset",
+        "focusVisible": true,
+        "url": "portal.html#tab=review"
+      },
+      "url": "7-guide/portal.html#tab=review",
+      "axe": []
+    }
+  ],
+  "axe": {
+    "searchCompleted": {
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+          "tags": [],
+          "count": 1,
+          "targets": [
+            ".hsearch"
+          ],
+          "sample": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "count": 5,
+          "targets": [
+            ".is-new",
+            "button[data-token=\"field\"]",
+            "button[data-token=\"start\"]",
+            "button[data-token=\"english\"]"
+          ],
+          "sample": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        }
+      ]
+    },
+    "journey": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "count": 5,
+          "targets": [
+            ".conds__hint",
+            "#c-city",
+            "#c-field",
+            "#c-start"
+          ],
+          "sample": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        }
+      ]
+    },
+    "consult": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "count": 2,
+          "targets": [
+            "li:nth-child(5) > .share-item > span > .share-item__label",
+            "li:nth-child(5) > .share-item > span > .share-item__value"
+          ],
+          "sample": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        }
+      ]
+    },
+    "handoverDone": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "count": 2,
+          "targets": [
+            ".chead > .demo-box > p",
+            ".chead > .demo-box > p > b"
+          ],
+          "sample": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        }
+      ]
+    },
+    "portal": {
+      "version": "4.14.1",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "count": 6,
+          "targets": [
+            "div:nth-child(1) > dd > .mark--school.mark",
+            "li:nth-child(2) > .review-item > span > dl > div:nth-child(4) > dt",
+            "li:nth-child(2) > .review-item > span > dl > div:nth-child(4) > dd",
+            "li:nth-child(2) > .review-item > span > dl > div:nth-child(4) > dd > .mark--sample.mark"
+          ],
+          "sample": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        }
+      ]
+    }
+  }
+}

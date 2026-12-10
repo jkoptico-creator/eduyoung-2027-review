@@ -1,0 +1,254 @@
+[
+  {
+    "file": "ref-ct-d-open-1200ms.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:09:41.777Z",
+    "viewport": "1440x900",
+    "action": "desktop load, ~1.2s after DOMContentLoaded",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-d-open-5s.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:09:45.885Z",
+    "viewport": "1440x900",
+    "action": "desktop first stable viewport, ~5s after DOMContentLoaded",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-d-01-first.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:10:23.297Z",
+    "viewport": "1440x900",
+    "action": "desktop first stable viewport after Reject on cookie banner (~8s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-d-02-scroll1.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:10:26.999Z",
+    "viewport": "1440x900",
+    "action": "one viewport below the opening (wheel 900px, settled 1.5s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-d-02b-midscroll.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:10:27.763Z",
+    "viewport": "1440x900",
+    "action": "paused ~250ms into a 450px wheel move (mid-scroll coherence)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-d-03-planner-card.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:10:45.597Z",
+    "viewport": "1440x900",
+    "action": "scrolled to Route Planner product card (settings + result + route breakdown)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-d-rm-first.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:48:35.223Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion=reduce, first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-d-rm-scroll1.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:48:37.389Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion=reduce, one viewport below",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-m-01-first.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:48:45.552Z",
+    "viewport": "390x844",
+    "action": "mobile opening, Chromium device emulation (390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-m-02-scroll1.png",
+    "url": "https://www.chargetrip.com/",
+    "date": "2026-12-09T22:48:47.469Z",
+    "viewport": "390x844",
+    "action": "mobile one viewport below, Chromium device emulation (390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-go-d-open-1500ms.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-09T22:49:49.626Z",
+    "viewport": "1440x900",
+    "action": "planner load ~1.5s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-go-d-01-first.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-09T22:56:42.004Z",
+    "viewport": "1440x900",
+    "action": "planner first stable viewport (WebGL via swiftshader)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-go-d-02-route-empty.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-09T23:24:46.067Z",
+    "viewport": "1440x900",
+    "action": "Onboarding: Select vehicle > search \"Model 3\" > Tesla Model 3 > Select this vehicle; cookie banner \"Reject all\"; clicked Route tab. No inputs typed.",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "Empty route planner (desktop 1440x900, WebGL via swiftshader)"
+  },
+  {
+    "file": "ref-go-d-03-route-input.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-09T23:25:06.181Z",
+    "viewport": "1440x900",
+    "action": "Route tab: typed \"Brisbane\" in Add starting point, chose suggestion \"Brisbane, QLD 4000, Australia\"; typed \"Sydney\" in Add destination, chose \"Sydney, NSW 2000, Australia\". Default vehicle settings visible. Calculate route not yet clicked.",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "Map tiles render slowly under swiftshader; dotted straight preview line between points"
+  },
+  {
+    "file": "ref-go-d-04-route-result.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-09T23:25:21.307Z",
+    "viewport": "1440x900",
+    "action": "Clicked \"Calculate route\" (Brisbane -> Sydney, Tesla Model 3, defaults: battery 80% departure / 10% arrival, 1 occupant, climate On, 0 kg); waited until result text \"Arrive at\" appeared + 4 s.",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "Result summary panel replaces the input form; map shows route, charge stops and alternative route label"
+  },
+  {
+    "file": "ref-go-d-04b-result-breakdown.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-09T23:25:29.508Z",
+    "viewport": "1440x900",
+    "action": "From result: scrolled the left result panel (mouse wheel over panel) to the \"Route breakdown\" stop-by-stop list.",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-go-d-05-recalc.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-09T23:35:08.046Z",
+    "viewport": "1440x900",
+    "action": "From result (Brisbane->Sydney, battery at departure 80%: 11h 20m/4 stops): clicked result-panel close (X) which returns to the input form with values kept; changed \"Battery at departure\" 80 -> 50; waited 3 s (no automatic recalculation); clicked \"Calculate route\"; waited for result +3 s.",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "Recalculated result for battery at departure 50%"
+  },
+  {
+    "file": "ref-go-m-01-first.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-10T00:02:29.270Z",
+    "viewport": "390x844",
+    "action": "Opened go.chargetrip.com, waited for UI text (>300 chars) + 3 s; no interaction",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "Chromium device emulation (390×844, touch)"
+  },
+  {
+    "file": "ref-go-m-02-route.png",
+    "url": "https://go.chargetrip.com/",
+    "date": "2026-12-10T00:03:37.185Z",
+    "viewport": "390x844",
+    "action": "Mobile: Select vehicle > \"Model 3\" > Tesla Model 3 > Select this vehicle; Reject all cookies; Route tab; start \"Brisbane, QLD 4000\", destination \"Sydney, NSW 2000\" from suggestions; tapped Calculate route; waited for result + 3.5 s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "Chromium device emulation (390×844, touch); result sheet state"
+  },
+  {
+    "file": "ref-kh-d-01-first.png",
+    "url": "https://kinhive.com/",
+    "date": "2026-12-10T00:23:47.850Z",
+    "viewport": "1440x900",
+    "action": "KINHIVE desktop first stable viewport (~5s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-kh-d-02-scroll1.png",
+    "url": "https://kinhive.com/",
+    "date": "2026-12-10T00:23:50.947Z",
+    "viewport": "1440x900",
+    "action": "one viewport below the opening (wheel 900px, settled 1.5s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-kh-d-04-intros-first.png",
+    "url": "https://kinhive.com/feature/ai-networking-matchmaking-women",
+    "date": "2026-12-10T00:24:00.787Z",
+    "viewport": "1440x900",
+    "action": "KINHIVE \"How Intros work\" page first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-kh-d-03-signature.png",
+    "url": "https://kinhive.com/feature/ai-networking-matchmaking-women",
+    "date": "2026-12-10T00:24:03.510Z",
+    "viewport": "1440x900",
+    "action": "scrolled to the match card with \"WHY YOU TWO\" reason (signature), settled 2.5s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-kh-d-rm-first.png",
+    "url": "https://kinhive.com/",
+    "date": "2026-12-10T00:24:12.718Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion=reduce, first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-kh-m-01-first.png",
+    "url": "https://kinhive.com/",
+    "date": "2026-12-10T00:24:22.507Z",
+    "viewport": "390x844",
+    "action": "mobile opening, Chromium device emulation (390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-ct-hist-20261018.png",
+    "url": "https://web.archive.org/web/20261018090026/https://www.chargetrip.com/",
+    "date": "2026-12-10T00:38:15.077Z",
+    "viewport": "1440x900",
+    "action": "desktop first viewport of archived snapshot (archive toolbar visible)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "HISTORICAL web.archive.org snapshot 20261018090026"
+  },
+  {
+    "file": "ref-ct-hist-20250614.png",
+    "url": "https://web.archive.org/web/20250614121000/https://www.chargetrip.com/",
+    "date": "2026-12-10T00:38:33.942Z",
+    "viewport": "1440x900",
+    "action": "desktop first viewport of archived snapshot (archive toolbar visible)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "HISTORICAL web.archive.org snapshot 20250614121000"
+  },
+  {
+    "file": "ref-kh-hist-20260812.png",
+    "url": "https://web.archive.org/web/20260812175019/https://kinhive.com/",
+    "date": "2026-12-10T00:39:14.820Z",
+    "viewport": "1440x900",
+    "action": "desktop first viewport of archived snapshot (archive toolbar visible)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "HISTORICAL web.archive.org snapshot 20260812175019"
+  }
+]

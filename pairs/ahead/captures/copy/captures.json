@@ -1,0 +1,173 @@
+[
+  {
+    "file": "d01-home-first-viewport.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:02:03.938Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport, desktop",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d02-home-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:02:09.836Z",
+    "viewport": "1440x900",
+    "action": "full page, desktop",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d04-nurse-turn1.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan",
+    "date": "2026-12-09T23:02:29.226Z",
+    "viewport": "1440x900",
+    "action": "typed nursing question, first reply",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d06-nurse-plan.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:02:43.165Z",
+    "viewport": "1440x900",
+    "action": "plan after three typed turns",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d07-plan-today-month.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2026-12",
+    "date": "2026-12-09T23:02:45.523Z",
+    "viewport": "1440x900",
+    "action": "plan, 오늘 month focused",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d08-plan-start-month.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:02:54.516Z",
+    "viewport": "1440x900",
+    "action": "plan, start month focused",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d09-edit-city-goldcoast.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-12",
+    "date": "2026-12-09T23:03:09.706Z",
+    "viewport": "1440x900",
+    "action": "goal line city changed to 골드코스트",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d11-list.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/list",
+    "date": "2026-12-09T23:03:42.688Z",
+    "viewport": "1440x900",
+    "action": "list view (목록으로 보기)",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d13-share-pre.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:04:48.809Z",
+    "viewport": "1440x900",
+    "action": "handover pre-submission",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d14-share-after-demo-send.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:04:55.222Z",
+    "viewport": "1440x900",
+    "action": "after 데모로 보내기 (local, nothing sent)",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d15-portal.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/portal",
+    "date": "2026-12-09T23:05:03.256Z",
+    "viewport": "1440x900",
+    "action": "portal preview",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d20-spot-turn1.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-03",
+    "date": "2026-12-09T23:05:41.585Z",
+    "viewport": "1440x900",
+    "action": "typed Melbourne accounting March question",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "d21-spot-plan.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-03",
+    "date": "2026-12-09T23:05:48.132Z",
+    "viewport": "1440x900",
+    "action": "Melbourne accounting plan",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "m01-home.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:06:06.929Z",
+    "viewport": "390x844",
+    "action": "first viewport, Chromium device emulation (390x844, touch)",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "m02-home-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:06:08.213Z",
+    "viewport": "390x844",
+    "action": "full page, mobile emulation",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "m03-composer-focused.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:06:09.096Z",
+    "viewport": "390x844",
+    "action": "composer focused, mobile emulation (no real keyboard)",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "m04-nurse-turn1.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:06:19.603Z",
+    "viewport": "390x844",
+    "action": "nursing question reply, mobile",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "m05-plan-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "date": "2026-12-09T23:06:29.374Z",
+    "viewport": "390x844",
+    "action": "plan, mobile, full page",
+    "source": "LIVE",
+    "note": ""
+  },
+  {
+    "file": "m06-share.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:06:32.880Z",
+    "viewport": "390x844",
+    "action": "handover, mobile",
+    "source": "LIVE",
+    "note": ""
+  }
+]

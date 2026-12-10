@@ -1,0 +1,50 @@
+/* Guide corrective studies (PROPOSED). Builds on R/brand/eduyoung-study.css tokens.
+   Retained Guide motif: the sign panel (radius 14 + inset white rule), now charcoal.
+   Recovered reference qualities: one large place photograph as focal object, seasonal storytelling, photo-led destination cards. */
+:root{--g-sign-r:14px;--g-rule:1.5px;--g-inset:7px;--g-line:#DDDDDD;--g-soft:#F4F4F4}
+body.ey-study{margin:0;background:#fff;color:var(--ey-text-strong);font-family:var(--ey-font-body);-webkit-font-smoothing:antialiased}
+.g-wrap{width:min(100% - 96px,1248px);margin-inline:auto}
+.g-head{height:76px;border-bottom:1px solid var(--g-line);background:#fff;position:relative;z-index:3}
+.g-head .g-wrap{height:100%;display:flex;align-items:center;gap:40px}
+.g-head .ey-logo--inline{--ey-logo-w:140px;margin:0}
+.g-nav{display:flex;gap:28px;font:500 15px/1 var(--ey-font-body);color:var(--ey-charcoal)}
+.g-nav span{padding:6px 0}
+.g-head-right{margin-left:auto;display:flex;align-items:center;gap:20px;font:500 15px/1 var(--ey-font-body);color:var(--ey-charcoal)}
+.g-link{color:var(--ey-charcoal);text-decoration:underline;text-underline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:var(--ey-radius-pill);font:700 15px/1 var(--ey-font-body);border:0;white-space:nowrap}
+.btn--teal{background:var(--ey-teal);color:var(--ey-charcoal)}
+.btn--ghost{background:transparent;color:var(--ey-charcoal);box-shadow:inset 0 0 0 1.5px var(--ey-charcoal)}
+.btn--ghost-dark{background:transparent;color:var(--ey-off-white);box-shadow:inset 0 0 0 1.5px var(--ey-off-white)}
+.btn--dark{background:var(--ey-charcoal);color:var(--ey-off-white)}
+/* sign panel: Guide's structural motif, re-coloured to EduYoung charcoal */
+.sign{position:relative;background:var(--ey-charcoal);color:var(--ey-off-white);border-radius:var(--g-sign-r);padding:26px 28px 24px}
+.sign::before{content:"";position:absolute;inset:var(--g-inset);border:var(--g-rule) solid rgba(252,252,252,.85);border-radius:calc(var(--g-sign-r) - 6px);pointer-events:none}
+.sign > *{position:relative}
+.sign-label{display:flex;align-items:center;gap:10px;font:700 15px/1.3 var(--ey-font-body);margin:0 0 14px}
+.sign-label img{width:30px;height:30px;border-radius:50%;background:#fff;padding:3px}
+.q-row{display:flex;gap:8px;background:#fff;border-radius:var(--ey-radius-pill);padding:6px 6px 6px 22px;align-items:center}
+.q-row .q{flex:1;font:500 16px/1.4 var(--ey-font-body);color:var(--ey-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.q-row .q.filled{color:var(--ey-charcoal)}
+.sugg{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.sugg li{font:500 14px/1.45 var(--ey-font-body);color:var(--ey-off-white)}
+.sugg li::before{content:"→ ";color:var(--ey-on-dark-muted)}
+.sugg li span{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(252,252,252,.45)}
+.privacy{font:400 13px/1.55 var(--ey-font-body);color:var(--ey-text-muted);margin:12px 0 0}
+.human{display:flex;align-items:center;gap:14px;margin-top:22px;padding-top:20px;border-top:1px solid var(--g-line)}
+.faces{display:flex}
+.faces img{width:34px;height:34px;border-radius:50%;border:2px solid #fff;margin-left:-8px;object-fit:cover;filter:grayscale(1)}
+.faces img:first-child{margin-left:0}
+.human p{margin:0;font:400 14px/1.5 var(--ey-font-body);color:var(--ey-text)}
+.human p b{display:block;color:var(--ey-charcoal);font-weight:700}
+.eyebrow{font:500 14px/1.4 var(--ey-font-body);color:var(--ey-text-muted);letter-spacing:.01em;margin:0 0 14px}
+.ko{font:700 44px/1.28 var(--ey-font-heading);color:var(--ey-charcoal);margin:0;word-break:keep-all;text-wrap:balance;letter-spacing:-.01em}
+.en{font:300 22px/1.3 var(--ey-font-heading);color:var(--ey-charcoal);margin:8px 0 0}
+.lead{font:400 17px/1.65 var(--ey-font-body);color:var(--ey-text-muted);margin:14px 0 0;word-break:keep-all}
+.photo{display:block;width:100%;height:100%;object-fit:cover}
+.cap{font:400 12px/1.5 var(--ey-font-body);color:var(--ey-text-muted)}
+.mark{display:inline-flex;align-items:center;gap:5px;font:600 12px/1 var(--ey-font-body);padding:5px 8px;border-radius:4px;border:1px solid currentColor;white-space:nowrap}
+.mark--school{color:#6F6F73}
+.mark--ok{color:var(--ey-charcoal)}
+.mark--adviser{color:var(--ey-charcoal);border-style:dashed}
+.h2{font:700 30px/1.3 var(--ey-font-heading);color:var(--ey-charcoal);margin:0;word-break:keep-all}
+.h2-en{font:300 18px/1.3 var(--ey-font-heading);color:var(--ey-charcoal);margin:4px 0 0}

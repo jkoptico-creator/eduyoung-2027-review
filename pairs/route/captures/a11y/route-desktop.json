@@ -1,0 +1,2030 @@
+{
+  "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+  "date": "2026-12-09T23:20:59.421Z",
+  "env": "headless Chromium (Playwright), desktop 1440x900, keyboard only",
+  "steps": {
+    "tabsToComposer": 11,
+    "composerFocus": {
+      "tag": "textarea",
+      "id": "composer-input",
+      "cls": "",
+      "act": "",
+      "key": "",
+      "role": "",
+      "name": "",
+      "expanded": null,
+      "selected": null,
+      "pressed": null,
+      "inEditor": false,
+      "view": "route",
+      "hash": "",
+      "outline": "",
+      "boxOutline": "2px solid rgb(46, 71, 209)",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        35,
+        787,
+        309,
+        64
+      ],
+      "inViewport": true
+    },
+    "afterSend": {
+      "focus": {
+        "tag": "textarea",
+        "id": "composer-input",
+        "cls": "",
+        "act": "",
+        "key": "",
+        "role": "",
+        "name": "",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "",
+        "boxOutline": "2px solid rgb(46, 71, 209)",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          35,
+          788,
+          309,
+          64
+        ],
+        "inViewport": true
+      },
+      "msgs": [
+        "msg msg--ai :: 유미 09:21 가정에 적음 분야 간호 시작 2027.07 샘플 수치학비는 학교·과정·도시마다 차이가 커요. 경로표 금액은 비교용 샘플 수치이고, 실제 금액은 학교 확인 후 상담사가 알려 드려요. 골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 경로표를 만들까요? 나중에 바꿔서 비교할 수 있어요. 골드코스트 브리즈번 건너뛰기"
+      ],
+      "chips": [
+        "city=정하기",
+        "field=간호",
+        "start=2027.07",
+        "english=정하기",
+        "applicant=정하기"
+      ],
+      "announcer": "유미 09:21 가정에 적음 분야 간호 시작 2027.07 샘플 수치학비는 학교·과정·도시마다 차이가 커요. 경로표 금액은 비교용 샘플 수치이고, 실제 금액은 학교 확인 후 상담사가 알려 드려요. 골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 경로표를 만들까요? 나중에 바꿔서 비교할 수 있어요. 골드코스트 브리즈번 건너뛰기",
+      "model": {
+        "complete": false,
+        "active": "nursing:pathway",
+        "start": {
+          "year": 2027,
+          "month": 7
+        }
+      }
+    },
+    "resultWalk": [
+      {
+        "tag": "button",
+        "path": "form#composer > div.composer__box > button.composer__send",
+        "role": "",
+        "name": "보내기",
+        "tabindex": null,
+        "rect": [
+          352,
+          812,
+          40,
+          40
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 1
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "도시: 아직 모름, 눌러서 정하기",
+        "tabindex": null,
+        "rect": [
+          452,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 2
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "분야: 간호, 대화에서. 눌러서 고치기",
+        "tabindex": null,
+        "rect": [
+          565,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 3
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "시작: 2027.07, 대화에서. 눌러서 고치기",
+        "tabindex": null,
+        "rect": [
+          678,
+          93,
+          141,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 4
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "영어: 아직 모름, 눌러서 정하기",
+        "tabindex": null,
+        "rect": [
+          825,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 5
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "상황: 아직 모름, 눌러서 정하기",
+        "tabindex": null,
+        "rect": [
+          938,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 6
+      },
+      {
+        "tag": "button",
+        "path": "div.rtabs-row > div.rtabs > button#tab-B",
+        "role": "tab",
+        "name": "B 영어 먼저 39–44개월 먼저",
+        "tabindex": "0",
+        "rect": [
+          596,
+          166,
+          199,
+          41
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "rgb(46, 71, 209) 0px 2px 0px 0px inset",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 7
+      },
+      {
+        "tag": "button",
+        "path": "div#view-route > div.rtabs-row > button.rtab",
+        "role": "",
+        "name": "나란히 비교",
+        "tabindex": null,
+        "rect": [
+          1301,
+          168,
+          107,
+          35
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 8
+      },
+      {
+        "tag": "summary",
+        "path": "article#slip > details.qs > summary",
+        "role": "",
+        "name": "확인할 질문 7개 보기",
+        "tabindex": null,
+        "rect": [
+          477,
+          868,
+          494,
+          32
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 9
+      },
+      {
+        "tag": "button",
+        "path": "section.card > div#decide > button.btn",
+        "role": "",
+        "name": "이 경로로 정하기",
+        "tabindex": null,
+        "rect": [
+          1045,
+          362,
+          169,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 10
+      },
+      {
+        "tag": "button",
+        "path": "section.card > div#decide > button.btn",
+        "role": "",
+        "name": "맞지 않아요",
+        "tabindex": null,
+        "rect": [
+          1222,
+          362,
+          169,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 11
+      },
+      {
+        "tag": "body",
+        "i": 12
+      },
+      {
+        "tag": "a",
+        "path": "a.skip",
+        "role": "",
+        "name": "질문 입력으로 바로 가기",
+        "tabindex": null,
+        "rect": [
+          8,
+          8,
+          165,
+          40
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 13
+      },
+      {
+        "tag": "a",
+        "path": "header.bar > a.bar__brand",
+        "role": "",
+        "name": "EduYoung 경로 플래너 처음 화면",
+        "tabindex": null,
+        "rect": [
+          20,
+          16,
+          116,
+          24
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 14
+      },
+      {
+        "tag": "a",
+        "path": "header.bar > nav.views > a.views__tab",
+        "role": "",
+        "name": "1 경로표",
+        "tabindex": null,
+        "rect": [
+          520,
+          0,
+          60,
+          55
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 15
+      },
+      {
+        "tag": "a",
+        "path": "header.bar > nav.views > a.views__tab",
+        "role": "",
+        "name": "2 상담 요청",
+        "tabindex": null,
+        "rect": [
+          601,
+          0,
+          76,
+          55
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 16
+      },
+      {
+        "tag": "button",
+        "path": "header.bar > div.bar__actions > button.btn",
+        "role": "",
+        "name": "처음부터",
+        "tabindex": null,
+        "rect": [
+          1010,
+          10,
+          102,
+          36
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 17
+      },
+      {
+        "tag": "button",
+        "path": "header.bar > div.bar__actions > button.btn",
+        "role": "",
+        "name": "저장·인쇄",
+        "tabindex": null,
+        "rect": [
+          1117,
+          10,
+          106,
+          36
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 18
+      },
+      {
+        "tag": "a",
+        "path": "header.bar > div.bar__actions > a.btn",
+        "role": "",
+        "name": "상담사와 직접 상담 신청",
+        "tabindex": null,
+        "rect": [
+          1235,
+          10,
+          185,
+          36
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 19
+      },
+      {
+        "tag": "button",
+        "path": "ul.tokens > li > button.token",
+        "role": "",
+        "name": "분야 간호, 고치기",
+        "tabindex": null,
+        "rect": [
+          20,
+          473,
+          66,
+          28
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 20
+      },
+      {
+        "tag": "button",
+        "path": "ul.tokens > li > button.token",
+        "role": "",
+        "name": "시작 2027.07, 고치기",
+        "tabindex": null,
+        "rect": [
+          92,
+          473,
+          92,
+          28
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 21
+      },
+      {
+        "tag": "button",
+        "path": "li.msg > div.quick > button.quick__btn",
+        "role": "",
+        "name": "골드코스트",
+        "tabindex": null,
+        "rect": [
+          20,
+          661,
+          87,
+          36
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 22
+      },
+      {
+        "tag": "button",
+        "path": "li.msg > div.quick > button.quick__btn",
+        "role": "",
+        "name": "브리즈번",
+        "tabindex": null,
+        "rect": [
+          113,
+          661,
+          74,
+          36
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 23
+      },
+      {
+        "tag": "button",
+        "path": "li.msg > div.quick > button.quick__btn",
+        "role": "",
+        "name": "건너뛰기",
+        "tabindex": null,
+        "rect": [
+          193,
+          661,
+          74,
+          36
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 24
+      },
+      {
+        "tag": "textarea",
+        "path": "form#composer > div.composer__box > textarea#composer-input",
+        "role": "",
+        "name": "상황이나 질문 입력",
+        "tabindex": null,
+        "rect": [
+          35,
+          788,
+          309,
+          64
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "",
+        "shadow": "",
+        "indicator": false,
+        "focusVisible": true,
+        "i": 25
+      },
+      {
+        "tag": "button",
+        "path": "form#composer > div.composer__box > button.composer__send",
+        "role": "",
+        "name": "보내기",
+        "tabindex": null,
+        "rect": [
+          352,
+          812,
+          40,
+          40
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 26
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "도시: 아직 모름, 눌러서 정하기",
+        "tabindex": null,
+        "rect": [
+          452,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 27
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "분야: 간호, 대화에서. 눌러서 고치기",
+        "tabindex": null,
+        "rect": [
+          565,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 28
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "시작: 2027.07, 대화에서. 눌러서 고치기",
+        "tabindex": null,
+        "rect": [
+          678,
+          93,
+          141,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 29
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "영어: 아직 모름, 눌러서 정하기",
+        "tabindex": null,
+        "rect": [
+          825,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 30
+      },
+      {
+        "tag": "button",
+        "path": "ul#chips > li > button.chip",
+        "role": "",
+        "name": "상황: 아직 모름, 눌러서 정하기",
+        "tabindex": null,
+        "rect": [
+          938,
+          93,
+          107,
+          34
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 31
+      },
+      {
+        "tag": "button",
+        "path": "div.rtabs-row > div.rtabs > button#tab-B",
+        "role": "tab",
+        "name": "B 영어 먼저 39–44개월 먼저",
+        "tabindex": "0",
+        "rect": [
+          596,
+          142,
+          199,
+          41
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "rgb(46, 71, 209) 0px 2px 0px 0px inset",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 32
+      },
+      {
+        "tag": "button",
+        "path": "div#view-route > div.rtabs-row > button.rtab",
+        "role": "",
+        "name": "나란히 비교",
+        "tabindex": null,
+        "rect": [
+          1301,
+          144,
+          107,
+          35
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 33
+      },
+      {
+        "tag": "summary",
+        "path": "article#slip > details.qs > summary",
+        "role": "",
+        "name": "확인할 질문 7개 보기",
+        "tabindex": null,
+        "rect": [
+          477,
+          868,
+          494,
+          32
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 34
+      },
+      {
+        "tag": "button",
+        "path": "section.card > div#decide > button.btn",
+        "role": "",
+        "name": "이 경로로 정하기",
+        "tabindex": null,
+        "rect": [
+          1045,
+          362,
+          169,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 35
+      },
+      {
+        "tag": "button",
+        "path": "section.card > div#decide > button.btn",
+        "role": "",
+        "name": "맞지 않아요",
+        "tabindex": null,
+        "rect": [
+          1222,
+          362,
+          169,
+          44
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 36
+      },
+      {
+        "tag": "body",
+        "i": 37
+      },
+      {
+        "tag": "a",
+        "path": "a.skip",
+        "role": "",
+        "name": "질문 입력으로 바로 가기",
+        "tabindex": null,
+        "rect": [
+          8,
+          8,
+          165,
+          40
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 38
+      },
+      {
+        "tag": "a",
+        "path": "header.bar > a.bar__brand",
+        "role": "",
+        "name": "EduYoung 경로 플래너 처음 화면",
+        "tabindex": null,
+        "rect": [
+          20,
+          16,
+          116,
+          24
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 39
+      },
+      {
+        "tag": "a",
+        "path": "header.bar > nav.views > a.views__tab",
+        "role": "",
+        "name": "1 경로표",
+        "tabindex": null,
+        "rect": [
+          520,
+          0,
+          60,
+          55
+        ],
+        "visible": true,
+        "obscured": false,
+        "outline": "2px solid rgb(46, 71, 209)",
+        "shadow": "",
+        "indicator": true,
+        "focusVisible": true,
+        "i": 40
+      }
+    ],
+    "quickReply": {
+      "shiftTabs": 17,
+      "focusBefore": {
+        "tag": "button",
+        "id": "",
+        "cls": "quick__btn",
+        "act": "quick",
+        "key": "city",
+        "role": "",
+        "name": "브리즈번",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          113,
+          661,
+          74,
+          36
+        ],
+        "inViewport": true
+      },
+      "focusAfter": {
+        "tag": "button",
+        "id": "",
+        "cls": "quick__btn",
+        "act": "quick",
+        "key": "english",
+        "role": "",
+        "name": "IELTS 5.5",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          20,
+          658,
+          88,
+          36
+        ],
+        "inViewport": true
+      },
+      "msgs": [
+        "msg msg--ai :: 유미 09:21 가정에 적음 도시 브리즈번 지금 영어 점수가 있어요? 없으면 ‘점수 없음’을 골라도 돼요. IELTS 5.5 IELTS 6.0 IELTS 6.5 IELTS 7.0 이상 점수 없음 건너뛰기"
+      ],
+      "chips": [
+        "city=브리즈번",
+        "field=간호",
+        "start=2027.07",
+        "english=정하기",
+        "applicant=정하기"
+      ],
+      "model": {
+        "complete": true,
+        "active": "nursing:pathway"
+      }
+    },
+    "chip": {
+      "tabs": 8,
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "chip",
+        "act": "edit",
+        "key": "city",
+        "role": "",
+        "name": "도시: 브리즈번, 대화에서. 눌러서 고치기",
+        "expanded": "false",
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          452,
+          93,
+          131,
+          34
+        ],
+        "inViewport": true
+      },
+      "open": {
+        "editor": {
+          "hidden": false,
+          "modal": "false",
+          "sheet": false,
+          "title": "도시 고치기"
+        },
+        "focus": {
+          "tag": "button",
+          "id": "",
+          "cls": "opt is-on",
+          "act": "pick",
+          "key": "",
+          "role": "option",
+          "name": "브리즈번",
+          "expanded": null,
+          "selected": "true",
+          "pressed": null,
+          "inEditor": true,
+          "view": "route",
+          "hash": "",
+          "outline": "2px solid rgb(46, 71, 209)",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            690,
+            220,
+            103,
+            40
+          ],
+          "inViewport": true
+        },
+        "chipExpanded": "true"
+      },
+      "arrowRight": {
+        "tag": "button",
+        "id": "",
+        "cls": "opt",
+        "act": "pick",
+        "key": "",
+        "role": "option",
+        "name": "골드코스트",
+        "expanded": null,
+        "selected": "false",
+        "pressed": null,
+        "inEditor": true,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          471,
+          266,
+          103,
+          40
+        ],
+        "inViewport": true
+      },
+      "escape": {
+        "editor": {
+          "hidden": true,
+          "modal": "false",
+          "sheet": false,
+          "title": "도시 고치기"
+        },
+        "focus": {
+          "tag": "button",
+          "id": "",
+          "cls": "chip",
+          "act": "edit",
+          "key": "city",
+          "role": "",
+          "name": "도시: 브리즈번, 대화에서. 눌러서 고치기",
+          "expanded": "false",
+          "selected": null,
+          "pressed": null,
+          "inEditor": false,
+          "view": "route",
+          "hash": "",
+          "outline": "2px solid rgb(46, 71, 209)",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            452,
+            93,
+            131,
+            34
+          ],
+          "inViewport": true
+        },
+        "chipExpanded": "false"
+      },
+      "closeBtnFocus": {
+        "tag": "button",
+        "id": "",
+        "cls": "editor__close",
+        "act": "editor-close",
+        "key": "",
+        "role": "",
+        "name": "닫기",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": true,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          767,
+          148,
+          36,
+          36
+        ],
+        "inViewport": true
+      },
+      "closeBtn": {
+        "editor": {
+          "hidden": true,
+          "modal": "false",
+          "sheet": false,
+          "title": "도시 고치기"
+        },
+        "focus": {
+          "tag": "button",
+          "id": "",
+          "cls": "chip",
+          "act": "edit",
+          "key": "city",
+          "role": "",
+          "name": "도시: 브리즈번, 대화에서. 눌러서 고치기",
+          "expanded": "false",
+          "selected": null,
+          "pressed": null,
+          "inEditor": false,
+          "view": "route",
+          "hash": "",
+          "outline": "2px solid rgb(46, 71, 209)",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            452,
+            93,
+            131,
+            34
+          ],
+          "inViewport": true
+        }
+      },
+      "tabOut": [
+        {
+          "f": {
+            "tag": "button",
+            "id": "",
+            "cls": "btn btn--quiet btn--small",
+            "act": "pick-clear",
+            "key": "",
+            "role": "",
+            "name": "모름으로 두기",
+            "expanded": null,
+            "selected": null,
+            "pressed": null,
+            "inEditor": true,
+            "view": "route",
+            "hash": "",
+            "outline": "2px solid rgb(46, 71, 209)",
+            "boxOutline": "",
+            "switchUiOutline": null,
+            "focusVisible": true,
+            "rect": [
+              702,
+              412,
+              93,
+              32
+            ],
+            "inViewport": true
+          },
+          "ed": false
+        },
+        {
+          "f": {
+            "tag": "button",
+            "id": "",
+            "cls": "chip",
+            "act": "edit",
+            "key": "city",
+            "role": "",
+            "name": "도시: 브리즈번, 대화에서. 눌러서 고치기",
+            "expanded": "false",
+            "selected": null,
+            "pressed": null,
+            "inEditor": false,
+            "view": "route",
+            "hash": "",
+            "outline": "2px solid rgb(46, 71, 209)",
+            "boxOutline": "",
+            "switchUiOutline": null,
+            "focusVisible": true,
+            "rect": [
+              452,
+              93,
+              131,
+              34
+            ],
+            "inViewport": true
+          },
+          "ed": true
+        }
+      ]
+    },
+    "edit": {
+      "optionsSeen": [
+        "브리즈번",
+        "골드코스트"
+      ],
+      "found": true,
+      "focusAfter": {
+        "tag": "button",
+        "id": "",
+        "cls": "chip chip--edited is-flash",
+        "act": "edit",
+        "key": "city",
+        "role": "",
+        "name": "도시: 골드코스트, 직접 수정. 눌러서 고치기",
+        "expanded": "false",
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          452,
+          93,
+          143,
+          34
+        ],
+        "inViewport": true
+      },
+      "msgs": [
+        "msg msg--sys :: 09:21 직접 수정 · 도시 브리즈번 → 골드코스트 경로표를 다시 계산했어요"
+      ],
+      "chips": [
+        "city=골드코스트",
+        "field=간호",
+        "start=2027.07",
+        "english=정하기",
+        "applicant=정하기"
+      ],
+      "announcer": "경로표를 다시 계산했어요. ",
+      "changedRows": []
+    },
+    "rtabs": {
+      "tabs": 5,
+      "start": {
+        "tag": "button",
+        "id": "tab-B",
+        "cls": "rtab is-on",
+        "act": "tab",
+        "key": "",
+        "role": "tab",
+        "name": "B 영어 먼저 39–44개월 먼저",
+        "expanded": null,
+        "selected": "true",
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          596,
+          142,
+          199,
+          41
+        ],
+        "inViewport": true
+      },
+      "right": {
+        "tag": "button",
+        "id": "tab-C",
+        "cls": "rtab is-on",
+        "act": "tab",
+        "key": "",
+        "role": "tab",
+        "name": "C 디플로마 연계 30–48개월",
+        "expanded": null,
+        "selected": "true",
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          799,
+          142,
+          186,
+          41
+        ],
+        "inViewport": true
+      },
+      "end": {
+        "tag": "button",
+        "id": "tab-C",
+        "cls": "rtab is-on",
+        "act": "tab",
+        "key": "",
+        "role": "tab",
+        "name": "C 디플로마 연계 30–48개월",
+        "expanded": null,
+        "selected": "true",
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          799,
+          142,
+          186,
+          41
+        ],
+        "inViewport": true
+      },
+      "home": {
+        "tag": "button",
+        "id": "tab-A",
+        "cls": "rtab is-on",
+        "act": "tab",
+        "key": "",
+        "role": "tab",
+        "name": "A 바로 입학 36개월",
+        "expanded": null,
+        "selected": "true",
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          452,
+          142,
+          140,
+          41
+        ],
+        "inViewport": true
+      },
+      "tabpanel": "tab-A slip-title"
+    },
+    "compare": {
+      "tabs": 1,
+      "before": {
+        "tag": "button",
+        "id": "",
+        "cls": "rtab rtab--cmp",
+        "act": "compare",
+        "key": "",
+        "role": "",
+        "name": "나란히 비교",
+        "expanded": null,
+        "selected": null,
+        "pressed": "false",
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          1301,
+          144,
+          107,
+          35
+        ],
+        "inViewport": true
+      },
+      "on": {
+        "tag": "button",
+        "id": "",
+        "cls": "rtab rtab--cmp is-on",
+        "act": "compare",
+        "key": "",
+        "role": "",
+        "name": "나란히 비교",
+        "expanded": null,
+        "selected": null,
+        "pressed": "true",
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          1301,
+          162,
+          107,
+          35
+        ],
+        "inViewport": true
+      },
+      "table": true,
+      "off": {
+        "tag": "button",
+        "id": "",
+        "cls": "rtab rtab--cmp",
+        "act": "compare",
+        "key": "",
+        "role": "",
+        "name": "나란히 비교",
+        "expanded": null,
+        "selected": null,
+        "pressed": "false",
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          1301,
+          162,
+          107,
+          35
+        ],
+        "inViewport": true
+      }
+    },
+    "nofit": {
+      "tabs": 3,
+      "before": {
+        "tag": "button",
+        "id": "",
+        "cls": "btn btn--decide btn--nofit",
+        "act": "nofit",
+        "key": "",
+        "role": "",
+        "name": "맞지 않아요",
+        "expanded": "false",
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          1222,
+          362,
+          169,
+          44
+        ],
+        "inViewport": true
+      },
+      "open": {
+        "tag": "input",
+        "id": "",
+        "cls": "",
+        "act": "",
+        "key": "",
+        "role": "",
+        "name": "기간이 너무 길어요",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": true,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          1062,
+          497,
+          18,
+          18
+        ],
+        "inViewport": true
+      },
+      "escape": {
+        "focus": {
+          "tag": "button",
+          "id": "",
+          "cls": "btn btn--decide btn--nofit",
+          "act": "nofit",
+          "key": "",
+          "role": "",
+          "name": "맞지 않아요",
+          "expanded": "true",
+          "selected": null,
+          "pressed": null,
+          "inEditor": false,
+          "view": "route",
+          "hash": "",
+          "outline": "2px solid rgb(46, 71, 209)",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            1222,
+            362,
+            169,
+            44
+          ],
+          "inViewport": true
+        },
+        "formHidden": true
+      }
+    },
+    "back1": {
+      "urlBefore": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+      "urlAfter": "about:blank",
+      "afterForward": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+        "chips": [
+          "city=골드코스트",
+          "field=간호",
+          "start=2027.07",
+          "english=정하기",
+          "applicant=정하기"
+        ],
+        "slip": true,
+        "msgs": 6
+      }
+    },
+    "views": {
+      "tabs": 4,
+      "focus": {
+        "tag": "a",
+        "id": "",
+        "cls": "views__tab",
+        "act": "",
+        "key": "",
+        "role": "",
+        "name": "2 상담 요청",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          601,
+          0,
+          76,
+          55
+        ],
+        "inViewport": true
+      },
+      "after": {
+        "tag": "h2",
+        "id": "ho-t",
+        "cls": "slip__title",
+        "act": "",
+        "key": "",
+        "role": "",
+        "name": "상담사에게 보낼 줄 고르기",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "advisor",
+        "hash": "#advisor",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          477,
+          209,
+          494,
+          31
+        ],
+        "inViewport": true
+      },
+      "ariaCurrent": [
+        "2상담 요청",
+        "상담"
+      ]
+    },
+    "consent": {
+      "defaults": [
+        "goal=false",
+        "field=false",
+        "city=false",
+        "start=false",
+        "plan=false",
+        "chat=false"
+      ],
+      "firstTab": {
+        "tag": "input",
+        "id": "sh-goal",
+        "cls": "",
+        "act": "share",
+        "key": "goal",
+        "role": "switch",
+        "name": "목표 공유",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": false,
+        "inEditor": false,
+        "view": "advisor",
+        "hash": "#advisor",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": "2px solid rgb(46, 71, 209)",
+        "focusVisible": true,
+        "rect": [
+          898,
+          303,
+          73,
+          20
+        ],
+        "inViewport": true
+      },
+      "afterSpace": {
+        "tag": "input",
+        "id": "sh-goal",
+        "cls": "",
+        "act": "share",
+        "key": "goal",
+        "role": "switch",
+        "name": "목표 공유",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": true,
+        "inEditor": false,
+        "view": "advisor",
+        "hash": "#advisor",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": "2px solid rgb(46, 71, 209)",
+        "focusVisible": true,
+        "rect": [
+          898,
+          303,
+          73,
+          20
+        ],
+        "inViewport": true
+      },
+      "count": "1 / 6줄 공유",
+      "shareAll": {
+        "tabs": 6,
+        "focus": {
+          "tag": "button",
+          "id": "",
+          "cls": "btn btn--small",
+          "act": "share-all",
+          "key": "",
+          "role": "",
+          "name": "대화 기록 빼고 모두 켜기",
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "inEditor": false,
+          "view": "advisor",
+          "hash": "#advisor",
+          "outline": "2px solid rgb(46, 71, 209)",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            824,
+            544,
+            147,
+            32
+          ],
+          "inViewport": true
+        },
+        "count": "0 / 6줄 공유",
+        "states": [
+          "goal=false",
+          "field=false",
+          "city=false",
+          "start=false",
+          "plan=false",
+          "chat=false"
+        ]
+      },
+      "radioFocus": {
+        "tag": "input",
+        "id": "",
+        "cls": "",
+        "act": "channel",
+        "key": "",
+        "role": "",
+        "name": "kakao",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": true,
+        "inEditor": false,
+        "view": "advisor",
+        "hash": "#advisor",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          1062,
+          263,
+          18,
+          18
+        ],
+        "inViewport": true
+      },
+      "radioRight": {
+        "tag": "input",
+        "id": "",
+        "cls": "",
+        "act": "channel",
+        "key": "",
+        "role": "",
+        "name": "phone",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": true,
+        "inEditor": false,
+        "view": "advisor",
+        "hash": "#advisor",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          1234,
+          263,
+          18,
+          18
+        ],
+        "inViewport": true
+      },
+      "submitTabs": {
+        "nname": 3,
+        "nsub": 2
+      },
+      "afterSubmit": {
+        "focus": {
+          "tag": "section",
+          "id": "ho-done",
+          "cls": "card ho-done",
+          "act": "",
+          "key": "",
+          "role": "",
+          "name": "신청서 미리보기 · 전송되지 않음 공유한 줄 없음 · 연락만 요청 연락 방법 전화 · 평일 저녁 (한국 시간",
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "inEditor": false,
+          "view": "advisor",
+          "hash": "#advisor",
+          "outline": "",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            452,
+            404,
+            720,
+            448
+          ],
+          "inViewport": true
+        },
+        "done": true,
+        "heading": "신청서 미리보기 · 전송되지 않음"
+      }
+    },
+    "back2": {
+      "before": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#advisor",
+        "view": "advisor"
+      },
+      "afterGoBack": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+        "view": "route",
+        "slip": true,
+        "focus": {
+          "tag": "h2",
+          "id": "slip-title",
+          "cls": "slip__title",
+          "act": "",
+          "key": "",
+          "role": "",
+          "name": "영어 과정 → 간호학 학사",
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "inEditor": false,
+          "view": "route",
+          "hash": "",
+          "outline": "2px solid rgb(46, 71, 209)",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            477,
+            287,
+            494,
+            31
+          ],
+          "inViewport": true
+        }
+      },
+      "afterForward": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#advisor",
+        "view": "advisor"
+      },
+      "afterAltLeft": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#advisor",
+        "view": "advisor"
+      }
+    },
+    "back3": {
+      "before": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#route",
+        "editor": {
+          "hidden": false,
+          "modal": "false",
+          "sheet": false,
+          "title": "시작 고치기"
+        }
+      },
+      "after": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/#advisor",
+        "view": "advisor",
+        "editor": {
+          "hidden": true,
+          "modal": "false",
+          "sheet": false,
+          "title": "시작 고치기"
+        },
+        "focus": {
+          "tag": "h2",
+          "id": "ho-t",
+          "cls": "slip__title",
+          "act": "",
+          "key": "",
+          "role": "",
+          "name": "상담사에게 보낼 줄 고르기",
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "inEditor": false,
+          "view": "advisor",
+          "hash": "#advisor",
+          "outline": "2px solid rgb(46, 71, 209)",
+          "boxOutline": "",
+          "switchUiOutline": null,
+          "focusVisible": true,
+          "rect": [
+            477,
+            209,
+            494,
+            31
+          ],
+          "inViewport": true
+        }
+      }
+    }
+  },
+  "axeCompleted": {
+    "version": "4.14.1",
+    "violations": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "help": "ARIA role should be appropriate for the element",
+        "tags": [],
+        "count": 1,
+        "targets": [
+          "#slip"
+        ],
+        "sample": "Fix any of the following:\n  ARIA role tabpanel is not allowed for given element"
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "tags": [
+          "wcag21a",
+          "wcag253"
+        ],
+        "count": 7,
+        "targets": [
+          "button[data-token=\"field\"]",
+          "button[data-token=\"start\"]",
+          "button[aria-label=\"도시: 아직 모름, 눌러서 정하기\"]",
+          "button[aria-label=\"분야: 간호, 대화에서. 눌러서 고치기\"]"
+        ],
+        "sample": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 33,
+        "targets": [
+          ".views__tab[data-view-tab=\"route\"][aria-current=\"page\"] > .views__n",
+          ".slip__brand",
+          ".slip__no",
+          ".slip__fit"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+      }
+    ]
+  },
+  "axeCompletedCity": {
+    "version": "4.14.1",
+    "violations": [
+      {
+        "id": "aria-allowed-role",
+        "impact": "minor",
+        "help": "ARIA role should be appropriate for the element",
+        "tags": [],
+        "count": 1,
+        "targets": [
+          "#slip"
+        ],
+        "sample": "Fix any of the following:\n  ARIA role tabpanel is not allowed for given element"
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "tags": [
+          "wcag21a",
+          "wcag253"
+        ],
+        "count": 8,
+        "targets": [
+          "button[data-token=\"field\"]",
+          "button[data-token=\"start\"]",
+          "button[data-token=\"city\"]",
+          "button[aria-label=\"도시: 브리즈번, 대화에서. 눌러서 고치기\"]"
+        ],
+        "sample": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 34,
+        "targets": [
+          ".views__tab[data-view-tab=\"route\"][aria-current=\"page\"] > .views__n",
+          ".msg__text:nth-child(3)",
+          ".slip__brand",
+          ".slip__no"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+      }
+    ]
+  },
+  "axeHandover": {
+    "version": "4.14.1",
+    "violations": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "tags": [
+          "wcag21a",
+          "wcag253"
+        ],
+        "count": 8,
+        "targets": [
+          "button[data-token=\"field\"]",
+          "button[data-token=\"start\"]",
+          "button[data-token=\"city\"]",
+          ".chip--edited"
+        ],
+        "sample": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 25,
+        "targets": [
+          ".views__tab[data-view-tab=\"advisor\"][aria-current=\"page\"] > .views__n",
+          ".slip--share > .slip__head > .slip__brand",
+          ".slip--share > .slip__head > .slip__no",
+          "#ho-t"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+      }
+    ]
+  },
+  "axeHandoverPreview": {
+    "version": "4.14.1",
+    "violations": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "help": "Elements must have their visible text as part of their accessible name",
+        "tags": [
+          "wcag21a",
+          "wcag253"
+        ],
+        "count": 8,
+        "targets": [
+          "button[data-token=\"field\"]",
+          "button[data-token=\"start\"]",
+          "button[data-token=\"city\"]",
+          ".chip--edited"
+        ],
+        "sample": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 12,
+        "targets": [
+          ".views__tab[data-view-tab=\"advisor\"][aria-current=\"page\"] > .views__n",
+          "label[for=\"sh-start\"] > .share__k",
+          "label[for=\"sh-start\"] > .share__v",
+          ".share__row:nth-child(4) > .switch > .switch__t[aria-hidden=\"true\"]"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+      }
+    ]
+  },
+  "dialogs": []
+}

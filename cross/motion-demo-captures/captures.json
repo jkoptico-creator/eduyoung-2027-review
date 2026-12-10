@@ -1,0 +1,38 @@
+[
+  {
+    "file": "demo-d-start-state.png",
+    "url": "file:///C:/Users/joyjo/Documents/Business/EduYoung 2.0/11_review-2027/cross/motion-system-demo.html",
+    "date": "2026-12-09T23:40:11.843Z",
+    "viewport": "1440x900",
+    "action": "load, no input (start states; nothing auto-plays)",
+    "source": "PROPOSED study render (headless Chromium)",
+    "note": ""
+  },
+  {
+    "file": "demo-p4-paused-mid-sheet.png",
+    "url": "file:///C:/Users/joyjo/Documents/Business/EduYoung 2.0/11_review-2027/cross/motion-system-demo.html",
+    "date": "2026-12-09T23:40:13.658Z",
+    "viewport": "1440x900",
+    "action": "P4 paused ~120 ms into the sheet rise",
+    "source": "PROPOSED study render",
+    "note": ""
+  },
+  {
+    "file": "demo-m-start-state.png",
+    "url": "file:///C:/Users/joyjo/Documents/Business/EduYoung 2.0/11_review-2027/cross/motion-system-demo.html",
+    "date": "2026-12-09T23:40:29.835Z",
+    "viewport": "390x844",
+    "action": "mobile 390x844 start state (Chromium device emulation, touch)",
+    "source": "PROPOSED study render",
+    "note": ""
+  },
+  {
+    "file": "demo-d-end-states.png",
+    "url": "file:///C:/Users/joyjo/Documents/Business/EduYoung 2.0/11_review-2027/cross/motion-system-demo.html",
+    "date": "2026-12-09T23:44:47.843Z",
+    "viewport": "1440x900",
+    "action": "after Play on all six cards (end states held)",
+    "source": "PROPOSED study render",
+    "note": ""
+  }
+]

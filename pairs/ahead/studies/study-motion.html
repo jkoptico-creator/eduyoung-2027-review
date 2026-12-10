@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahead · motion study (PROPOSED): one anchored week, time moving around it</title>
+<link rel="stylesheet" href="../../../brand/eduyoung-study.css">
+<link rel="stylesheet" href="ahead-study.css">
+<style>
+html,body{margin:0;background:#E9E9EA}
+.controls{height:64px;display:flex;align-items:center;gap:10px;justify-content:center;font:500 14px/1 var(--ey-font-body);color:#242425}
+.controls button{height:38px;padding:0 16px;border-radius:30px;border:0;background:#fff;box-shadow:inset 0 0 0 1.5px #242425;font:700 14px/1 var(--ey-font-body);color:#242425;cursor:pointer}
+.controls button[aria-pressed="true"]{background:#242425;color:#fff}
+.controls label{display:flex;gap:8px;align-items:center;margin-left:12px}
+.controls :focus-visible{outline:2px solid #242425;outline-offset:2px}
+.controls .lab{margin-right:14px;font-weight:700;letter-spacing:.04em;font-size:12px;color:#6F6F73}
+.controls output{min-width:52px;font:500 13px/1 var(--ey-font-body);color:#6F6F73}
+.frame{position:relative;width:1280px;height:800px;margin:0 auto;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.12)}
+.f-head{position:absolute;inset:0 0 auto 0;height:60px;border-bottom:1px solid #DDDDDD;display:flex;align-items:center;padding:0 36px;background:#fff;z-index:6}
+.f-head .ey-logo--inline{--ey-logo-w:124px;margin:0}
+.f-head .r{margin-left:auto}
+.f-head .ey-btn{min-height:38px;padding:0 18px;font-size:14px}
+#chips{position:absolute;left:0;right:0;top:78px;display:flex;justify-content:center;gap:8px;z-index:5}
+#chips span{font:700 13px/1 var(--ey-font-body);color:#242425;border:1px solid #BDBDBF;border-radius:30px;padding:8px 12px;background:#fff;white-space:nowrap}
+#chips span small{font-weight:500;color:#6F6F73}
+#chips button{font:700 13px/1 var(--ey-font-body);color:#242425;border:0;box-shadow:inset 0 0 0 1.5px #242425;border-radius:30px;padding:8px 12px;background:#fff}
+#chips button.on{background:#242425;color:#fff}
+.week{left:380px;top:124px;width:520px;padding:18px 24px 10px}
+.week h2{font-size:28px}
+.days li{padding:6px 0;font-size:14.5px}
+.days li.mark{background:#F1EFEA}
+.days li .was{font:500 12px/1.4 var(--ey-font-body);color:#6F6F73;text-decoration:line-through;margin-left:6px}
+.days li .re{font:700 12px/1.4 var(--ey-font-body);color:#242425;white-space:nowrap}
+#sentence{top:520px;font-size:19px}
+.composer{left:340px;width:600px;top:574px}
+.disclose{left:340px;width:600px;top:630px}
+.ticker{left:40px;right:40px;top:690px}
+#cursor{position:absolute;width:22px;height:22px;border-radius:50%;background:rgba(36,36,37,.18);box-shadow:inset 0 0 0 2px #242425;z-index:7;pointer-events:none;opacity:0}
+.ctx{transition:none}
+.note-out{position:absolute;left:0;right:0;bottom:-30px}
+.caption{width:1280px;margin:10px auto 0;font:500 13px/1.5 var(--ey-font-body);color:#6F6F73}
+</style>
+</head>
+<body class="ey-study">
+<div class="controls" role="group" aria-label="모션 재생 제어">
+  <span class="lab">PROPOSED · motion study</span>
+  <button type="button" id="play" aria-pressed="false">Play</button>
+  <button type="button" id="pause">Pause</button>
+  <button type="button" id="replay">Replay</button>
+  <label><input type="checkbox" id="rm"> Reduced motion</label>
+  <output id="clock" aria-live="off">0.0 s</output>
+</div>
+
+<div class="frame" id="frame">
+  <header class="f-head">
+    <img class="ey-logo ey-logo--inline" src="assets/eduyoung-inline-color.svg" alt="EduYoung 에듀영">
+    <span class="r"><a class="ey-btn ey-btn--ghost" href="#">상담사와 직접 이야기하기</a></span>
+  </header>
+
+  <div id="chips" aria-label="내가 알려 준 조건">
+    <span>간호</span><span>2027년 7월 희망 <small>· 개강 확인 중</small></span><span>첫해 35,000호주달러 <small>· 생활비 포함 여부 확인</small></span><span>영어 시험 전</span>
+    <button type="button" id="cityA" class="on">브리즈번</button><button type="button" id="cityB">골드코스트</button>
+  </div>
+
+  <figure class="ctx" id="p12" style="left:80px;top:150px;width:200px;height:140px"><img src="assets/seoul-winter-bw.jpg" alt="겨울의 서울 청계천"><figcaption>12월 · 서울</figcaption></figure>
+  <figure class="ctx" id="p6" style="left:130px;top:350px;width:180px;height:126px"><img src="assets/incheon-bw.jpg" alt="인천공항 출국장"><figcaption>6월 · 출국</figcaption></figure>
+  <figure class="ctx" id="p7" style="left:960px;top:140px;width:240px;height:176px"><img src="assets/brisbane-southbank-bw.jpg" alt="사우스뱅크의 BRISBANE 조형물" style="object-position:40% 70%"><figcaption>7월 · 브리즈번</figcaption></figure>
+  <figure class="ctx" id="p9" style="left:1010px;top:370px;width:180px;height:126px"><img src="assets/campus-walk-bw.jpg" alt="캠퍼스 길을 걷는 사람들"><figcaption>9월 · 두 달째</figcaption></figure>
+
+  <article class="week" id="week" aria-live="polite">
+    <div class="week-top"><span class="example-tag" id="tag">여정표 예시</span><span id="wk"></span></div>
+    <h2 id="wt"></h2>
+    <p class="place" id="wp"></p>
+    <ul class="days" id="days"></ul>
+  </article>
+
+  <p class="sentence" id="sentence"></p>
+
+  <div class="composer" id="composer">
+    <img src="assets/yumi-idle.svg" alt="">
+    <span class="ph" id="ph" style="color:#242425">브리즈번과 골드코스트 중 어디가 제 예산에 더 맞을까요? 내년 7월에 간호학을…</span>
+    <a class="ey-btn" href="#" id="ask">물어보기</a>
+  </div>
+  <p class="disclose">유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요.</p>
+
+  <div class="ticker" id="ticker" aria-hidden="true">
+    <div class="line" style="right:280px"></div>
+    <div class="line after" style="left:920px"></div>
+    <div id="marks"></div>
+    <span class="after-lab" style="left:990px">그 다음 · 도착 후 관리 → 과정 중 → 졸업 후</span>
+    <div class="head" id="head"><span id="headlab"></span></div>
+  </div>
+  <div id="cursor"></div>
+</div>
+<p class="caption">Sequence: ask (0.8 s) → personal plan opens at 오늘 (1.0 s) → playhead travels once to the start month, the week swaps on arrival (2.2–2.6 s) → simulated drag back to 5월 (4.0–5.2 s) → city changed mid-plan: the month stays, only the affected row is marked (6.4 s). Keyboard: Space/Enter on the buttons; the checkbox toggles reduced motion.</p>
+
+<script>
+(function(){
+  var SP = 1200/11; // month spacing on the ticker (0..11 = 12월..11월)
+  var MONTHS = ['12월 오늘','1월','2월','3월','4월','5월','6월','7월','8월','9월','10월','11월'];
+  var marks = document.getElementById('marks');
+  MONTHS.forEach(function(m,i){ var s=document.createElement('span'); s.className='m'+(i===0||i===7||i===11?' key':''); s.style.left=(i*SP*920/1200)+'px'; s.textContent=m; marks.appendChild(s); });
+  function X(i){ return i*SP*920/1200; }
+
+  var W = {
+    ex7: {tag:'여정표 예시', wk:'<b>2027년 7월 넷째 주</b> · 간호 · 영어 시험 전', t:'7월, 브리즈번 도착 첫 주', p:'브리즈번은 겨울 · 서울보다 1시간 빨라요',
+          d:[['월','오리엔테이션, 학생증 만들기','일정 학교 확인'],['화','교통카드와 휴대폰 개통',''],['수','은행 계좌 열기',''],['목','수강 과목 확인','학교 확인 필요'],['금','첫 수업','개강일 확인 중'],['주말','장보기, 집에 안부 전화','']],
+          s:'7월의 브리즈번은 겨울이에요. 첫 주에는 수업보다 등록과 생활 준비가 더 많아요.'},
+    m0: {tag:'나의 계획', wk:'<b>2026년 12월 둘째 주</b> · 지금', t:'12월, 서울에서 지금 할 일', p:'서울은 겨울 · 브리즈번은 여름',
+          d:[['월','영어 시험 일정 정하기 또는 레벨 진단','나'],['화','졸업·성적 증명서 영문본 신청','나'],['수','두 도시 학교 목록 받기','상담사'],['목','첫해 예산에 생활비 포함인지 정하기','나'],['금','7월 개강 가능 여부 확인 요청','학교 확인'],['주말','가족과 계획 함께 보기','']],
+          s:'시작까지 7개월이에요. 영어 시험 일정을 먼저 정하면 길이 좁혀져요.'},
+    m7: {tag:'나의 계획', wk:'<b>2027년 7월 넷째 주</b> · 시작 희망 달', t:'7월, 브리즈번 도착 첫 주', p:'브리즈번은 겨울 · 서울보다 1시간 빨라요',
+          d:[['월','오리엔테이션, 학생증 만들기','일정 학교 확인'],['화','교통카드와 휴대폰 개통',''],['수','은행 계좌 열기',''],['목','수강 과목 확인','학교 확인 필요'],['금','첫 수업','개강일 확인 중'],['주말','장보기, 집에 안부 전화','']],
+          s:'7월의 브리즈번은 겨울이에요. 첫 주에는 수업보다 등록과 생활 준비가 더 많아요.'},
+    m6: {tag:'나의 계획', wk:'<b>2027년 6월 셋째 주</b> · 출국 준비', t:'6월, 서울에서 출국 준비', p:'서울은 여름 · 도착하는 브리즈번은 겨울',
+          d:[['월','항공권 날짜 확정','개강일 확인 후'],['화','숙소 계약 마무리',''],['수','겨울옷 챙기기',''],['목','유학생 보험 증서 출력',''],['금','서류 원본 한 파일로 정리',''],['주말','가족과 연락 방법 정하기','']],
+          s:'짐을 쌀 때 가장 오래 고민하는 건 옷이에요. 도착하는 달 브리즈번은 겨울이에요.'},
+    m5: {tag:'나의 계획', wk:'<b>2027년 5월 둘째 주</b> · 출국 두 달 전', t:'5월, 서울에서 학생비자 준비', p:'서울은 봄 · 브리즈번은 가을',
+          d:[['월','등록 확인서(CoE) 받은 뒤 비자 서류 정리','학교 안내 기준'],['화','학생비자 신청 준비, 상담 예약','이민 담당 확인'],['수','유학생 보험(OSHC) 알아보기',''],['목','영어 과정 시작일 확인','학교 확인 필요'],['금','브리즈번 숙소 후보 두 곳 비교',''],['주말','가족과 첫해 예산 다시 보기','생활비 포함 여부']],
+          s:'7월에 시작하려면 5월이 비자 준비의 한가운데예요.'},
+    m5gc: null
+  };
+  W.m5gc = JSON.parse(JSON.stringify(W.m5));
+  W.m5gc.d[4] = ['금','골드코스트 숙소 후보 두 곳 비교','', 'mark', '브리즈번'];
+
+  var el = function(id){return document.getElementById(id);};
+  var cur = null;
+  function setWeek(key){
+    if (cur === key) return; cur = key; var w = W[key];
+    el('tag').textContent = w.tag; el('wk').innerHTML = w.wk; el('wt').textContent = w.t; el('wp').textContent = w.p; el('sentence').textContent = w.s;
+    el('days').innerHTML = w.d.map(function(r){
+      var right = r[3]==='mark' ? '<span class="re">다시 계산됨</span>' : (r[2] ? '<span class="q">'+r[2]+'</span>' : '<span></span>');
+      return '<li class="'+(r[3]||'')+'"><span class="d">'+r[0]+'</span><span>'+r[1]+(r[4]?'<span class="was">이전: '+r[4]+'</span>':'')+'</span>'+right+'</li>';
+    }).join('');
+  }
+  // easing
+  function bez(x1,y1,x2,y2){ return function(t){ if(t<=0)return 0; if(t>=1)return 1; var lo=0,hi=1,m; for(var k=0;k<30;k++){ m=(lo+hi)/2; var x=3*(1-m)*(1-m)*m*x1+3*(1-m)*m*m*x2+m*m*m; if(x<t)lo=m; else hi=m;} m=(lo+hi)/2; return 3*(1-m)*(1-m)*m*y1+3*(1-m)*m*m*y2+m*m*m; }; }
+  var easeOut = bez(0.2,0,0,1), easeMove = bez(0.77,0,0.175,1);
+  function seg(t,a,b){ return Math.max(0,Math.min(1,(t-a)/(b-a))); }
+  function rm(){ return el('rm').checked; }
+
+  var T = 10, t = 0, playing = false, last = 0;
+  function render(t){
+    var R = rm();
+    el('clock').textContent = t.toFixed(1)+' s';
+    // press feedback on 물어보기 (0.8–0.96 down, 0.96–1.12 up)
+    var ask = el('ask'), sc = 1;
+    if (!R && t>=0.8 && t<1.12) sc = t<0.96 ? 1-0.03*easeOut(seg(t,0.8,0.96)) : 0.97+0.03*easeOut(seg(t,0.96,1.12));
+    ask.style.transform = 'scale('+sc+')';
+    ask.style.background = (t>=0.8&&t<1.12) ? '#208A8D' : '';
+    // chips (summary) reveal at 1.0, 280ms, 8px rise
+    var cp = R ? (t>=1.0?1:0) : easeOut(seg(t,1.0,1.28));
+    el('chips').style.opacity = cp; el('chips').style.transform = 'translateY('+(8*(1-cp))+'px)';
+    el('ph').textContent = t<1.0 ? '브리즈번과 골드코스트 중 어디가 제 예산에 더 맞을까요? 내년 7월에 간호학을…' : '더 물어보세요. 예: 골드코스트로 바꾸면 어떻게 돼요?';
+    el('ph').style.color = t<1.0 ? '#242425' : '#6F6F73';
+    // playhead position (month index, float)
+    var mi;
+    if (t < 1.0) mi = 7;                                   // example sits at 7월
+    else if (t < 2.2) mi = 0;                              // personal plan opens at 오늘
+    else if (t < 2.6) mi = R ? (t>=2.2?7:0) : 7*easeMove(seg(t,2.2,2.6));   // one travel, 400ms
+    else if (t < 4.0) mi = 7;
+    else if (t < 5.2) mi = 7 - 2*seg(t,4.0,5.2);           // drag: tracks pointer 1:1 (linear = the finger)
+    else mi = 5;
+    if (R && t>=4.0 && t<5.2) mi = Math.round(mi);
+    el('head').style.left = X(mi)+'px';
+    var shown = Math.round(mi);
+    el('headlab').textContent = (shown===0?'12월 · 2026':MONTHS[shown]+' · 2027');
+    // cursor during the drag
+    var c = el('cursor'), cOn = (t>=3.8 && t<5.6);
+    c.style.opacity = cOn ? (R?1:Math.min(1,seg(t,3.8,4.0)*1+0)*(t<5.4?1:1-seg(t,5.4,5.6))) : 0;
+    c.style.left = (40+X(mi)-11)+'px'; c.style.top = (690+33-11)+'px';
+    // which week: swap once on arrival; during drag swap at each crossing (direct manipulation)
+    var key;
+    if (t < 1.0) key = 'ex7';
+    else if (t < 2.6) key = 'm0';
+    else if (t < 4.0) key = 'm7';
+    else if (t < 5.2) key = shown===7?'m7':shown===6?'m6':'m5';
+    else key = t>=6.4 ? 'm5gc' : 'm5';
+    setWeek(key);
+    // card crossfade on the two system-driven swaps (1.0 and 2.6): 160ms dip
+    var op = 1;
+    if (!R){ [1.0,2.6].forEach(function(a){ if (t>=a-0.08 && t<a+0.08) op = Math.min(op, Math.abs(t-a)/0.08*0.6+0.4); }); }
+    el('week').style.opacity = op;
+    // context photos: the month the week is in is emphasised; the others rest at 38%
+    var place = {ex7:'p7',m0:'p12',m7:'p7',m6:'p6',m5:'',m5gc:''}[key];
+    ['p12','p6','p7','p9'].forEach(function(id){ var f=el(id); f.classList.toggle('now', id===place); f.style.opacity = id===place?1:.38; });
+    // city change at 6.4: press, then mark tint fades 6.5–7.4, label stays
+    el('cityA').classList.toggle('on', t<6.4); el('cityB').classList.toggle('on', t>=6.4);
+    el('cityB').style.transform = (!R && t>=6.4 && t<6.56) ? 'scale(0.97)' : 'scale(1)';
+    var mk = document.querySelector('.days li.mark');
+    if (mk) mk.style.background = R ? '#F1EFEA' : 'rgba(241,239,234,'+(1-0.6*seg(t,6.5,7.4))+')';
+  }
+  function tick(now){ if(!playing) return; var dt=(now-last)/1000; last=now; t=Math.min(T,t+dt); render(t); if(t>=T){ playing=false; el('play').setAttribute('aria-pressed','false'); return;} requestAnimationFrame(tick); }
+  el('play').addEventListener('click',function(){ if(t>=T) t=0; playing=true; el('play').setAttribute('aria-pressed','true'); last=performance.now(); requestAnimationFrame(tick); });
+  el('pause').addEventListener('click',function(){ playing=false; el('play').setAttribute('aria-pressed','false'); });
+  el('replay').addEventListener('click',function(){ t=0; render(0); playing=true; el('play').setAttribute('aria-pressed','true'); last=performance.now(); requestAnimationFrame(tick); });
+  el('rm').addEventListener('change',function(){ render(t); });
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) el('rm').checked = true;
+  window.seek = function(s){ t=s; render(t); };
+  render(0);
+})();
+</script>
+</body>
+</html>

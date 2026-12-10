@@ -1,0 +1,52 @@
+{
+ "headline": "Closing verdict on the three concepts reviewed (Dossier and Atlas paused by the client). All three kept their reference's mechanism and lost the composition, imagery and typographic voice that made it worth choosing. None of the current homepages does the emotional job. The product logic worth keeping is split across them: Ahead's anchored arrival week, Guide's save-before-contact chain and Route's visible recalculation with per-line consent.",
+ "hypothesisOverall": "Supported for Ahead and Guide, partly supported for Route. Each concept took a feature (time scrubber, AI inside search, assumptions to receipt) and replaced the reference's visual idea with a tool surface. Route is the partial case: its composition was lost, but it improved on Chargetrip by showing what changed. The shared engine adds a second failure on top: on the typed nursing question all three drop the A$35,000 budget, none asks whether the budget includes living costs, and all collapse Brisbane and Gold Coast into one city.",
+ "strongestReference": {
+  "concept": "Route / Chargetrip",
+  "img": "pairs/route/studies/study-desktop-opening.png",
+  "evidence": "PROPOSED",
+  "observation": "The only partial translation. Route keeps the planner logic (assumptions drive a dated result) and improves on it: the previous value stays struck through after a change. It lost the filled, one-field opening."
+ },
+ "strongestHomepage": {
+  "concept": "None as built. Direction: Ahead (anchored week)",
+  "img": "pairs/ahead/studies/study-desktop-opening.png",
+  "evidence": "PROPOSED",
+  "observation": "All three current openings fail the emotional job: empty months, a road-sign search and an empty instrument, each behind a demo label. The strongest proposed direction is Ahead's single example week at full scale. The new Future Day prototype starts from that idea and rebuilds the composition."
+ },
+ "strongestTrust": {
+  "concept": "Guide / Lithuania Travel",
+  "img": "pairs/guide/captures/proto/proto-d-01-open.png",
+  "evidence": "LIVE",
+  "observation": "Guide has the most inspectable plan: edit, undo, print and save before any contact details, then per-item consent and portal continuity. It falls short on substance: the budget is dropped and only one city is kept."
+ },
+ "strongestConsultation": {
+  "concept": "Route / Chargetrip",
+  "img": "pairs/route/studies/study-desktop-opening.png",
+  "evidence": "PROPOSED",
+  "observation": "Route is the best post-question workspace. Recalculation is synchronous with no fake progress, the struck previous value stays visible, alternative paths are shown and the share switches default to off. Two quick edits lose the original value, and the portal claims \"완료\" without anything having been sent."
+ },
+ "largestGap": {
+  "concept": "Ahead / Tracing Art",
+  "img": "pairs/ahead/captures/proto/proto-d-open-7000ms.png",
+  "evidence": "LIVE",
+  "observation": "The intent was a year you can live in advance. The execution is a hairline \"12\", a question mark and 13 empty months that repeat \"아직 비어 있는 달이에요\" when scrubbed. On mobile the edge rail captures page scrolls (measured: 546 px)."
+ },
+ "recommendation": {
+  "firstScreen": {
+   "what": "One art-directed moment of a student's Brisbane day at full scale, with the Korean headline, the question field and a glimpse of the itinerary composed into the scene. A consultant action stays in reach.",
+   "from": "Ahead (anchored subject) + Guide (place first)",
+   "why": "Students need to imagine a life worth exploring before a tool. Getty and Lithuania Travel both lead with one subject at full scale. That is the quality all three concepts lost."
+  },
+  "firstInteraction": {
+   "what": "The student's own words become a two-city comparison in one coordinated movement. Budget and timing stay visible, Yumi asks whether the budget includes living costs, and a changed condition shows the struck previous value.",
+   "from": "Route (visible recalculation) + fixed engine",
+   "why": "Route's change marking is the only interaction the reviewers found clearer than its reference. It has to rest on an engine that keeps both cities, the budget and the missing English score."
+  },
+  "result": {
+   "what": "A personal itinerary the student saves before giving contact details, running from preparation through departure and arrival to settling in. The arrival week has its own look, every uncertainty sits beside its fact, and the consultant step lists the precise issue with per-item share switches set to off.",
+   "from": "Guide (save-before-contact chain) + Route (per-line consent) + Ahead (arrival week, timeline past arrival)",
+   "why": "This combines the strongest trust behaviour with a deliverable a parent can read and recognise as prepared by EduYoung."
+  }
+ },
+ "dispositionNote": "Disposition: Ahead: substantially redirect (keep the scrubber as navigation and itinerary). Guide: retain as a feature or deeper page (the content and guide layer, with the answer to plan to consent chain). Route: retain as a feature or deeper page (the \"내 유학 계획\" workspace). None advances unchanged as the homepage. Dossier and Atlas are paused and not judged."
+}

@@ -1,0 +1,461 @@
+[
+  {
+    "file": "proto-d-open-1000ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:48:56.072Z",
+    "viewport": "1440x900",
+    "action": "desktop load, 1s after DOMContentLoaded",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-open-3000ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:48:58.417Z",
+    "viewport": "1440x900",
+    "action": "desktop load, 3s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-open-7000ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:49:03.032Z",
+    "viewport": "1440x900",
+    "action": "desktop load, 7s (first stable viewport)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:49:04.132Z",
+    "viewport": "1440x900",
+    "action": "desktop full page at load",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-typed.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:58:44.396Z",
+    "viewport": "1440x900",
+    "action": "nursing question typed into composer, before send",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-answer-300ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:58:45.137Z",
+    "viewport": "1440x900",
+    "action": "300ms after sending nursing question (Enter)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-answer-900ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:58:45.963Z",
+    "viewport": "1440x900",
+    "action": "900ms after sending nursing question (Enter)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-answer-1800ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:58:47.111Z",
+    "viewport": "1440x900",
+    "action": "1800ms after sending nursing question (Enter)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-answer-3500ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:58:48.935Z",
+    "viewport": "1440x900",
+    "action": "3500ms after sending nursing question (Enter)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-answer-6000ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:58:51.564Z",
+    "viewport": "1440x900",
+    "action": "6000ms after sending nursing question (Enter)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-answer-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T22:58:51.951Z",
+    "viewport": "1440x900",
+    "action": "full page after nursing answer",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-empty-middrag.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:15:48.459Z",
+    "viewport": "1440x900",
+    "action": "empty state: mid-drag of scrub handle at month 03 (pointer still down)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-empty-03.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:15:49.380Z",
+    "viewport": "1440x900",
+    "action": "empty state: released on 03",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-empty-fling.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:15:50.732Z",
+    "viewport": "1440x900",
+    "action": "empty state: after fast fling to the right (momentum projection)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-empty-kbd.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:15:52.114Z",
+    "viewport": "1440x900",
+    "action": "empty state: 3x ArrowRight on focused slider",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-empty-home.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:15:53.048Z",
+    "viewport": "1440x900",
+    "action": "empty state: Home key returns to today",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-firstmove-mid.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:18:28.952Z",
+    "viewport": "1440x900",
+    "action": "~0.5s after choosing 브리즈번: automatic playhead walk from today toward start month (mid-motion)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-plan-brisbane.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:18:31.702Z",
+    "viewport": "1440x900",
+    "action": "plan after choosing 브리즈번 — walk ends on start month",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-rapid-middrag.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:01.237Z",
+    "viewport": "1440x900",
+    "action": "rapid back-and-forth drag (60px every ~10ms), pointer still down",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-rapid-end.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:02.957Z",
+    "viewport": "1440x900",
+    "action": "after rapid scrub release",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-kbd.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:04.774Z",
+    "viewport": "1440x900",
+    "action": "4x ArrowRight (120ms apart) on focused slider",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-today.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:06.179Z",
+    "viewport": "1440x900",
+    "action": "Home key: back to today (오늘) in plan mode",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-edit-middrag.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:16.910Z",
+    "viewport": "1440x900",
+    "action": "city changed to 골드코스트 via goal select while pointer is still dragging the scrubber",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-edit-after.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:19.311Z",
+    "viewport": "1440x900",
+    "action": "after release: state following mid-drag city change",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-double-edit.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:19:22.027Z",
+    "viewport": "1440x900",
+    "action": "two start-month edits 200ms apart (2027-03 then 2028-02)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-open.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:25:25.083Z",
+    "viewport": "1440x900",
+    "action": "d opening",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-transition.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:25:29.571Z",
+    "viewport": "1440x900",
+    "action": "d: 400ms after send (first transition)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-midconv.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:25:32.189Z",
+    "viewport": "1440x900",
+    "action": "d: mid-conversation, asked to choose a city",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-plan.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:25:36.081Z",
+    "viewport": "1440x900",
+    "action": "d: completed plan (브리즈번, 점수 없음)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-plan-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:25:36.602Z",
+    "viewport": "1440x900",
+    "action": "d: completed plan full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-list.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/list",
+    "date": "2026-12-09T23:25:38.085Z",
+    "viewport": "1440x900",
+    "action": "d: list view (itinerary as text)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-list-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/list",
+    "date": "2026-12-09T23:25:39.598Z",
+    "viewport": "1440x900",
+    "action": "d: list view full page (printable itinerary)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-share.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:25:41.212Z",
+    "viewport": "1440x900",
+    "action": "d: handover — choose what to send (nothing pre-ticked)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-share-ticked.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:25:43.038Z",
+    "viewport": "1440x900",
+    "action": "d: handover with first 4 items ticked",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-share-sent.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:25:44.528Z",
+    "viewport": "1440x900",
+    "action": "d: after pressing 데모로 보내기 (local only, nothing transmitted)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-portal.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/portal",
+    "date": "2026-12-09T23:25:46.195Z",
+    "viewport": "1440x900",
+    "action": "d: portal preview",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-portal-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/portal",
+    "date": "2026-12-09T23:25:46.911Z",
+    "viewport": "1440x900",
+    "action": "d: portal full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-open.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:28:55.276Z",
+    "viewport": "390x844",
+    "action": "m opening",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-scroll1.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:28:56.398Z",
+    "viewport": "390x844",
+    "action": "m: one viewport below opening",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-composer.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:28:58.534Z",
+    "viewport": "390x844",
+    "action": "m: composer focused with question typed (no on-screen keyboard is simulated)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-transition.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:28:59.196Z",
+    "viewport": "390x844",
+    "action": "m: 400ms after send (first transition)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-midconv.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:29:01.460Z",
+    "viewport": "390x844",
+    "action": "m: mid-conversation, asked to choose a city",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-plan.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:29:05.082Z",
+    "viewport": "390x844",
+    "action": "m: completed plan (브리즈번, 점수 없음)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-plan-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/",
+    "date": "2026-12-09T23:29:05.468Z",
+    "viewport": "390x844",
+    "action": "m: completed plan full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-list.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/list",
+    "date": "2026-12-09T23:29:06.711Z",
+    "viewport": "390x844",
+    "action": "m: list view (itinerary as text)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-list-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/list",
+    "date": "2026-12-09T23:29:07.043Z",
+    "viewport": "390x844",
+    "action": "m: list view full page (printable itinerary)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-share.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:29:08.373Z",
+    "viewport": "390x844",
+    "action": "m: handover — choose what to send (nothing pre-ticked)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-share-ticked.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:29:08.723Z",
+    "viewport": "390x844",
+    "action": "m: handover with first 4 items ticked",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-share-sent.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "date": "2026-12-09T23:29:09.818Z",
+    "viewport": "390x844",
+    "action": "m: after pressing 데모로 보내기 (local only, nothing transmitted)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-portal.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/portal",
+    "date": "2026-12-09T23:29:11.089Z",
+    "viewport": "390x844",
+    "action": "m: portal preview",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-portal-full.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/portal",
+    "date": "2026-12-09T23:29:11.355Z",
+    "viewport": "390x844",
+    "action": "m: portal full page",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  }
+]

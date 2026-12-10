@@ -1,0 +1,371 @@
+[
+  {
+    "file": "ref-scroll-01.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:48:53.011Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll, step 3 x300px, scrollY=0",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-scroll-02.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:48:55.817Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll, step 6 x300px, scrollY=0",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-scroll-03.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:48:58.805Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll, step 9 x300px, scrollY=899",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-scroll-04.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:49:02.053Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll, step 12 x300px, scrollY=1799",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-scroll-05.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:49:05.525Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll, step 15 x300px, scrollY=2700",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-scroll-06.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:49:08.693Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll, step 18 x300px, scrollY=3599",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-01.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:55:36.388Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 14, scrollY=2999",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-02.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:55:40.246Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 18, scrollY=4199",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-03.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:55:44.305Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 22, scrollY=5400",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-04.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:55:48.276Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 26, scrollY=6599",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-05.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:55:52.542Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 30, scrollY=7799",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-06.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:55:55.799Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 34, scrollY=8998",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-07.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:00.607Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 38, scrollY=10199",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-08.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:08.647Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 42, scrollY=11398",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-09.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:13.601Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 46, scrollY=12600",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-10.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:17.993Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 50, scrollY=13797",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-11.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:22.020Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 54, scrollY=14998",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-12.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:28.453Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 58, scrollY=16200",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-13.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:36.222Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 62, scrollY=17400",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-14.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:41.801Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 66, scrollY=18600",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-15.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:45.999Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 70, scrollY=19798",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-16.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:49.581Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 74, scrollY=20997",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-17.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:53.092Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 78, scrollY=22198",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-18.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:56:56.497Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 82, scrollY=23399",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-19.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:00.525Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 86, scrollY=24599",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-20.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:04.259Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 90, scrollY=25798",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-21.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:07.722Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 94, scrollY=27000",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-22.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:11.235Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 98, scrollY=28199",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-23.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:15.932Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 102, scrollY=29400",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-24.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:19.961Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 106, scrollY=30599",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-25.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:23.860Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 110, scrollY=31798",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-26.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:28.372Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 114, scrollY=33000",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-27.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:32.227Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 118, scrollY=34199",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-28.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:36.412Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 122, scrollY=35399",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-29.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:41.952Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 126, scrollY=36600",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-30.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:46.428Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 130, scrollY=37799",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-31.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:50.573Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 134, scrollY=38999",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-32.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:54.410Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 138, scrollY=40199",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-33.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:57:58.542Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 142, scrollY=41399",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-34.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:58:05.920Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 146, scrollY=42599",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-a-35.png",
+    "url": "https://www.getty.edu/tracingart/",
+    "date": "2026-12-09T22:58:11.710Z",
+    "viewport": "1440x900",
+    "action": "desktop wheel scroll (300px ticks), tick 150, scrollY=43796",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  }
+]

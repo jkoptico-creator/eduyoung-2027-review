@@ -1,0 +1,86 @@
+/* Route studies (PROPOSED, 2026-12-10). Extends R/brand/eduyoung-study.css; adds no new colour.
+   Signature retained from Route: the slip (receipt) with dot leaders and editable conditions.
+   Recovered from Chargetrip: inputs and the computed result float over one shared ground,
+   here a month ruler (time is the territory a study plan crosses). */
+:root{
+  --g-line:#DDDDDD;          /* = --ey-border [OBSERVED] */
+  --g-ground:#F4F4F4;        /* ground tone between #FCFCFC and #EEEEEE [PROPOSED] */
+  --g-mark:#EEEEEE;          /* change-mark tint = --ey-surface-alt [OBSERVED] */
+  --ink:var(--ey-charcoal);
+  --ink-2:#4A4A4C;           /* 8.9:1 on white [PROPOSED] */
+  --ink-3:var(--ey-text-muted);
+}
+.ey-study{background:#fff;color:var(--ink-2)}
+.tab{font-variant-numeric:tabular-nums}
+.bar{height:68px;display:flex;align-items:center;gap:36px;padding:0 40px;border-bottom:1px solid var(--g-line);background:#fff}
+.bar .ey-logo--inline{--ey-logo-w:136px;margin:0}
+.bar nav{display:flex;gap:28px;font:500 15px/1 var(--ey-font-body);color:var(--ink)}
+.bar .right{margin-left:auto;display:flex;align-items:center;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:30px;font:700 15px/1 var(--ey-font-body);white-space:nowrap;border:1px solid transparent}
+.btn--teal{background:var(--ey-teal);color:var(--ey-charcoal)}
+.btn--dark{background:var(--ey-charcoal);color:#fff}
+.btn--ghost{background:#fff;color:var(--ey-charcoal);border-color:var(--ey-charcoal)}
+.btn--quiet{background:#fff;color:var(--ey-charcoal);border-color:var(--g-line)}
+.link{font:700 15px/1.3 var(--ey-font-body);color:var(--ey-charcoal);text-decoration:underline;text-underline-offset:4px}
+.eyebrow{font:500 14px/1.4 var(--ey-font-body);color:var(--ink-3);letter-spacing:0}
+/* Yumi */
+.yumi{display:flex;gap:12px;align-items:flex-start}
+.yumi img{width:36px;height:36px;flex:none;border-radius:50%;background:#fff;border:1px solid var(--g-line);padding:5px}
+.yumi .who{font:700 13px/1.4 var(--ey-font-body);color:var(--ink)}
+.yumi p{margin:2px 0 0;font:400 15px/1.65 var(--ey-font-body);color:var(--ink-2);word-break:keep-all}
+/* composer */
+.composer{border:1.5px solid var(--ey-charcoal);border-radius:14px;background:#fff;padding:14px 14px 12px 18px}
+.composer .ph{font:400 16px/1.6 var(--ey-font-body);color:var(--ink-3);word-break:keep-all}
+.composer .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+.composer .hint{font:400 12.5px/1.5 var(--ey-font-body);color:var(--ink-3)}
+/* ground = month ruler */
+.ground{position:relative;background:var(--g-ground);border-radius:12px;overflow:hidden}
+.ruler{position:absolute;left:0;right:0;display:flex}
+.ruler span{flex:1;border-left:1px solid #E2E2E2;font:500 11.5px/1 var(--ey-font-body);color:#8A8A8E;padding:8px 0 0 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ruler span.y{color:var(--ink);font-weight:700;border-left-color:#C9C9C9}
+.ruler span.now{border-left:2px solid var(--ey-charcoal);color:var(--ey-charcoal);font-weight:700}
+.pin{position:absolute;font:700 12px/1.3 var(--ey-font-body);color:var(--ink);background:#fff;border:1px solid var(--ey-charcoal);border-radius:20px;padding:4px 10px;white-space:nowrap}
+/* cards floating over the ground */
+.card{background:#fff;border-radius:10px;border:1px solid #E4E4E4;box-shadow:0 1px 2px rgba(36,36,37,.06),0 8px 24px rgba(36,36,37,.08)}
+.card h3{margin:0;font:700 15px/1.4 var(--ey-font-body);color:var(--ink)}
+.kv{display:flex;align-items:baseline;gap:8px;padding:9px 0;border-top:1px solid #EFEFEF;font:400 14px/1.5 var(--ey-font-body)}
+.kv:first-of-type{border-top:0}
+.kv .k{color:var(--ink-3);width:70px;flex:none}
+.kv .v{color:var(--ink);font-weight:700}
+.kv .q{margin-left:auto;font:500 12.5px/1.4 var(--ey-font-body);color:var(--ink-3);white-space:nowrap}
+.kv .edit{margin-left:auto;font:700 12.5px/1 var(--ey-font-body);color:var(--ink);border:1px solid var(--g-line);border-radius:20px;padding:6px 10px;white-space:nowrap}
+.note-q{font:500 12.5px/1.45 var(--ey-font-body);color:var(--ink-3)}
+/* slip */
+.slip{background:#fff;border-radius:4px;box-shadow:0 1px 2px rgba(36,36,37,.08),0 12px 32px rgba(36,36,37,.10);position:relative}
+.slip::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:8px;background:radial-gradient(circle at 6px 0,transparent 5px,#fff 5.5px) 0 0/12px 8px repeat-x}
+.slip .head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.slip .issuer{display:flex;align-items:center;gap:8px;font:500 12.5px/1.3 var(--ey-font-body);color:var(--ink-3)}
+.slip .issuer img{width:84px}
+.slip .ttl{font:700 21px/1.35 var(--ey-font-heading);color:var(--ink);margin:10px 0 2px;word-break:keep-all}
+.slip .sub{font:400 13.5px/1.5 var(--ey-font-body);color:var(--ink-3)}
+.badge{display:inline-flex;align-items:center;gap:6px;font:700 12px/1 var(--ey-font-body);color:var(--ink);border:1px solid var(--ink);border-radius:20px;padding:5px 9px;white-space:nowrap}
+.badge--soft{border-color:var(--g-line);color:var(--ink-2);font-weight:500}
+.lines{list-style:none;margin:14px 0 0;padding:0;position:relative}
+.lines::before{content:"";position:absolute;left:5px;top:12px;bottom:12px;width:2px;background:var(--ey-charcoal)}
+.ln{display:flex;align-items:baseline;gap:10px;padding:7px 0;position:relative;font:400 14.5px/1.5 var(--ey-font-body)}
+.ln i{width:12px;height:12px;border-radius:50%;background:var(--ey-charcoal);flex:none;position:relative;top:1px;box-shadow:0 0 0 3px #fff}
+.ln i.o{background:#fff;border:2px solid var(--ey-charcoal)}
+.ln i.sq{border-radius:2px}
+.ln .l{color:var(--ink);font-weight:500;white-space:nowrap}
+.ln .l small{display:block;font:400 12.5px/1.4 var(--ey-font-body);color:var(--ink-3);white-space:normal}
+.ln .lead{flex:1;border-bottom:1.5px dotted #BDBDBF;transform:translateY(-4px);min-width:16px}
+.ln .v{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ln .v small{font-weight:500;color:var(--ink-3);font-size:12.5px;margin-left:4px}
+.tot{border-top:3px double var(--ey-charcoal);margin-top:12px;padding-top:10px}
+.tot .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:5px 0;font:400 14px/1.5 var(--ey-font-body)}
+.tot .row b{font:700 18px/1.3 var(--ey-font-body);color:var(--ink);font-variant-numeric:tabular-nums}
+.tot .row .pending{font:500 13.5px/1.4 var(--ey-font-body);color:var(--ink-2)}
+/* change marks (family primitive, MOTION.md §7) */
+.is-changed{background:var(--g-mark);border-radius:6px;box-shadow:-8px 0 0 var(--g-mark),8px 0 0 var(--g-mark)}
+.was{color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1.5px;font-weight:500;margin-right:6px;font-variant-numeric:tabular-nums}
+.mark{display:inline-block;font:700 11px/1 var(--ey-font-body);color:var(--ink);border:1px solid var(--ink);border-radius:20px;padding:3px 7px;margin-left:6px;white-space:nowrap;vertical-align:1px}
+/* connectors between a condition and the rows it drives */
+.wire{position:absolute;pointer-events:none;overflow:visible}
+.wire path{fill:none;stroke:var(--ey-charcoal);stroke-width:1.25;stroke-dasharray:3 4}
+.wire circle{fill:var(--ey-charcoal)}
+.foot{font:400 12.5px/1.55 var(--ey-font-body);color:var(--ink-3);word-break:keep-all}

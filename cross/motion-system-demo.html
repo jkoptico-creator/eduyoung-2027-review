@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduYoung motion system: core primitives (PROPOSED)</title>
+<!-- Motion director, 2026-12-10. Self-contained: inline CSS/JS and inline master-logo SVG; fonts from Google Fonts.
+     Spec: R/cross/MOTION.md. All motion here is PROPOSED. EduYoung has no documented brand animation. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* OBSERVED colours (eduyoung.com, BRAND-BASELINE §2/§4) */
+  --teal:#2DB8BC; --teal-dark:#208A8D; --charcoal:#242425; --off:#FCFCFC; --white:#FFFFFF;
+  --text-strong:#333333; --text:#666666; --muted:#6F6F73; --border:#DDDDDD; --alt:#EEEEEE;
+  /* PROPOSED */
+  --mark:#F1EFEA; --ink-on-teal:#242425;
+  --serif:"Noto Serif KR", serif; --sans:"Noto Sans KR", system-ui, sans-serif;
+  /* PROPOSED motion tokens (MOTION.md §4); values chosen inside the ranges */
+  --ease-out:cubic-bezier(0.2,0,0,1); --ease-sheet:cubic-bezier(0.32,0.72,0,1); --ease-move:cubic-bezier(0.77,0,0.175,1);
+}
+*{box-sizing:border-box}
+html{background:#F6F6F5}
+body{margin:0;font:500 15px/1.6 var(--sans);color:var(--text-strong);word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--charcoal);outline-offset:2px}
+.page-h{background:var(--white);border-bottom:1px solid var(--border);padding:20px 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.page-h .logo{width:150px;height:auto;display:block}
+.page-h h1{font:600 18px/1.3 var(--sans);margin:0;color:var(--charcoal);letter-spacing:0}
+.page-h p{margin:2px 0 0;font-size:13px;color:var(--muted);max-width:760px}
+.page-h .grow{flex:1;min-width:280px}
+.tag{display:inline-block;white-space:nowrap;flex:none;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--charcoal);color:var(--charcoal);padding:4px 7px;border-radius:3px;vertical-align:middle}
+.rm-toggle{display:flex;align-items:center;gap:10px;border:1.5px solid var(--charcoal);background:var(--white);border-radius:999px;padding:7px 14px 7px 8px;cursor:pointer;font-size:14px}
+.rm-toggle .sw{width:34px;height:20px;border-radius:999px;background:var(--border);position:relative;flex:none}
+.rm-toggle .sw::after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:var(--white);box-shadow:0 0 0 1px rgba(0,0,0,.15);transition:transform 140ms var(--ease-out)}
+.rm-toggle[aria-pressed="true"] .sw{background:var(--charcoal)}
+.rm-toggle[aria-pressed="true"] .sw::after{transform:translateX(14px)}
+main{padding:28px 40px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:28px}
+.card{background:transparent}
+.card-h{display:flex;align-items:baseline;gap:10px;margin:0 0 10px}
+.card-h h2{font:700 15px/1.3 var(--sans);margin:0;color:var(--charcoal)}
+.card-h small{font-weight:500;color:var(--muted);font-size:13px;margin-left:4px}
+.frame{position:relative;height:372px;background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;font-size:14px;color:var(--text-strong)}
+.ctl{display:flex;align-items:center;gap:8px;margin:10px 0 8px;flex-wrap:wrap}
+.ctl button{border:1.5px solid var(--charcoal);background:var(--white);color:var(--charcoal);border-radius:8px;padding:6px 14px;font-size:13px;font-weight:700;cursor:pointer;min-width:74px}
+.ctl button:disabled{opacity:.4;cursor:default}
+.ctl .st{font-size:12.5px;color:var(--muted);margin-left:4px}
+.spec{margin:0;display:grid;grid-template-columns:118px 1fr;gap:3px 10px;font-size:12.5px;line-height:1.5;color:var(--text)}
+.spec dt{font-weight:700;color:var(--text-strong)}
+.spec dd{margin:0}
+.foot{padding:0 40px 40px;font-size:12.5px;color:var(--muted);max-width:1100px}
+
+/* ---------- Customer frame UI (Korean, customer-ready) ---------- */
+.f-pad{padding:18px 20px}
+.f-title{font:700 17px/1.35 var(--serif);color:var(--charcoal);margin:0 0 4px}
+.f-sub{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+.yumi{display:flex;gap:10px;align-items:flex-start}
+.av{width:30px;height:30px;flex:none;border-radius:50%;background:var(--white);border:1px solid var(--border);display:grid;place-items:center}
+.av svg{width:26px;height:26px}
+.who{font-size:12px;font-weight:700;color:var(--charcoal);margin-bottom:2px}
+.bubble{background:#F7F7F6;border-radius:4px 12px 12px 12px;padding:9px 12px;font-size:13.5px;line-height:1.6;max-width:340px}
+.me{margin-left:auto;background:var(--charcoal);color:var(--off);border-radius:12px 4px 12px 12px;padding:9px 12px;font-size:13px;line-height:1.55;max-width:310px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0 40px}
+.chip{border:1.5px solid var(--charcoal);background:var(--white);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:500;cursor:pointer;transform-origin:center}
+.chip[aria-pressed="true"]{background:var(--charcoal);color:var(--off)}
+.chip[aria-pressed="true"]::before{content:"✓ ";font-weight:700}
+.chip.dim{opacity:.6}
+.plan{margin-top:16px;border-top:1px solid var(--border)}
+.row{display:grid;grid-template-columns:118px 1fr;gap:8px;align-items:baseline;padding:7px 8px;border-bottom:1px solid var(--border);border-radius:4px}
+.row .k{font-size:12.5px;color:var(--muted)}
+.row .v{font-size:14px;color:var(--text-strong)}
+.row .v b{font-weight:700;color:var(--charcoal)}
+.prev{font-size:12px;color:var(--muted);margin-left:8px}
+.prev s{text-decoration-thickness:1px}
+.mk{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;color:var(--charcoal);border:1px solid #B9B6AE;border-radius:3px;padding:0 5px;line-height:18px;vertical-align:1px}
+.row.static-mark{background:var(--mark)}
+.qual{font-size:12px;color:var(--muted)}
+.summary{font-size:12.5px;color:var(--charcoal);font-weight:700;min-height:20px;margin:0 0 6px}
+.btn{border:0;border-radius:999px;padding:9px 20px;font-weight:700;font-size:14px;cursor:pointer;transform-origin:center}
+.btn-teal{background:var(--teal);color:var(--ink-on-teal)}
+.btn-teal:hover{background:var(--teal-dark);color:var(--white)}
+.btn-ghost{background:var(--white);border:1.5px solid var(--charcoal);color:var(--charcoal)}
+.btn-done{background:var(--white);border:1.5px solid var(--charcoal);color:var(--charcoal)}
+.thread{position:absolute;inset:0 0 92px 0;overflow:auto;padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+.status{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-left:40px}
+.dots{display:inline-flex;gap:3px}
+.dots i{width:5px;height:5px;border-radius:50%;background:#9A9A9E;display:block}
+.composer{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--border);padding:10px 12px;display:flex;gap:10px;align-items:flex-end;background:var(--white)}
+.composer textarea{flex:1;height:70px;resize:none;border:1px solid var(--border);border-radius:10px;padding:8px 10px;font:500 12.5px/1.5 var(--sans);color:var(--text-strong)}
+.summarybar{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--white);position:relative;z-index:1}
+.summarybar .s{flex:1;font-size:12.5px;line-height:1.5;color:var(--text-strong)}
+.summarybar .s b{font-weight:700}
+.list{padding:6px 16px}
+.backdrop{position:absolute;inset:0;background:var(--charcoal);opacity:0;pointer-events:none;z-index:2}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-radius:16px 16px 0 0;padding:16px 18px 18px;z-index:3;transform:translateY(100%);visibility:hidden;box-shadow:0 -1px 0 var(--border)}
+.sheet h3{font:700 16px/1.3 var(--serif);margin:0 0 10px;color:var(--charcoal)}
+.grab{width:36px;height:4px;border-radius:2px;background:var(--border);margin:0 auto 10px}
+.field{display:grid;grid-template-columns:96px 1fr;gap:8px;align-items:center;margin:7px 0;font-size:13px}
+.field .k{color:var(--muted);font-size:12.5px}
+.field .box{border:1px solid var(--border);border-radius:8px;padding:6px 10px}
+.sheet-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
+.views{position:absolute;inset:57px 0 0 0;overflow:hidden}
+.view{position:absolute;inset:0;padding:14px 16px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.city{border:1px solid var(--border);border-radius:10px;padding:12px}
+.city h4{font:700 15px/1.3 var(--serif);margin:0 0 6px;color:var(--charcoal)}
+.city p{margin:3px 0;font-size:12.5px;color:var(--text)}
+.city.was-here{box-shadow:inset 0 0 0 2px var(--charcoal)}
+.link{background:none;border:0;padding:0;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--charcoal);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.crumb{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.saved-line{font-size:12.5px;color:var(--text);margin-top:10px;min-height:20px}
+.share{display:flex;gap:8px;margin-top:10px}
+.small-btn{border:1.5px solid var(--charcoal);background:var(--white);border-radius:8px;padding:5px 12px;font-size:12.5px;font-weight:700;cursor:pointer}
+.cover{border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-top:8px}
+.cover .meta{font-size:12px;color:var(--muted)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:520px){ main{padding:20px 14px;grid-template-columns:1fr} .page-h{padding:16px 14px} .foot{padding:0 14px 30px} }
+</style>
+</head>
+<body>
+<header class="page-h">
+  <svg class="logo" role="img" aria-label="EduYoung 에듀영" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500.026 103.351">
+<title>EduYoung</title>
+<defs><linearGradient id="eyO" gradientUnits="userSpaceOnUse" x1="238.063" y1="0" x2="301.651" y2="0"><stop offset="0" stop-color="#6CBC88"/><stop offset="1" stop-color="#3DB8BB"/></linearGradient></defs>
+<path fill="#1D1D1B" d="M47.729 76.858L47.729 90.686L10.000 90.686L10.000 32.816L47.029 32.816L47.029 46.597L25.873 46.597L25.873 55.118L44.880 55.118L44.880 68.194L25.873 68.194L25.873 76.858L47.729 76.858Z"/>
+<path fill="#1D1D1B" d="M93.827 61.704C93.827 53.118 88.116 47.416 79.545 47.416L72.889 47.416L72.889 76.086L79.545 76.086C88.116 76.086 93.827 70.241 93.827 61.704ZM110.171 61.704C110.171 78.591 97.771 90.686 80.297 90.686L56.875 90.686L56.875 32.816L80.297 32.816C97.818 32.816 110.171 44.793 110.171 61.704Z"/>
+<path fill="#1D1D1B" d="M117.854 68.299L117.854 32.816L134.147 32.816L134.147 68.001C134.147 73.658 137.792 77.313 143.117 77.313C148.440 77.313 152.085 73.658 152.085 68.001L152.085 32.816L168.379 32.816L168.379 68.299C168.379 82.537 157.871 92.149 143.117 92.149C128.363 92.149 117.854 82.537 117.854 68.299Z"/>
+<path fill="#1D1D1B" d="M219.200 68.049L219.200 90.684L202.962 90.684L202.962 68.008L182.885 32.814L200.567 32.814L211.146 53.725L221.726 32.814L239.408 32.814L219.200 68.049Z"/>
+<path fill="#1D1D1B" d="M307.725 68.297L307.725 32.814L324.019 32.814L324.019 67.999C324.019 73.656 327.663 77.312 332.988 77.312C338.311 77.312 341.957 73.656 341.957 67.999L341.957 32.814L358.251 32.814L358.251 68.297C358.251 82.535 347.741 92.147 332.988 92.147C318.235 92.147 307.725 82.535 307.725 68.297Z"/>
+<path fill="#1D1D1B" d="M420.482 32.814L420.482 90.685L407.296 90.685L384.307 59.279L384.307 90.685L368.858 90.685L368.858 32.814L382.812 32.814L405.033 63.175L405.033 32.814L420.482 32.814Z"/>
+<path fill="#1D1D1B" d="M490.026 59.756C490.026 78.693 477.663 92.146 459.541 92.146C441.808 92.146 428.712 79.402 428.712 61.795C428.712 44.189 441.571 31.349 459.398 31.349C474.567 31.349 486.975 40.841 489.422 54.290L472.715 54.290C470.622 49.416 465.443 46.281 459.541 46.281C450.873 46.281 445.030 52.549 445.030 61.797C445.030 70.948 450.778 77.216 459.541 77.216C465.626 77.216 470.843 74.272 472.662 69.809L458.291 69.809L458.291 59.757L490.026 59.756Z"/>
+<path fill="url(#eyO)" d="M238.063 61.556C238.063 79.116 252.297 93.351 269.857 93.351C287.416 93.351 301.651 79.116 301.651 61.556C301.651 43.997 287.416 29.761 269.857 29.761C252.297 29.761 238.063 43.997 238.063 61.556ZM253.654 61.556C253.654 52.608 260.908 45.354 269.857 45.354C278.805 45.354 286.059 52.608 286.059 61.556C286.059 70.505 278.805 77.759 269.857 77.759C260.908 77.759 253.654 70.505 253.654 61.556Z"/>
+<path fill="#3CB8BB" d="M131.616 15.788C131.616 18.984 129.025 21.575 125.829 21.575C122.633 21.575 120.042 18.984 120.042 15.788C120.042 12.592 122.633 10.000 125.829 10.000C129.025 10.000 131.616 12.592 131.616 15.788Z"/>
+<path fill="#3CB8BB" d="M165.757 15.788C165.757 18.984 163.166 21.575 159.970 21.575C156.774 21.575 154.183 18.984 154.183 15.788C154.183 12.592 156.774 10.000 159.970 10.000C163.166 10.000 165.757 12.592 165.757 15.788Z"/>
+</svg>
+  <div class="grow">
+    <h1>Motion system: six core primitives <span class="tag">PROPOSED</span></h1>
+    <p>Playable reference for <code>R/cross/MOTION.md</code>. EduYoung has no documented brand animation; every value here is a proposal inside the MOTION.md ranges. <b>Nothing auto-plays.</b> Each card has its own Play / Pause / Replay. You can also operate the controls inside each frame with a mouse or the keyboard; your input takes over the script. Wait times in P2 are simulated for demonstration.</p>
+  </div>
+  <button class="rm-toggle" id="rm" type="button" aria-pressed="false"><span class="sw" aria-hidden="true"></span><span>Reduced motion: <b id="rm-state">off</b></span></button>
+</header>
+
+<main id="cards"></main>
+
+<p class="foot">Review labels sit outside the frames; the Korean inside each frame is written as customer copy. Teal (#2DB8BC, OBSERVED) is used only on the one primary action in a frame, with a charcoal label (PROPOSED, 6.42:1). Logo: exact master SVG (eduyoung-inline-color.svg), static. Avatar: exact master Ü symbol, static (the mascot's animated states are not used here; see MOTION.md §8). No fees, outcomes or adviser names are shown. The case data is the review's mandatory consultation (nursing, July 2027, first-year budget A$35,000, no English test yet). "약 7개월" counts months from December 2026.</p>
+
+<script>
+(() => {
+const USYM = `<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"> <g> <path fill="#1D1D1B" d="M26.629 65.935L26.629 33.108L41.702 33.108L41.702 65.660C41.702 70.893 45.074 74.275 50.000 74.275C54.925 74.275 58.297 70.893 58.297 65.660L58.297 33.108L73.371 33.108L73.371 65.935C73.371 79.107 63.650 88.000 50.000 88.000C36.351 88.000 26.629 79.107 26.629 65.935Z"/> <path fill="#3CB8BB" d="M39.360 17.355C39.360 20.312 36.963 22.709 34.006 22.709C31.049 22.709 28.652 20.312 28.652 17.355C28.652 14.398 31.049 12.000 34.006 12.000C36.963 12.000 39.360 14.398 39.360 17.355Z"/> <path fill="#3CB8BB" d="M70.945 17.355C70.945 20.312 68.548 22.709 65.591 22.709C62.635 22.709 60.238 20.312 60.238 17.355C60.238 14.398 62.635 12.000 65.591 12.000C68.548 12.000 70.945 14.398 70.945 17.355Z"/> </g> </svg>`;
+const D = { press:120, release:160, reveal:240, sheetIn:320, sheetOut:220, mark:900, quick:140 };
+const E = { out:'cubic-bezier(0.2,0,0,1)', sheet:'cubic-bezier(0.32,0.72,0,1)', move:'cubic-bezier(0.77,0,0.175,1)' };
+let RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s, r=document) => r.querySelector(s);
+const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+const av = () => `<span class="av" aria-hidden="true">${USYM}</span>`;
+function koTime(d){ const hh=d.getHours(), mm=String(d.getMinutes()).padStart(2,'0'); return `${d.getMonth()+1}월 ${d.getDate()}일 ${hh<12?'오전':'오후'} ${hh%12||12}:${mm}`; }
+
+// --- motion helpers (all WAAPI so Pause/Resume can hold them) ---
+function pressDown(el){ if(RM) return; el.animate([{transform:'scale(1)'},{transform:'scale(0.97)'}],{duration:D.press,easing:E.out,fill:'forwards'}); }
+function pressUp(el){ if(RM) return; el.getAnimations().forEach(a=>a.cancel()); el.animate([{transform:'scale(0.97)'},{transform:'scale(1)'}],{duration:D.release,easing:E.out}); }
+function appear(el, dy=8){ if(RM){ el.animate([{opacity:0},{opacity:1}],{duration:D.quick,easing:'linear'}); return; } el.animate([{opacity:0,transform:`translateY(${dy}px)`},{opacity:1,transform:'none'}],{duration:D.reveal,easing:E.out}); }
+function mark(row, label, prevText){
+  const v = row.querySelector('.v');
+  let mk = row.querySelector('.mk'); if(!mk){ mk = h('<span class="mk"></span>'); v.appendChild(mk); }
+  mk.textContent = label;
+  let pv = row.querySelector('.prev');
+  if(prevText){ if(!pv){ pv = h('<span class="prev"></span>'); v.appendChild(pv); } pv.innerHTML = `이전: <s>${prevText}</s>`; }
+  row.getAnimations().forEach(a=>{ if(a.id==='tint') a.cancel(); });
+  if(RM){ row.classList.add('static-mark'); return; }
+  row.classList.remove('static-mark');
+  const a = row.animate([{backgroundColor:'#F1EFEA'},{backgroundColor:'#F1EFEA',offset:0.25},{backgroundColor:'rgba(241,239,234,0)'}],{duration:D.mark,easing:'linear',fill:'forwards'}); a.id='tint';
+}
+function clearStatic(root){ root.querySelectorAll('.static-mark').forEach(r=>r.classList.remove('static-mark')); }
+
+// --- primitives ---
+const P = [];
+
+/* P1 Choose an option */
+P.push({ id:'p1', title:'P1 · Choose an option', kind:'Feedback', end:3200,
+  spec:[['Trigger','Click, tap, Enter or Space on an answer chip'],['Focal / anchor','The chip / the question and the plan row stay put'],['Travel','scale 1 → 0.97 on press, back on release; no positional travel'],['Duration','press 120 ms, release 160 ms (range 100–160 ms)'],['Easing','ease-out cubic-bezier(0.2,0,0,1)'],['Interruption','Choosing another chip retargets; the previous value is shown, not lost'],['End state','Selected chip charcoal with ✓; value written into the plan with "반영됨"'],['Reduced motion','No scale; state change and static tint only']],
+  render(f, ctx){
+    f.innerHTML = `<div class="f-pad">
+      <div class="yumi">${av()}<div><div class="who">유미 AI</div><div class="bubble">하나만 확인할게요. 첫해 예산 35,000호주달러에 생활비도 포함인가요?</div></div></div>
+      <div class="chips" role="group" aria-label="예산에 포함된 항목">
+        <button class="chip" type="button" aria-pressed="false" data-v="학비+생활비">생활비 포함</button>
+        <button class="chip" type="button" aria-pressed="false" data-v="학비만">학비만</button>
+        <button class="chip" type="button" aria-pressed="false" data-v="아직 모름 · 상담 때 함께 정리">아직 모르겠어요</button>
+      </div>
+      <div class="plan"><div class="row" data-r="basis"><span class="k">예산 기준</span><span class="v"><b>확인 필요</b></span></div>
+      <div class="row"><span class="k">첫해 예산</span><span class="v">A$35,000</span></div></div></div>`;
+    const chips = [...f.querySelectorAll('.chip')]; const row = f.querySelector('[data-r="basis"]');
+    const api = {
+      down(i){ pressDown(chips[i]); },
+      choose(i){ pressUp(chips[i]); clearStatic(f);
+        const prev = row.querySelector('.v b').textContent;
+        chips.forEach((c,j)=>{ c.setAttribute('aria-pressed', j===i?'true':'false'); c.classList.toggle('dim', j!==i); });
+        row.querySelector('.v b').textContent = chips[i].dataset.v;
+        mark(row, prev==='확인 필요' ? '반영됨' : '다시 계산됨', prev==='확인 필요' ? null : prev);
+      }
+    };
+    chips.forEach((c,i)=>{ c.addEventListener('pointerdown',()=>{ ctx.live(); api.down(i); }); c.addEventListener('click',()=>{ ctx.live(); api.choose(i); }); });
+    return api;
+  },
+  script:[[600,a=>a.down(0)],[760,a=>a.choose(0)],[2000,a=>a.down(1)],[2160,a=>a.choose(1)]]
+});
+
+/* P2 Send a question + honest waiting */
+const Q = '브리즈번과 골드코스트 중 어디가 제 예산에 더 맞을까요? 내년 7월에 간호학을 시작하고 싶고, 첫해 예산은 35,000호주달러예요. 영어 시험은 아직 안 봤어요.';
+P.push({ id:'p2', title:'P2 · Send a question', kind:'Feedback + loading honesty', end:3600,
+  spec:[['Trigger','보내기 button or Enter in the composer'],['Focal / anchor','The thread / composer stays docked'],['Travel','message opacity 0→1, 8 px rise'],['Duration','reveal 240 ms; status only after a 400 ms wait (range 300–500 ms)'],['Easing','ease-out'],['Interruption','Composer clears instantly and keeps focus; a second send queues visibly'],['End state','Answer shown whole (rule-based engine), both cities named, budget question asked'],['Reduced motion','Opacity only, 140 ms; status text carries the meaning (dots static)'],['Honesty','No fake steps, no percentage; wait here simulated at ~1.4 s']],
+  render(f, ctx){
+    f.innerHTML = `<div class="thread" aria-live="polite"><div class="yumi">${av()}<div><div class="who">유미 AI</div><div class="bubble">안녕하세요! 에듀영 AI 상담사 유미예요. 무엇이 궁금하세요?</div></div></div></div>
+      <form class="composer"><label class="vh" for="${f.id}-q">질문</label><textarea id="${f.id}-q">${Q}</textarea><button class="btn btn-teal" type="submit">보내기</button></form>`;
+    const th = f.querySelector('.thread'), ta = f.querySelector('textarea'), send = f.querySelector('.btn'); let status=null;
+    const api = {
+      down(){ pressDown(send); },
+      send(){ pressUp(send); const text = ta.value.trim(); if(!text) return; ta.value='';
+        const m = h(`<div class="me"></div>`); m.textContent = text; th.appendChild(m); th.scrollTop = th.scrollHeight; appear(m); },
+      wait(){ status = h(`<div class="status"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>유미가 질문을 정리하고 있어요</span></div>`); th.appendChild(status); th.scrollTop = th.scrollHeight; appear(status, 4);
+        if(!RM){ status.querySelectorAll('.dots i').forEach((d,k)=>d.animate([{opacity:.25},{opacity:1},{opacity:.25}],{duration:1200,delay:k*200,iterations:Infinity,easing:'linear'})); } },
+      answer(){ if(status){ status.getAnimations({subtree:true}).forEach(a=>a.cancel()); status.remove(); status=null; }
+        const a = h(`<div class="yumi">${av()}<div><div class="who">유미 AI</div><div class="bubble">브리즈번과 골드코스트를 나란히 놓고 볼게요. 간호학 · 2027년 7월 시작 · 첫해 A$35,000 기준이고, 영어 시험을 아직 안 보신 점도 반영할게요. 먼저 하나만 확인할게요. 35,000호주달러에 생활비도 포함인가요?</div></div></div>`);
+        th.appendChild(a); th.scrollTop = th.scrollHeight; appear(a); }
+    };
+    f.querySelector('form').addEventListener('submit', e=>{ e.preventDefault(); ctx.live(); if(!ta.value.trim()) return; api.send(); ta.focus(); setTimeout(()=>api.wait(), 400); setTimeout(()=>api.answer(), 1800); });
+    ta.addEventListener('keydown', e=>{ if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); f.querySelector('form').requestSubmit(); } });
+    return api;
+  },
+  script:[[500,a=>a.down()],[640,a=>a.send()],[1040,a=>a.wait()],[2440,a=>a.answer()]]
+});
+
+/* P3 Edit a condition → what recalculated */
+P.push({ id:'p3', title:'P3 · Edit a condition: what recalculated', kind:'Change highlighting', end:3800,
+  spec:[['Trigger','Changing a condition (here: start date)'],['Focal / anchor','The edited field → only the rows that depend on it; other rows never move'],['Travel','none: values swap instantly (0 ms), no count-up'],['Duration','tint holds then fades over 900 ms (range 600–1200 ms); label and previous value persist'],['Easing','linear colour fade'],['Interruption','A second edit mid-fade restarts the mark from the current value; "이전" shows the value just replaced'],['End state','"다시 계산됨" + "이전: …" beside each changed row; summary announced via aria-live'],['Reduced motion','Static tint + labels, cleared on the next interaction']],
+  render(f, ctx){
+    const opts = ['2027년 7월','2028년 2월','2028년 7월']; const prep = {'2027년 7월':'약 7개월','2028년 2월':'약 14개월','2028년 7월':'약 19개월'}; const intake = {'2027년 7월':'7월 개강 여부 확인 중','2028년 2월':'2월 개강 여부 확인 중','2028년 7월':'7월 개강 여부 확인 중'};
+    f.innerHTML = `<div class="f-pad"><p class="f-title">나의 간호학 유학 계획</p>
+      <div class="field" style="grid-template-columns:96px 180px"><label class="k" for="${f.id}-s">시작 시기</label><select id="${f.id}-s" class="box">${opts.map(o=>`<option>${o}</option>`).join('')}</select></div>
+      <p class="summary" aria-live="polite"></p>
+      <div class="plan" style="margin-top:4px">
+        <div class="row" data-r="start"><span class="k">시작 시기</span><span class="v"><b>2027년 7월</b></span></div>
+        <div class="row" data-r="prep"><span class="k">영어 시험 준비 기간</span><span class="v"><b>약 7개월</b> <span class="qual">· 아직 응시 전</span></span></div>
+        <div class="row" data-r="intake"><span class="k">개강</span><span class="v"><b>7월 개강 여부 확인 중</b></span></div>
+        <div class="row"><span class="k">도시</span><span class="v">브리즈번 · 골드코스트 비교 중</span></div>
+        <div class="row"><span class="k">첫해 예산</span><span class="v">A$35,000 <span class="qual">· 생활비 포함 여부 확인 필요</span></span></div>
+      </div></div>`;
+    const sel = f.querySelector('select'), sum = f.querySelector('.summary'); const R = n => f.querySelector(`[data-r="${n}"]`);
+    let cur = '2027년 7월';
+    const api = { set(val){ clearStatic(f); if(val===cur) return; const was = cur; cur = val; sel.value = val;
+      const set = (n, txt, label, prev) => { const b = R(n).querySelector('.v b'); b.textContent = txt; mark(R(n), label, prev); };
+      set('start', val, '변경함', was); set('prep', prep[val], '다시 계산됨', prep[was]);
+      let n = 1; if(intake[val]!==intake[was]){ set('intake', intake[val], '다시 계산됨', intake[was]); n = 2; } else { /* unchanged: do not mark */ }
+      sum.textContent = `조건 1개를 바꿔 항목 ${n}개가 다시 계산됐어요`; } };
+    sel.addEventListener('change', ()=>{ ctx.live(); api.set(sel.value); });
+    return api;
+  },
+  script:[[700,a=>a.set('2028년 2월')],[1300,a=>a.set('2028년 7월')]]
+});
+
+/* P4 Sheet open / close + return to previous state */
+P.push({ id:'p4', title:'P4 · Sheet open, close, return', kind:'Transition', end:3600,
+  spec:[['Trigger','"조건 편집" opens; "적용", "닫기" or Esc closes'],['Focal / anchor','The sheet / the summary bar it came from'],['Travel','translateY(100%) → 0; backdrop 0 → 0.4'],['Duration','in 320 ms (range 260–360), out 220 ms (range 180–260)'],['Easing','drawer curve cubic-bezier(0.32,0.72,0,1)'],['Interruption','Closing mid-open reverses from the current position (no jump)'],['Reversal','Leaves along the path it came; focus returns to "조건 편집" (live use)'],['End state','Changed value marked in the summary in the same beat as the close'],['Reduced motion','Opacity ≤ 140 ms, no travel; focus behaviour unchanged']],
+  render(f, ctx){
+    f.innerHTML = `<div class="summarybar"><span class="s"><b>브리즈번 · 골드코스트</b> · 간호학 · 2027년 7월 · <span data-b>첫해 A$35,000</span> <span class="prev" data-p hidden></span></span><button class="btn btn-ghost" type="button" data-open style="padding:6px 14px;font-size:13px">조건 편집</button></div>
+      <div class="list"><div class="row"><span class="k">영어 시험</span><span class="v">아직 응시 전 · 입학 조건 확인 필요</span></div><div class="row"><span class="k">생활비</span><span class="v">포함 여부 확인 필요</span></div><div class="row"><span class="k">상담</span><span class="v">상담사와 직접 이야기하기</span></div></div>
+      <div class="backdrop" data-bd></div>
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="${f.id}-sh"><div class="grab" aria-hidden="true"></div><h3 id="${f.id}-sh" tabindex="-1">조건 편집</h3>
+        <div class="field"><span class="k">도시</span><span class="box">브리즈번, 골드코스트 (둘 다 비교)</span></div>
+        <div class="field"><span class="k">시작 시기</span><span class="box">2027년 7월</span></div>
+        <div class="field"><label class="k" for="${f.id}-bud">첫해 예산</label><input id="${f.id}-bud" class="box" value="A$35,000" style="font:inherit"></div>
+        <div class="field"><span class="k">영어 시험</span><span class="box">아직 안 봤어요</span></div>
+        <div class="sheet-actions"><button class="btn btn-ghost" type="button" data-close>닫기</button><button class="btn btn-teal" type="button" data-apply>적용</button></div></div>`;
+    const sheet = f.querySelector('.sheet'), bd = f.querySelector('[data-bd]'), openB = f.querySelector('[data-open]'), bud = f.querySelector('input'); let open=false, moving=null;
+    function slide(toOpen, live){
+      const cur = getComputedStyle(sheet).transform; sheet.getAnimations().forEach(a=>a.cancel()); bd.getAnimations().forEach(a=>a.cancel());
+      sheet.style.visibility='visible';
+      const from = cur && cur!=='none' ? cur : (toOpen ? 'translateY(100%)' : 'translateY(0)');
+      if(RM){ sheet.style.transform = toOpen?'translateY(0)':'translateY(100%)';
+        sheet.animate([{opacity:toOpen?0:1},{opacity:toOpen?1:0}],{duration:D.quick,easing:'linear'}).onfinish=()=>{ if(!toOpen) sheet.style.visibility='hidden'; };
+        bd.style.opacity = toOpen? .4 : 0; bd.style.pointerEvents = toOpen?'auto':'none';
+      } else {
+        sheet.style.transform = toOpen?'translateY(0)':'translateY(100%)';
+        const a = sheet.animate([{transform:from},{transform:toOpen?'translateY(0)':'translateY(100%)'}],{duration:toOpen?D.sheetIn:D.sheetOut,easing:E.sheet});
+        a.onfinish=()=>{ if(!toOpen) sheet.style.visibility='hidden'; };
+        const bf = getComputedStyle(bd).opacity; bd.style.opacity = toOpen? .4 : 0; bd.style.pointerEvents = toOpen?'auto':'none';
+        bd.animate([{opacity:bf},{opacity:toOpen?.4:0}],{duration:toOpen?D.sheetIn:D.sheetOut,easing:E.sheet});
+      }
+      open = toOpen; if(live){ (toOpen ? f.querySelector('h3') : openB).focus(); }
+    }
+    const api = {
+      down(){ pressDown(openB); }, open(live){ pressUp(openB); slide(true, live); },
+      type(){ bud.value = 'A$30,000'; },
+      apply(live){ const v = bud.value.trim(); const b = f.querySelector('[data-b]'); const before = b.textContent.replace('첫해 ',''); slide(false, live);
+        if(v && v!==before){ b.textContent = '첫해 ' + v; const p = f.querySelector('[data-p]'); p.hidden=false; p.innerHTML = `이전: <s>${before}</s>`; const bar = f.querySelector('.summarybar');
+          bar.getAnimations().forEach(a=>a.cancel()); if(RM){ bar.style.background='#F1EFEA'; } else { bar.style.background=''; bar.animate([{backgroundColor:'#F1EFEA'},{backgroundColor:'#F1EFEA',offset:.25},{backgroundColor:'#FFFFFF'}],{duration:D.mark,easing:'linear'}); } } },
+      close(live){ slide(false, live); }
+    };
+    openB.addEventListener('pointerdown',()=>{ ctx.live(); api.down(); });
+    openB.addEventListener('click',()=>{ ctx.live(); api.open(true); });
+    f.querySelector('[data-apply]').addEventListener('click',()=>{ ctx.live(); api.apply(true); });
+    f.querySelector('[data-close]').addEventListener('click',()=>{ ctx.live(); api.close(true); });
+    bd.addEventListener('click',()=>{ if(open){ ctx.live(); api.close(true); } });
+    sheet.addEventListener('keydown',e=>{ if(e.key==='Escape'){ ctx.live(); api.close(true); } });
+    return api;
+  },
+  script:[[500,a=>a.down()],[640,a=>a.open(false)],[1500,a=>a.type()],[2200,a=>a.apply(false)]]
+});
+
+/* P5 View change forward / back */
+P.push({ id:'p5', title:'P5 · View change and back', kind:'Spatial navigation', end:3400,
+  spec:[['Trigger','"브리즈번 자세히" (forward) / "← 두 도시 비교" (back)'],['Focal / anchor','The incoming view / the summary bar never moves'],['Travel','old view exits 24 px opposite to the direction while the new view enters 24 px along it (crossfade)'],['Duration','240 ms each way (range 200–300 ms)'],['Easing','ease-out'],['Reversal','Back mirrors forward; the comparison returns with the last-viewed city outlined, Gold Coast still visible'],['Interruption','A second press mid-transition cancels and retargets; no stacked views'],['Reduced motion','Crossfade 140 ms, no travel']],
+  render(f, ctx){
+    f.innerHTML = `<div class="summarybar"><span class="s"><b>간호학</b> · 2027년 7월 · 첫해 A$35,000 · 영어 시험 아직</span></div>
+      <div class="views">
+        <section class="view" data-v="a" aria-label="두 도시 비교"><p class="f-title" style="font-size:15px">두 도시 비교</p><div class="cols">
+          <div class="city" data-city="bne"><h4>브리즈번</h4><p>7월 개강 여부 확인 중</p><p>생활비 포함 여부 확인 필요</p><button class="link" type="button" data-fwd>브리즈번 자세히 보기</button></div>
+          <div class="city"><h4>골드코스트</h4><p>7월 개강 여부 확인 중</p><p>생활비 포함 여부 확인 필요</p><button class="link" type="button">골드코스트 자세히 보기</button></div></div></section>
+        <section class="view" data-v="b" aria-label="브리즈번 자세히" hidden><div class="crumb"><button class="small-btn" type="button" data-back>← 두 도시 비교</button><button class="link" type="button" style="margin:0">골드코스트로 바꾸기</button></div>
+          <p class="f-title" style="font-size:15px">브리즈번에서 간호학 시작하기</p>
+          <div class="row"><span class="k">개강</span><span class="v">2027년 7월 개강 여부 확인 중</span></div>
+          <div class="row"><span class="k">영어 시험</span><span class="v">아직 응시 전 · 입학 조건 확인 필요</span></div>
+          <div class="row"><span class="k">학교 선택</span><span class="v">상담사와 함께 정리</span></div></section>
+      </div>`;
+    const A = f.querySelector('[data-v="a"]'), B = f.querySelector('[data-v="b"]');
+    function go(fromEl, toEl, dir, live, focusEl){
+      [A,B].forEach(v=>v.getAnimations().forEach(a=>a.cancel()));
+      toEl.hidden=false; const dx = 24*dir;
+      if(RM){ toEl.animate([{opacity:0},{opacity:1}],{duration:D.quick,easing:'linear'}); fromEl.animate([{opacity:1},{opacity:0}],{duration:D.quick,easing:'linear'}).onfinish=()=>{fromEl.hidden=true;}; }
+      else { toEl.animate([{opacity:0,transform:`translateX(${dx}px)`},{opacity:1,transform:'none'}],{duration:D.reveal,easing:E.out});
+        fromEl.animate([{opacity:1,transform:'none'},{opacity:0,transform:`translateX(${-dx}px)`}],{duration:D.reveal,easing:E.out}).onfinish=()=>{fromEl.hidden=true;}; }
+      if(live && focusEl) focusEl.focus();
+    }
+    const fwd = f.querySelector('[data-fwd]'), back = f.querySelector('[data-back]');
+    const api = { downF(){ pressDown(fwd); }, forward(live){ pressUp(fwd); f.querySelector('[data-city="bne"]').classList.add('was-here'); go(A,B,1,live,back); },
+                  downB(){ pressDown(back); }, back(live){ pressUp(back); go(B,A,-1,live,fwd); } };
+    fwd.addEventListener('click',()=>{ ctx.live(); api.forward(true); }); back.addEventListener('click',()=>{ ctx.live(); api.back(true); });
+    return api;
+  },
+  script:[[500,a=>a.downF()],[640,a=>a.forward(false)],[2000,a=>a.downB()],[2140,a=>a.back(false)]]
+});
+
+/* P6 Save the plan */
+P.push({ id:'p6', title:'P6 · Save the plan', kind:'Feedback', end:3600,
+  spec:[['Trigger','"계획 저장"'],['Focal / anchor','The save control / the plan cover'],['Travel','press scale 0.97; label crossfade; saved line opacity + 4 px'],['Duration','press 120/160 ms; label and line 240 ms'],['Easing','ease-out'],['Interruption','Saving again updates the real timestamp in place (marked); nothing stacks'],['End state','"저장했어요 ✓" + the real save time + print/share choices; no toast, no confetti, no mascot, no logo motion'],['Reduced motion','Instant label swap; line appears with 140 ms opacity']],
+  render(f, ctx){
+    f.innerHTML = `<div class="f-pad"><p class="f-sub">유학 계획</p><div class="cover"><p class="f-title">나의 브리즈번·골드코스트 간호학 계획</p>
+      <p class="meta">간호학 · 2027년 7월 시작 희망 · 첫해 A$35,000 · 영어 시험 아직</p>
+      <p class="meta">확인 필요: 7월 개강 여부 · 생활비 포함 여부</p></div>
+      <div style="display:flex;gap:10px;align-items:center;margin-top:14px"><button class="btn btn-teal" type="button" data-save>계획 저장</button></div>
+      <div class="saved-line" aria-live="polite"></div><div class="share" hidden><button class="small-btn" type="button">인쇄하기</button><button class="small-btn" type="button">공유할 항목 고르기</button></div></div>`;
+    const b = f.querySelector('[data-save]'), line = f.querySelector('.saved-line'), share = f.querySelector('.share'); let saved=false;
+    const api = { down(){ pressDown(b); },
+      save(){ pressUp(b); const t = koTime(new Date());
+        if(!saved){ saved=true; b.className='btn btn-done'; b.textContent='저장했어요 ✓'; if(!RM) b.animate([{opacity:.4},{opacity:1}],{duration:D.reveal,easing:E.out});
+          line.innerHTML = `<span data-t>${t}</span>에 이 기기에 저장했어요. 상담사에게는 아직 보내지 않았어요.`; appear(line,4); share.hidden=false; appear(share,4); }
+        else { const s = line.querySelector('[data-t]'); s.textContent = t; if(RM){ s.style.background='#F1EFEA'; } else s.animate([{backgroundColor:'#F1EFEA'},{backgroundColor:'#F1EFEA',offset:.25},{backgroundColor:'rgba(241,239,234,0)'}],{duration:D.mark,easing:'linear'}); } } };
+    b.addEventListener('pointerdown',()=>{ ctx.live(); api.down(); }); b.addEventListener('click',()=>{ ctx.live(); api.save(); });
+    return api;
+  },
+  script:[[500,a=>a.down()],[660,a=>a.save()],[2300,a=>a.down()],[2460,a=>a.save()]]
+});
+
+// --- runner: Play / Pause / Replay per card, nothing auto-plays ---
+const main = $('#cards');
+const runners = [];
+P.forEach(p => {
+  const card = h(`<section class="card" id="${p.id}" aria-labelledby="${p.id}-t">
+    <div class="card-h"><span class="tag">PROPOSED</span><h2 id="${p.id}-t">${p.title}<small>${p.kind}</small></h2></div>
+    <div class="frame" id="${p.id}-f" data-frame></div>
+    <div class="ctl" role="group" aria-label="${p.title} playback"><button type="button" data-a="play">Play</button><button type="button" data-a="pause" disabled>Pause</button><button type="button" data-a="replay">Replay</button><span class="st" aria-live="polite">Ready · start state</span></div>
+    <dl class="spec">${p.spec.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></section>`);
+  main.appendChild(card);
+  const f = card.querySelector('[data-frame]'), st = card.querySelector('.st');
+  const bPlay = card.querySelector('[data-a="play"]'), bPause = card.querySelector('[data-a="pause"]'), bReplay = card.querySelector('[data-a="replay"]');
+  let state='ready', api=null, elapsed=0, last=0, idx=0, raf=0, held=[];
+  const set = (s, msg) => { state=s; card.dataset.state=s; st.textContent=msg; bPause.disabled = s!=='playing'; bPlay.disabled = s==='playing'; bPlay.textContent = s==='paused' ? 'Resume' : 'Play'; };
+  const anims = () => f.getAnimations({subtree:true});
+  function reset(){ cancelAnimationFrame(raf); anims().forEach(a=>a.cancel()); api = p.render(f, { live: takeover }); elapsed=0; idx=0; held=[]; }
+  function tick(now){ if(state!=='playing') return; elapsed += now-last; last=now;
+    while(idx < p.script.length && elapsed >= p.script[idx][0]){ p.script[idx][1](api); idx++; }
+    if(idx >= p.script.length && elapsed >= p.end){ set('done','Finished · end state held'); return; }
+    raf = requestAnimationFrame(tick); }
+  function play(){ if(state==='paused'){ held.forEach(a=>a.play()); held=[]; } else { reset(); } last=performance.now(); set('playing','Playing'); raf=requestAnimationFrame(tick); }
+  function pause(){ if(state!=='playing') return; cancelAnimationFrame(raf); held = anims().filter(a=>a.playState==='running'); held.forEach(a=>a.pause()); set('paused','Paused mid-motion'); }
+  function replay(){ state='ready'; play(); }
+  function takeover(){ if(state==='playing'||state==='paused'){ cancelAnimationFrame(raf); held.forEach(a=>a.play()); held=[]; set('manual','Manual · your input took over'); } else if(state!=='manual'){ set('manual','Manual'); } }
+  bPlay.addEventListener('click', play); bPause.addEventListener('click', pause); bReplay.addEventListener('click', replay);
+  reset();
+  runners.push({ reset, get state(){ return state; } });
+});
+
+// --- global reduced-motion toggle ---
+const rmB = $('#rm'), rmS = $('#rm-state');
+function syncRM(){ rmB.setAttribute('aria-pressed', RM?'true':'false'); rmS.textContent = RM?'on':'off'; document.body.classList.toggle('rm', RM); }
+rmB.addEventListener('click', ()=>{ RM = !RM; syncRM(); });
+syncRM();
+window.__eyDemo = { P, runners, setRM(v){ RM=!!v; syncRM(); } };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,722 @@
+{
+  "kbHome": {
+    "field": [
+      54,
+      381,
+      249,
+      66
+    ],
+    "send": [
+      311,
+      394,
+      62,
+      40
+    ],
+    "inView": true,
+    "topIsField": true,
+    "kbClass": false,
+    "vh": 500
+  },
+  "mobileTurns": [
+    "city",
+    "english",
+    null
+  ],
+  "focusAfterSendMobile": {
+    "tag": "textarea",
+    "id": "ask-field",
+    "cls": "",
+    "role": "",
+    "name": "",
+    "rect": [
+      54,
+      725,
+      249,
+      66
+    ],
+    "inView": true,
+    "outline": "",
+    "focusVisible": true,
+    "boxFocusWithin": {
+      "border": "rgb(11, 115, 118)",
+      "shadow": "rgba(19, 138, 141, 0.12) 0px 0px 0px 3px, rgba(18, 21, 23, 0.2) 0px 8px 24px -12"
+    }
+  },
+  "kbPlan": {
+    "field": [
+      54,
+      381,
+      249,
+      66
+    ],
+    "fieldInView": true,
+    "topAtField": "TEXTAREA#ask-field.",
+    "reply": [
+      58,
+      302
+    ],
+    "headerBottom": -45,
+    "goalBottom": 45,
+    "goalPos": "sticky",
+    "rail": [
+      109,
+      355,
+      246
+    ],
+    "railDisplay": "block",
+    "vh": 500,
+    "visibleContentBand": [
+      45,
+      381
+    ]
+  },
+  "axeMobilePlan": {
+    "version": "4.14.1",
+    "violations": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "help": "All page content should be contained by landmarks",
+        "tags": [],
+        "count": 1,
+        "targets": [
+          "#goal-label"
+        ],
+        "sample": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 49,
+        "targets": [
+          "select[name=\"city\"]",
+          "select[name=\"field\"]",
+          "select[name=\"start\"]",
+          "select[name=\"english\"]"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+      }
+    ]
+  },
+  "geo": {
+    "rail": [
+      344,
+      109,
+      40,
+      590
+    ],
+    "thumb": [
+      344,
+      430,
+      40,
+      40
+    ],
+    "bandTop": 449,
+    "bandH": 1990,
+    "docH": 2987,
+    "tickSizes": [
+      [
+        56,
+        65
+      ],
+      [
+        56,
+        65
+      ],
+      [
+        56,
+        46
+      ]
+    ],
+    "railTouch": "none",
+    "rulerTouch": "auto"
+  },
+  "mobile": {
+    "start": {
+      "fi": 0,
+      "x": 0,
+      "y": 249,
+      "vv": 1,
+      "inner": []
+    },
+    "verticalOnList": {
+      "fi": 0,
+      "x": 0,
+      "y": 584,
+      "vv": 1,
+      "inner": []
+    },
+    "horizontalOnList": {
+      "fi": 0,
+      "x": 0,
+      "y": 584,
+      "vv": 1,
+      "inner": []
+    },
+    "railGeo": {
+      "th": {
+        "x": 364,
+        "y": 129
+      },
+      "rl": {
+        "x": 364,
+        "top": 109,
+        "bottom": 699
+      }
+    },
+    "beforeRail": {
+      "fi": 0,
+      "x": 0,
+      "y": 584,
+      "vv": 1,
+      "inner": []
+    },
+    "railDrag": {
+      "fi": 4,
+      "x": 0,
+      "y": 954,
+      "vv": 1,
+      "inner": []
+    },
+    "railSwipeUpAsScroll": {
+      "before": {
+        "fi": 4,
+        "x": 0,
+        "y": 954,
+        "vv": 1,
+        "inner": []
+      },
+      "after": {
+        "fi": 0,
+        "x": 0,
+        "y": 408,
+        "vv": 1,
+        "inner": []
+      }
+    },
+    "railReverse": {
+      "before": {
+        "fi": 0,
+        "x": 0,
+        "y": 408,
+        "vv": 1,
+        "inner": []
+      },
+      "samples": [
+        {
+          "fy": 147,
+          "fi": 0,
+          "thumbY": 129
+        },
+        {
+          "fy": 165,
+          "fi": 1,
+          "thumbY": 175
+        },
+        {
+          "fy": 183,
+          "fi": 1,
+          "thumbY": 175
+        },
+        {
+          "fy": 201,
+          "fi": 2,
+          "thumbY": 221
+        },
+        {
+          "fy": 219,
+          "fi": 2,
+          "thumbY": 221
+        },
+        {
+          "fy": 237,
+          "fi": 2,
+          "thumbY": 221
+        },
+        {
+          "fy": 255,
+          "fi": 3,
+          "thumbY": 267
+        },
+        {
+          "fy": 273,
+          "fi": 3,
+          "thumbY": 267
+        },
+        {
+          "fy": 291,
+          "fi": 4,
+          "thumbY": 312
+        },
+        {
+          "fy": 309,
+          "fi": 4,
+          "thumbY": 312
+        },
+        {
+          "fy": 291,
+          "fi": 4,
+          "thumbY": 312
+        },
+        {
+          "fy": 273,
+          "fi": 3,
+          "thumbY": 267
+        },
+        {
+          "fy": 255,
+          "fi": 3,
+          "thumbY": 267
+        },
+        {
+          "fy": 237,
+          "fi": 2,
+          "thumbY": 221
+        },
+        {
+          "fy": 219,
+          "fi": 2,
+          "thumbY": 221
+        },
+        {
+          "fy": 201,
+          "fi": 2,
+          "thumbY": 221
+        },
+        {
+          "fy": 183,
+          "fi": 1,
+          "thumbY": 175
+        },
+        {
+          "fy": 165,
+          "fi": 1,
+          "thumbY": 175
+        },
+        {
+          "fy": 147,
+          "fi": 0,
+          "thumbY": 129
+        },
+        {
+          "fy": 129,
+          "fi": 0,
+          "thumbY": 129
+        }
+      ],
+      "after": {
+        "fi": 0,
+        "x": 0,
+        "y": 408,
+        "vv": 1,
+        "inner": []
+      }
+    },
+    "doubleTapList": {
+      "fi": 0,
+      "x": 0,
+      "y": 408,
+      "vv": 1,
+      "inner": []
+    },
+    "doubleTapRail": {
+      "fi": 0,
+      "x": 0,
+      "y": 408,
+      "vv": 1,
+      "inner": []
+    },
+    "pinchList": {
+      "fi": 0,
+      "x": 0,
+      "y": 408,
+      "vv": 2.94,
+      "inner": []
+    },
+    "tickTarget": {
+      "x": 44,
+      "y": 1796.265625,
+      "inView": false
+    },
+    "tapTick": {
+      "before": {
+        "fi": 0,
+        "x": 0,
+        "y": 249,
+        "vv": 2.94,
+        "inner": []
+      },
+      "after": {
+        "fi": 0,
+        "x": 0,
+        "y": 249,
+        "vv": 2.94,
+        "inner": []
+      }
+    },
+    "railKeyDown": {
+      "fi": 1,
+      "x": 0,
+      "y": 694,
+      "vv": 2.94,
+      "inner": []
+    },
+    "backMobile": {
+      "url": "about:blank"
+    }
+  },
+  "tablet": {
+    "geo": {
+      "x": 604.9718627929688,
+      "y": 841.8125,
+      "wrapTop": 516.0625,
+      "wrapBottom": 841.8125,
+      "vh": 768,
+      "docH": 1073
+    },
+    "before": {
+      "fi": 7,
+      "x": 0,
+      "y": 242,
+      "vv": 1,
+      "inner": [
+        {
+          "el": "section#today",
+          "left": 0,
+          "top": 157
+        }
+      ]
+    },
+    "dragScrubRight": {
+      "fi": 10,
+      "x": 0,
+      "y": 242,
+      "vv": 1,
+      "inner": [
+        {
+          "el": "section#today",
+          "left": 0,
+          "top": 157
+        }
+      ]
+    },
+    "reverse": {
+      "before": {
+        "fi": 10,
+        "x": 0,
+        "y": 242,
+        "vv": 1,
+        "inner": [
+          {
+            "el": "section#today",
+            "left": 0,
+            "top": 157
+          }
+        ]
+      },
+      "after": {
+        "fi": 11,
+        "x": 0,
+        "y": 242,
+        "vv": 1,
+        "inner": [
+          {
+            "el": "section#today",
+            "left": 0,
+            "top": 157
+          }
+        ]
+      }
+    },
+    "dragOnBand": {
+      "before": {
+        "fi": 11,
+        "x": 0,
+        "y": 242,
+        "vv": 1,
+        "inner": [
+          {
+            "el": "section#today",
+            "left": 0,
+            "top": 157
+          }
+        ]
+      },
+      "after": {
+        "fi": 8,
+        "x": 0,
+        "y": 242,
+        "vv": 1,
+        "inner": [
+          {
+            "el": "section#today",
+            "left": 0,
+            "top": 157
+          }
+        ]
+      }
+    },
+    "verticalOnBand": {
+      "before": {
+        "fi": 8,
+        "x": 0,
+        "y": 242,
+        "vv": 1,
+        "inner": [
+          {
+            "el": "section#today",
+            "left": 0,
+            "top": 157
+          }
+        ]
+      },
+      "after": {
+        "fi": 8,
+        "x": 0,
+        "y": 305,
+        "vv": 1,
+        "inner": [
+          {
+            "el": "section#today",
+            "left": 0,
+            "top": 157
+          }
+        ]
+      }
+    }
+  },
+  "desktopDrag": {
+    "startFi": 3,
+    "reverseSamples": [
+      {
+        "pointer": 468,
+        "head": 468,
+        "delta": 0,
+        "fi": 3
+      },
+      {
+        "pointer": 498,
+        "head": 498,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 528,
+        "head": 528,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 558,
+        "head": 558,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 588,
+        "head": 588,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 618,
+        "head": 618,
+        "delta": 0,
+        "fi": 5
+      },
+      {
+        "pointer": 648,
+        "head": 648,
+        "delta": 0,
+        "fi": 5
+      },
+      {
+        "pointer": 678,
+        "head": 678,
+        "delta": 0,
+        "fi": 5
+      },
+      {
+        "pointer": 708,
+        "head": 708,
+        "delta": 0,
+        "fi": 6
+      },
+      {
+        "pointer": 738,
+        "head": 738,
+        "delta": 0,
+        "fi": 6
+      },
+      {
+        "pointer": 768,
+        "head": 768,
+        "delta": 0,
+        "fi": 6
+      },
+      {
+        "pointer": 798,
+        "head": 798,
+        "delta": 0,
+        "fi": 7
+      },
+      {
+        "pointer": 768,
+        "head": 768,
+        "delta": 0,
+        "fi": 6
+      },
+      {
+        "pointer": 738,
+        "head": 738,
+        "delta": 0,
+        "fi": 6
+      },
+      {
+        "pointer": 708,
+        "head": 708,
+        "delta": 0,
+        "fi": 6
+      },
+      {
+        "pointer": 678,
+        "head": 678,
+        "delta": 0,
+        "fi": 5
+      },
+      {
+        "pointer": 648,
+        "head": 648,
+        "delta": 0,
+        "fi": 5
+      },
+      {
+        "pointer": 618,
+        "head": 618,
+        "delta": 0,
+        "fi": 5
+      },
+      {
+        "pointer": 588,
+        "head": 588,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 558,
+        "head": 558,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 528,
+        "head": 528,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 498,
+        "head": 498,
+        "delta": 0,
+        "fi": 4
+      },
+      {
+        "pointer": 468,
+        "head": 468,
+        "delta": 0,
+        "fi": 3
+      },
+      {
+        "pointer": 438,
+        "head": 438,
+        "delta": 0,
+        "fi": 3
+      }
+    ],
+    "afterReverseFi": 3,
+    "flick": {
+      "from": 3,
+      "pointerMonthsTravel": "about 1.5 month widths (150 px, ~101 px/month)",
+      "to": 5
+    },
+    "slow": {
+      "from": 5,
+      "to": 6
+    }
+  },
+  "reducedDesktop": {
+    "immediateAfterSend": {
+      "now": "7",
+      "text": "2027년 7월, 오늘부터 7개월 뒤: 시작 희망 달, 오리엔테이션·개강, 장면 1개",
+      "max": "12",
+      "transform": "translate3d(784.6px, 0px, 0px)",
+      "railNow": "7",
+      "stageNum": "07",
+      "stageHead": "오리엔테이션·개강",
+      "hash": "#/plan?m=2027-07",
+      "fi": 7
+    },
+    "probe": {
+      "runningAnimations": 0,
+      "infinite": 0,
+      "list": [],
+      "styleMutations": 0,
+      "mutatedTargets": [],
+      "canvases": 0,
+      "smoothScroll": "auto"
+    },
+    "gsap": true,
+    "dragMid": 720,
+    "pointerMid": 685,
+    "afterDrag": {
+      "now": "6",
+      "text": "2027년 6월, 오늘부터 6개월 뒤: 출국 준비, 장면 1개",
+      "max": "12",
+      "transform": "translate3d(680px, 0px, 0px)",
+      "railNow": "6",
+      "stageNum": "06",
+      "stageHead": "출국 준비",
+      "hash": "#/plan?m=2027-06",
+      "fi": 6
+    },
+    "probeAfterDrag": {
+      "runningAnimations": 0,
+      "infinite": 0,
+      "list": [],
+      "styleMutations": 0,
+      "mutatedTargets": [],
+      "canvases": 0,
+      "smoothScroll": "auto"
+    }
+  },
+  "reducedMobile": {
+    "immediateAfterSend": {
+      "now": "0",
+      "text": "2026년 12월 오늘: 과정·학교 비교, 할 일 2개, 확인 필요 4개",
+      "max": "12",
+      "transform": "translate3d(28px, 0px, 0px)",
+      "railNow": "0",
+      "stageNum": "12",
+      "stageHead": "오늘 한꺼번에 할 일",
+      "hash": "#/plan?m=2027-07",
+      "fi": 0
+    },
+    "probe": {
+      "runningAnimations": 0,
+      "infinite": 0,
+      "list": [],
+      "styleMutations": 0,
+      "mutatedTargets": [],
+      "canvases": 0,
+      "smoothScroll": "auto"
+    },
+    "gsap": true
+  }
+}

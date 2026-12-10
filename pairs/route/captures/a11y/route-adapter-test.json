@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09T23:31:13.950Z",
+  "unthrottled": true,
+  "desktop": {
+    "ok": true,
+    "ask": "desktop: AI reply + route slip rendered; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, english=정하기, applicant=정하기; city asked as quick reply",
+    "interact": "city chip edited; 09:31 직접 수정 · 도시 없음 → 골드코스트 경로표를 다시 계산했어요"
+  },
+  "mobile": {
+    "ok": true,
+    "ask": "mobile chat view: AI reply rendered, sumbar filled; active route B 영어 먼저; chips city=정하기, field=간호, start=2027.07, english=정하기, applicant=정하기; city asked as quick reply",
+    "interact": "city chip edited; 09:31직접 수정 · 도시 없음 → 골드코스트경로표를 다시 계산했어요"
+  }
+}

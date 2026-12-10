@@ -1,0 +1,22 @@
+{
+  "before": {
+    "fi": 2,
+    "y": 861
+  },
+  "afterTap": {
+    "tick": {
+      "x": 44,
+      "y": 422.203125,
+      "w": 56,
+      "h": 46
+    },
+    "fi": 5,
+    "y": 1018,
+    "railNow": "5"
+  },
+  "listMode": "list",
+  "backFromList": {
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-05",
+    "mode": "plan"
+  }
+}

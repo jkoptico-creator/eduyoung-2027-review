@@ -1,0 +1,101 @@
+[
+  {
+    "file": "ref-sofi-d-open-02s.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T22:59:54.190Z",
+    "viewport": "1440x900",
+    "action": "opening, no input, ~2 s after navigation start",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-open-04s.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T22:59:56.126Z",
+    "viewport": "1440x900",
+    "action": "opening, no input, ~4 s after navigation start",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-open-06s.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T22:59:58.085Z",
+    "viewport": "1440x900",
+    "action": "opening, no input, ~6 s after navigation start",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-open-09s.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:00:01.081Z",
+    "viewport": "1440x900",
+    "action": "opening, no input, ~9 s after navigation start",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-open-12s.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:00:04.239Z",
+    "viewport": "1440x900",
+    "action": "opening, no input, ~12 s after navigation start",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-first-viewport.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:00:08.506Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport after the opening sequence, no input (~16 s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-scroll-mid.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:00:10.664Z",
+    "viewport": "1440x900",
+    "action": "mid-transition: ~0.4 s after a 900 px wheel gesture (9 x 100 px, 50 ms apart)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-one-scroll.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:00:13.986Z",
+    "viewport": "1440x900",
+    "action": "settled state ~3 s after one 900 px wheel gesture",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-m-first-viewport.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:09:05.359Z",
+    "viewport": "390x844",
+    "action": "mobile first viewport ~16 s, no input. Chromium device emulation (390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-reduced-motion-03s.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:17:51.898Z",
+    "viewport": "1440x900",
+    "action": "prefers-reduced-motion: reduce, ~3 s after navigation, no input",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  },
+  {
+    "file": "ref-sofi-d-reduced-motion-16s.png",
+    "url": "https://www.sofihealth.com/",
+    "date": "2026-12-09T23:18:05.180Z",
+    "viewport": "1440x900",
+    "action": "prefers-reduced-motion: reduce, ~16 s after navigation, no input",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": "LIVE · headed Chromium (Playwright) on local GPU"
+  }
+]

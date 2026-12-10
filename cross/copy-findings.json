@@ -1,0 +1,3251 @@
+[
+  {
+    "slug": "ahead",
+    "quote": "EduYoung · 오늘부터 첫 학기까지, 달마다 보는 호주 유학 (데모)",
+    "location": "<title> · sites/ahead/index.html:7",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "오늘부터 첫 학기까지, 달마다 보는 호주 유학 계획 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "ahead",
+    "quote": "…할 일과 확인할 점을 달마다 정리해 주는 EduYoung 데모예요. 상담사와 바로 이야기할 수도 있어요.",
+    "location": "meta description · sites/ahead/index.html:8",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "공부하고 싶은 것을 평소 말투로 적으면 출국 준비부터 호주 첫 학기 끝까지 할 일과 확인할 점을 달마다 정리해 드려요. 상담사와 바로 이야기할 수도 있어요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "(og:* 태그 없음)",
+    "location": "<head> · sites/ahead/index.html:3-33",
+    "type": "meta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "og:title \"오늘부터 첫 학기까지, 달마다 보는 호주 유학 계획 | 에듀영 EduYoung\" · og:description = 위 meta description과 같은 문장"
+  },
+  {
+    "slug": "ahead",
+    "quote": "(<noscript> 없음 · 스크립트가 꺼지면 빈 달 13개만 보임)",
+    "location": "sites/ahead/index.html (body)",
+    "type": "meta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "<noscript>유미와 상담하려면 브라우저에서 자바스크립트를 켜 주세요. 상담사와 바로 이야기하기: 에듀영 브리즈번 본사 (+61) 07 3012 7200</noscript>"
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모",
+    "location": "header pill .demo-tag · sites/ahead/index.html:41 (desktop 1440 + mobile 390; hidden only ≤380px, css/ahead.css:689)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(사이트 안에서는 삭제 · \"이 사이트는 콘셉트 데모예요\"는 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "목표를 알려 주면 오늘부터 첫 학기 끝까지 달마다 할 일과 그 달의 장면을 정리해요. 지금은 앞으로 지나갈 계절만 표시돼 있어요.",
+    "location": "home stage (first viewport, right half) · sites/ahead/js/ahead.js:787",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "공부하고 싶은 것을 알려 주시면 오늘부터 첫 학기 끝까지 달마다 할 일을 정리해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "달을 끌거나 ← → 키로 옮겨 보세요.",
+    "location": "#band-hint under 13 empty months (home first viewport; also on plan) · sites/ahead/index.html:110",
+    "type": "prototype-instruction",
+    "severity": "major",
+    "action": "delete",
+    "replacement": "(삭제 · 계획 화면에서는 \"목록으로 보기\" 링크만 남기고, 키보드 안내는 슬라이더 aria에 둠)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "아직 비어 있는 달이에요. 오늘 칸에 하고 싶은 공부를 적으면 이 달에 할 일을 정리해 드려요.",
+    "location": "stage, any future month before input · sites/ahead/js/ahead.js:788",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "하고 싶은 공부를 알려 주시면 이 달에 할 일을 정리해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "2027년 1월: 비어 있는 달 (×13, sr-only) · h1 \"내 여정표\" (sr-only, before any plan exists)",
+    "location": ".mo-tick .sr-only · sites/ahead/js/ahead.js:555; #plan-h1 · sites/ahead/index.html:56",
+    "type": "a11y-label",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "홈: h1 \"에듀영 유학 상담\", 달 이름만 읽기(\"2027년 1월\") · 계획 화면: h1 \"나의 브리즈번 간호 유학 계획\", 빈 달은 \"할 일 없음\""
+  },
+  {
+    "slug": "ahead",
+    "quote": "상담과 학교 지원은 무료예요. EduYoung은 1998년 브리즈번에서 시작했어요.",
+    "location": ".human-line · sites/ahead/index.html:84 (repeated in footer :128-129)",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담과 학교 지원은 무료예요. (연혁 문장은 푸터에만 · 한국어 문장 안의 상호는 \"에듀영\")"
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모 · 실제 AI가 아닌 예시 응답이에요. 입력한 내용은 이 브라우저에만 저장돼요.",
+    "location": "#demo-line under composer · sites/ahead/index.html:78; also read on every focus via #ask-field aria-describedby (:74)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요. 상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "질문 (visible label) · 예: 멜버른에서 회계 공부, 3월 시작…",
+    "location": "label#ask-label + placeholder · sites/ahead/index.html:71,74 (placeholder repeats starter chip and error example)",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "aria-label \"유미에게 보낼 질문\" · placeholder \"유미에게 물어보세요. 도시·전공·시작 시기·예산을 함께 적으면 더 정확해요.\""
+  },
+  {
+    "slug": "ahead",
+    "quote": "보내기",
+    "location": "#ask-send · sites/ahead/index.html:75 (same verb as \"상담사에게 보낼 내용\", \"데모로 보내기\")",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "물어보기"
+  },
+  {
+    "slug": "ahead",
+    "quote": "이렇게 시작해도 돼요",
+    "location": ".starters-h · sites/ahead/index.html:82",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이렇게 물어보셔도 돼요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "비용은 학교·과정·도시마다 차이가 커요. 여정표에는 비교용 샘플 수치만 보여 드리고, 실제 학비는 학교 확인 후 상담사가 알려 드려요.",
+    "location": "shared/ey-engine.js:341 (rendered in #reply .r-note[data-type=info], nursing turn 1)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비와 생활비는 학교·과정·도시마다 차이가 커요. 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요. 35,000호주달러에 생활비도 포함된 금액인가요?"
+  },
+  {
+    "slug": "ahead",
+    "quote": "골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 여정표를 만들까요? 나중에 바꿔서 비교할 수 있어요.",
+    "location": "shared/ey-engine.js:303 (rendered in #reply .r-q, nursing turn 1); goal line then shows \"도시 미정\"",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "브리즈번과 골드코스트를 둘 다 계획에 두고 비교해 드릴게요. 두 도시의 생활비 차이는 담당 상담사가 학교 기준으로 확인해 드려요. 먼저 펼쳐 볼 도시를 골라 주세요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "현재 영어 점수가 있어요? 없으면 체감 수준만 알려 주셔도 돼요.",
+    "location": "shared/ey-engine.js:259 (asked in nursing turn 2 although the student wrote \"영어 시험은 아직 안 봤어요\"; parse miss at shared/ey-engine.js:153)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "(질문 삭제) 이해한 내용에 \"영어 점수 없음 · 시험 일정부터 정해요\" 표시"
+  },
+  {
+    "slug": "ahead",
+    "quote": "버튼을 누르거나 아래 칸에 직접 적어도 돼요.",
+    "location": ".r-hint under every question · sites/ahead/js/ahead.js:454",
+    "type": "prototype-instruction",
+    "severity": "minor",
+    "action": "delete",
+    "replacement": "(삭제)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "달을 옮기면 그 달에 할 일과 확인할 점이 나와요.",
+    "location": ".r-lead after plan and after every edit · sites/ahead/js/ahead.js:456",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "처음 한 번만: \"나의 브리즈번 간호 유학 계획을 만들었어요.\" · 수정 뒤에는 삭제"
+  },
+  {
+    "slug": "ahead",
+    "quote": "상담사에게 보낼 내용 고르기 · 보낼 내용 고르기 (header: 상담사와 바로 이야기하기 — all go to #/share)",
+    "location": ".r-actions · sites/ahead/js/ahead.js:458-459; header sites/ahead/index.html:45 (shown even while Yumi is still asking the city question)",
+    "type": "repetitive-cta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사와 바로 이야기하기"
+  },
+  {
+    "slug": "ahead",
+    "quote": "비자 가능 여부나 조건은 이 데모가 판단하지 않아요. 질문을 기록해 두고, 상담을 요청하면 이민 담당 상담사가 직접 확인해요.",
+    "location": "shared/ey-engine.js:339 (rendered in #reply when 비자/이민 is mentioned; source-verified, not triggered in today's typed journeys)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비자 가능 여부와 조건은 유미가 판단하지 않아요. 질문을 남겨 두면 이민 담당 상담사가 직접 확인해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "보통 8개월쯤 전부터 하는 준비라서 오늘 칸에 모아 뒀어요. 타임라인 앞쪽의 접힌 5개월이 그 기간이에요.",
+    "location": "#reply .r-where (Melbourne spot-check turn 1) · sites/ahead/js/ahead.js:422",
+    "type": "engine-description",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "원래 더 일찍 시작하는 준비라서 지금 할 일로 모아 뒀어요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "빠듯해요. 2027년 3월까지 약 3개월 남아 일정이 빠듯해요. 지원·서류·비자 준비 기간을 고려해 다음 입학 시기도 함께 비교할게요.",
+    "location": "#reply warn note (spot-check turn 1) · sites/ahead/js/ahead.js:441 + shared/ey-engine.js:349",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "2027년 3월까지 약 3개월이라 지원·서류·비자 준비가 빠듯해요. 2027년 3월 개강 여부 확인 중이고, 2027년 7월 입학도 함께 비교해 드릴게요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "대학 졸업자 · 회계 · 멜버른 · 2027년 3월 시작 · 회계 전공",
+    "location": "\"이렇게 이해했어요\" chips (spot-check turn 1) · shared/ey-engine.js:328-334",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "회계학과 졸업 · 멜버른 · 2027년 3월 시작 희망"
+  },
+  {
+    "slug": "ahead",
+    "quote": "도시를 골드코스트로 바꿨어요.",
+    "location": "#reply after goal-line edit · sites/ahead/js/ahead.js:285 (nothing else in the plan or budget view changes)",
+    "type": "unrelated-reply",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "도시를 골드코스트로 바꿨어요. 준비 일정은 같고, 생활비 차이는 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모 응답:",
+    "location": "log dialog sr-only speaker label · sites/ahead/js/ahead.js:1072",
+    "type": "a11y-label",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "유미:"
+  },
+  {
+    "slug": "ahead",
+    "quote": "비용은 샘플",
+    "location": "\"대화에서 남긴 표시\" on ruler 오늘 column, stage, list and PDF · sites/ahead/js/ahead.js:341",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비 확인 필요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "학비와 생활비: 여정표의 금액은 비교용 샘플이에요.",
+    "location": "확인 필요 (stage 오늘, list, PDF) · shared/ey-engine.js:628",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비와 생활비: 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "샘플 기간 · 학교 확인 필요",
+    "location": "timeline legend #band-controls · sites/ahead/js/ahead.js:508",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "과정 기간은 학교 확인 필요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "끝났을 수 있는 시기(샘플 기간)",
+    "location": "stage \"길별로 보면\" (course view, later months) · sites/ahead/js/ahead.js:108",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "과정이 끝났을 수 있는 시기 · 학교 확인 필요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "시작 희망 · 오리엔테이션·개강 (2027년 7월) — while \"2027년 7월 입학 가능 여부와 지원 마감\" sits in February",
+    "location": "ruler/stage start month · sites/ahead/js/ahead.js:603 + shared/ey-engine.js:552,630",
+    "type": "false-state",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "시작 달에 \"2027년 7월 개강 여부 확인 중\"을 함께 표시"
+  },
+  {
+    "slug": "ahead",
+    "quote": "몰린 할 일 · 오늘 한꺼번에 할 일 · 원래 더 일찍 시작하는 준비 1개 · 접힌 1개월 · (sr) 보통 지난 1개월 동안 하는 준비가 오늘로 몰려요.",
+    "location": "ruler/stage 오늘 · sites/ahead/js/ahead.js:568,602,616,796,804",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "서둘러야 할 준비 1개 · (sr) 원래 지난달에 시작하는 준비예요. 지금 할 일로 옮겨 두었어요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "대화에서 남긴 표시 · 바꾼 내용: 브리즈번",
+    "location": "stage/list section + edit log on the plan and on paper · sites/ahead/js/ahead.js:292,811",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "섹션 이름 \"대화에서 나온 확인 사항\" · \"바꾼 내용: …\"은 계획·인쇄물에서 삭제"
+  },
+  {
+    "slug": "ahead",
+    "quote": "두 달째",
+    "location": "scene on the 3rd month (Sep for a July start) · sites/ahead/js/ahead.js:129",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "석 달째"
+  },
+  {
+    "slug": "ahead",
+    "quote": "분위기를 상상하기 위한 묘사예요. 실제 경험은 사람마다 달라요.",
+    "location": "under every scene month + list footer · shared/ey-engine.js:693",
+    "type": "design-intent",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "도시 생활을 그려 본 장면이에요. 실제 생활은 사람마다 달라요. (계획 끝에 한 번만)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "학교별 마감과 처리 기간 학교 확인 필요",
+    "location": "task note, Feb · shared/ey-engine.js:548",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "학교별 마감과 처리 기간은 학교 확인 필요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "비회계 전공자를 위한 과정이 많은 편",
+    "location": "first \"좋은 점\" for 회계 석사 shown to an accounting graduate (spot-check list) · shared/ey-engine.js:428",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "회계 전공이면 학점 인정 가능성(학교 확인 필요)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "전체 기간과 비용이 늘어남 · 가장 짧은 경로 (개조식) next to 해요체 in the same card",
+    "location": "option cards pros/cons · shared/ey-engine.js:392-403",
+    "type": "register-mix",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "전체 기간과 비용이 늘어나요 · 가장 짧은 길이에요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "내 여정표 · 여정표 · 타임라인으로 보기 · 목록으로 보기 · 3개 선택지 / 길 3개",
+    "location": "sites/ahead/js/ahead.js:252,891,959; shared/ey-engine.js:711 (same plan, four names; options are \"길\" on screen, \"선택지\" at handover)",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "나의 브리즈번 간호 유학 계획 · 달별로 보기 / 목록으로 보기 · 길 3개"
+  },
+  {
+    "slug": "ahead",
+    "quote": "보고 있는 달 자세히 · 내 1년 · 보고 있는 달",
+    "location": "aria-labels #stage-body, #surface, #scrub/#rail-thumb · sites/ahead/index.html:58,93,106,116",
+    "type": "a11y-label",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "선택한 달의 할 일 · 나의 유학 1년 · 달 선택"
+  },
+  {
+    "slug": "ahead",
+    "quote": "브리즈번에서 간호 공부 · 2027년 7월 시작 희망",
+    "location": "list h1 + print title · sites/ahead/js/ahead.js:889",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "나의 브리즈번 간호 유학 계획 (부제: 2027년 7월 시작 희망 · 2027년 7월 개강 여부 확인 중)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "영어 점수 없음 · 2026년 12월 기준 · 데모",
+    "location": "list subtitle .l-sub (also PDF p.1) · sites/ahead/js/ahead.js:890",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요 · 2026년 12월 10일 작성"
+  },
+  {
+    "slug": "ahead",
+    "quote": "… · 끝 2030년 7월~2030년 12월경 (샘플)",
+    "location": "option card 기간 line (list, PDF) · sites/ahead/js/ahead.js:910",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "… · 끝 2030년 7월~2030년 12월경 (학교 확인 필요)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "샘플 비용: 영어 과정 주당 A$4xx~5xx + 학사 연간 A$3x,xxx~4x,xxx (샘플 수치 · 실제 학비 아님)",
+    "location": "option cards (list, PDF) · sites/ahead/js/ahead.js:911; ranges team-made at shared/ey-engine.js:377,394,404,414,431,441,466",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비: 학비 확인 필요 (팀이 만든 범위이므로 숫자 없이)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "샘플 비용 (comparison column) · 학사 연간 A$3x,xxx~4x,xxx (샘플 수치 · 실제 학비 아님)",
+    "location": "한눈에 비교 table (list, PDF) · shared/ey-engine.js:608,622",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "열 이름 \"학비\" · 칸 \"학비 확인 필요\" · 표 아래 \"2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요.\""
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모 여정표예요. 금액은 샘플 수치이고, 입학·비자 요건은 학교와 상담사가 확인해요.",
+    "location": "list closing note .l-disc (also PDF p.5) · shared/ey-engine.js:660 via sites/ahead/js/ahead.js:921",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "상담사에게 보낼 내용 고르기 (fieldsets: 나에 대해 · 여정표 · 질문과 대화)",
+    "location": "#share-h · sites/ahead/js/ahead.js:962,970",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "제목 \"상담사에게 보내기 전에 확인해 주세요\" · 묶음 제목 \"함께 보낼 내용 고르기\""
+  },
+  {
+    "slug": "ahead",
+    "quote": "체크한 항목만 상담사에게 보내요. 아래 타임라인에서 보내는 달을 함께 확인할 수 있어요.",
+    "location": ".sec-lead · sites/ahead/js/ahead.js:963",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "체크한 항목만 상담사에게 보내요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모 입력이에요. 저장하거나 전송하지 않아요.",
+    "location": "name/contact field hint #c-hint · sites/ahead/js/ahead.js:981",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요.",
+    "location": ".notice before AND after send · shared/ey-engine.js:726 via sites/ahead/js/ahead.js:956,983",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(사이트 안에서는 삭제 · \"입력 내용은 전송되지 않아요\"는 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모로 보내기",
+    "location": "primary button [data-act=send] · sites/ahead/js/ahead.js:984",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "이 내용으로 상담 요청하기"
+  },
+  {
+    "slug": "ahead",
+    "quote": "여기까지가 데모예요",
+    "location": "post-send heading · sites/ahead/js/ahead.js:955",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(흐름을 보내기 전 확인 화면에서 끝냄 · 실제 전송 뒤에만 \"상담 요청을 보냈어요. 담당 상담사가 이 계획을 보고 연락드려요.\")"
+  },
+  {
+    "slug": "ahead",
+    "quote": "실제 서비스였다면 보냈을 내용 · 연락 방법 카카오톡",
+    "location": "post-send .sub-h · sites/ahead/js/ahead.js:957",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 · 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모라서 실제로 전송되지 않았어요.",
+    "location": "#announce aria-live after send · sites/ahead/js/ahead.js:1003",
+    "type": "a11y-label",
+    "severity": "major",
+    "action": "delete",
+    "replacement": "(삭제)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "보낸 다음에는 (shown again after the \"not sent\" heading)",
+    "location": "post-send .sub-h · sites/ahead/js/ahead.js:958 (pre-send :982)",
+    "type": "false-state",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담 요청을 보내면"
+  },
+  {
+    "slug": "ahead",
+    "quote": "등록 후 포털 미리 보기",
+    "location": "post-send primary button · sites/ahead/js/ahead.js:959",
+    "type": "prototype-instruction",
+    "severity": "major",
+    "action": "relocate",
+    "replacement": "(삭제 · 포털 미리 보기는 리뷰어 층/비교 인덱스로 이동)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "화상",
+    "location": "contact channel radio · sites/ahead/js/ahead.js:977",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "화상 상담"
+  },
+  {
+    "slug": "ahead",
+    "quote": "학생 포털 미리 보기 · 데모",
+    "location": ".portal-tag · sites/ahead/js/ahead.js:1019",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 · 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "… 상담에 쓴 여정표 그대로예요. 오늘 할 일은 타임라인 맨 앞 오늘 칸에 있어요.",
+    "location": ".sec-lead · sites/ahead/js/ahead.js:1020 (no consultation has taken place)",
+    "type": "false-state",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "공유한 계획이 그대로 이어져요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "여권 사본 · 완료 / 최종 학교 성적·졸업 서류(영문) · 상담사가 검토 중이에요 · 검토 중",
+    "location": "document list · shared/ey-engine.js:744-745 (nothing was uploaded)",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "여권 사본 · 업로드 필요 / 최종 학교 성적·졸업 서류(영문) · 업로드 필요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "올렸어요(데모) · 업로드 표시됨 · 상담사 검토 대기 (데모) · (live) 업로드했다고 표시했어요. 데모라 파일은 올라가지 않아요.",
+    "location": "doc button/status/announce · sites/ahead/js/ahead.js:1017,1022,1041",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "버튼 \"파일 올리기\" · 상태 \"업로드 필요\" (가짜 업로드 표시는 리뷰어 층으로)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모 시간이에요. 실제 예약이 아니에요.",
+    "location": "appointment hint · shared/ey-engine.js:760",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "희망 시간을 고르면 담당 상담사가 확인한 뒤 확정해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "첫 상담 시간을 정했어요: 12월 11일(금) 오전 10시 · 한국 시간 기준. · 이 시간으로 확인 · 첫 상담 확인(데모)",
+    "location": ".p-ok + button + ruler pin · sites/ahead/js/ahead.js:1026,1027,1063",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "희망 상담 시간: 12월 11일(금) 오전 10시 · 한국 시간 기준 · 상담사 확인 전 · 버튼 \"이 시간으로 요청하기\" · 핀 \"희망 상담 시간\""
+  },
+  {
+    "slug": "ahead",
+    "quote": "먼저 상담할 길로 표시했어요: 영어 과정 → 간호학 학사. 타임라인에서도 이 길만 진하게 표시돼요.",
+    "location": ".p-ok · sites/ahead/js/ahead.js:1030",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "먼저 상담할 길로 표시했어요: 영어 과정 → 간호학 학사."
+  },
+  {
+    "slug": "ahead",
+    "quote": "데모 · 실제 AI가 아닌 예시 응답이에요. 입력한 내용은 이 브라우저에만 저장돼요.",
+    "location": "mobile 390: pinned under the docked composer on every screen (hidden only while keyboard open, css/ahead.css:613)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요."
+  },
+  {
+    "slug": "ahead",
+    "quote": "빠듯",
+    "location": "mobile tight-month tick ::after · sites/ahead/css/ahead.css:650",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "빠듯해요"
+  },
+  {
+    "slug": "ahead",
+    "quote": "이 페이지는 데모예요. 응답은 정해진 규칙으로 만든 예시이고, 금액은 샘플 수치예요. 입학·비자 요건은 학교와 이민 담당 상담사가 확인해요.",
+    "location": ".foot-demo · sites/ahead/index.html:133",
+    "type": "engine-description",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요. (데모·규칙 설명은 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "(인쇄 머리글 없음 — 로고 아래 바로 \"브리즈번에서 간호 공부 · 2027년 7월 시작 희망\")",
+    "location": "PDF p.1 · print CSS sites/ahead/css/ahead.css:699-713",
+    "type": "meta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "에듀영 유학 계획 · 2026년 12월 10일 작성"
+  },
+  {
+    "slug": "ahead",
+    "quote": "이 페이지는 데모예요. 응답은 정해진 규칙으로 만든 예시이고, 금액은 샘플 수치예요. …",
+    "location": "PDF p.5 footer (index.html:133 printed via css/ahead.css:711)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요. 에듀영 브리즈번 본사 (+61) 07 3012 7200"
+  },
+  {
+    "slug": "atlas",
+    "quote": "EduYoung Atlas · 호주 유학 선택지 지도 (데모)",
+    "location": "`<title>` · sites/atlas/index.html:7",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "호주 유학 선택지 지도 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "atlas",
+    "quote": "…한 장의 지도에 펼쳐 놓고 질문하는 EduYoung 상담 데모예요. 1998년 브리즈번에서 시작한 무료 유학 상담.",
+    "location": "meta description · sites/atlas/index.html:8",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "호주 유학의 도시·과정·분야·일정을 한 장의 지도에 펼쳐 놓고 유미 AI에게 물어보세요. 1998년 브리즈번에서 시작한 에듀영의 무료 유학 상담이에요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "(og:title / og:description 없음)",
+    "location": "`<head>` · sites/atlas/index.html:3-17",
+    "type": "meta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "og:title \"호주 유학 선택지 지도 | 에듀영 EduYoung\" · og:description = 위 description"
+  },
+  {
+    "slug": "atlas",
+    "quote": "이 페이지는 질문을 적으면 유학 계획 초안을 보여 주는 데모로, 자바스크립트가 필요해요.",
+    "location": "`<noscript>` · sites/atlas/index.html:88",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "질문을 적으시면 유학 계획 초안을 보여 드려요. 이 페이지를 보려면 자바스크립트를 켜 주세요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모 · 실제 AI가 아닌 예시 응답이에요",
+    "location": "header `.frame__demo`, first viewport · sites/atlas/index.html:26",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "(헤더에서 삭제, 비교 인덱스로 이동) 작성창 옆: 유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "ATLAS (로고 옆 워드마크) · 제목의 \"EduYoung Atlas\"",
+    "location": "header `.frame__name` · sites/atlas/index.html:24, 7",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "delete",
+    "replacement": "(삭제: 로고만 표시. 콘셉트 코드명은 비교 인덱스에만)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "NOW → START · 질문하면 여기에 경로를 그려요",
+    "location": "map region \"시간\" `.n-region` · sites/atlas/js/atlas.js:658",
+    "type": "engine-description",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "지금부터 개강까지 준비 일정"
+  },
+  {
+    "slug": "atlas",
+    "quote": "FIELD · A1-F2 / STUDY TYPE · A3-A6 / CITY · 위치는 대략적이에요",
+    "location": "map region captions `.n-region p` · sites/atlas/js/atlas.js:663, 670, 678",
+    "type": "design-intent",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "(영문·격자 좌표 삭제) 분야 / 과정 종류 / 도시 · 지도 위치는 대략적이에요"
+  },
+  {
+    "slug": "atlas",
+    "quote": "F5 · 여기서 시작 / E4 / D3 … (격자 좌표), 목록·인쇄의 \"선택지와 비교 D8\", \"경로: 영어 먼저 D7\", \"더 알려 주세요 F5\"",
+    "location": "`.qcard__ref`, `.n-ref`, `#gridRef`, list h2 `.mono` · sites/atlas/js/atlas.js:793, 501, 1365, 1373, 1382",
+    "type": "design-intent",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "(좌표 삭제) \"여기서 시작\" → \"질문\""
+  },
+  {
+    "slug": "atlas",
+    "quote": "호주 유학, 어떤 점이 궁금해요?",
+    "location": "hero h1 `#qTitle` · sites/atlas/index.html:49; list h1 · atlas.js:1352",
+    "type": "register-mix",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "호주 유학, 무엇이 궁금하세요?"
+  },
+  {
+    "slug": "atlas",
+    "quote": "생각이 정리되지 않아도 괜찮아요. 주변의 도시나 분야를 눌러 질문에 넣을 수도 있어요.",
+    "location": "composer help `#qHelp` · sites/atlas/index.html:57; list `.l-sub` · atlas.js:1353",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "생각이 정리되지 않아도 괜찮아요. 도시나 분야를 눌러 질문에 넣으셔도 돼요. 상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "이 도시의 분위기 설명은 아직 없어요. 상담에서 물어볼 수 있어요.",
+    "location": "city inspector (선샤인코스트·케언즈) empty state · sites/atlas/js/atlas.js:965",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이 도시의 생활은 상담에서 자세히 알려 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "지도 위 분홍 핀을 다른 도시로 끌어도 바꿀 수 있어요.",
+    "location": "city inspector `.fine` · sites/atlas/js/atlas.js:969",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "지도에서 도시 핀을 다른 도시로 옮겨도 바뀌어요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "질문 (label) · 예) 경영학 전공인데 멜버른에서 회계를 공부해 보고 싶어요… (placeholder)",
+    "location": "`#qLabel` / `#qInput` · sites/atlas/index.html:54-55",
+    "type": "a11y-label",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "label: 유미에게 보낼 질문 · placeholder: 유미에게 물어보세요. 도시·전공·시작 시기·예산을 함께 적으면 더 정확해요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "물어보기 → (첫 질문 후) 보내기",
+    "location": "send button `#qSend` · sites/atlas/js/atlas.js:792",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "물어보기 (항상 같은 이름)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "Atlas 데모 (AI 답변 화자 표시)",
+    "location": "list/mobile/print `.l-msgs small` · sites/atlas/js/atlas.js:1356",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "유미 AI (첫 답변 앞 인사: \"안녕하세요! 에듀영 AI 상담사 유미예요.\")"
+  },
+  {
+    "slug": "atlas",
+    "quote": "이렇게 이해했어요: 간호, 2027년 7월 시작, 골드코스트·브리즈번 비교. 아래에서 하나만 더 골라 주세요.",
+    "location": "first reply to mandatory question (list/mobile) · atlas.js:805, 815 + engine understood (shared/ey-engine.js:331-359)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "간호학, 2027년 7월 시작, 첫해 예산 35,000호주달러로 이해했어요. 35,000호주달러에 생활비도 포함된 금액인가요? 브리즈번과 골드코스트는 둘 다 옆에 두고 비교해 드릴게요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "이해한 2가지를 위에 놓았어요. 아래 질문 하나만 답해 주세요.",
+    "location": "question card reply `#qReply` (desktop map) · sites/atlas/js/atlas.js:823, 829",
+    "type": "describes-ui",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "35,000호주달러에 생활비도 포함된 금액인가요? (카드에는 위치 안내 대신 상담사의 질문을 그대로)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "빈 칸 · 영어 수준 미입력",
+    "location": "gap node `.n-gap` shown after \"영어 시험은 아직 안 봤어요\" · atlas.js:55, 490; parse miss shared/ey-engine.js:153",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요"
+  },
+  {
+    "slug": "atlas",
+    "quote": "영어 점수가 있으면 알려 주세요. 없으면 체감 수준만 골라도 돼요.",
+    "location": "ask node `.n-ask` (turn 2, re-asks what the student said) · sites/atlas/js/atlas.js:49",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "(이미 말한 경우 묻지 않기) 모를 때만: 영어 점수가 있으신가요? 아직 없다면 지금 느끼는 수준만 골라 주셔도 돼요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 여정표를 만들까요? 나중에 바꿔서 비교할 수 있어요.",
+    "location": "ask node, turn 1 · shared/ey-engine.js:303 (rendered in atlas ask node + list)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "브리즈번과 골드코스트를 함께 보고 계시는군요. 먼저 볼 도시를 골라 주시면, 다른 도시도 옆에 두고 생활비와 일정을 나란히 비교해 드릴게요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "경로를 다시 그렸어요. / 필요한 건 모였어요. 아래 시간 축에 경로를 그렸어요.",
+    "location": "reply tail · sites/atlas/js/atlas.js:816, 830, 1188",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "새 조건에 맞춰 계획을 바꿨어요. / 필요한 내용이 모였어요. 나의 브리즈번 간호 유학 계획을 확인해 보세요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "비용은 학교와 도시마다 차이가 커서 샘플 수치로만 보여 드려요. … 경로를 다시 그렸어요.",
+    "location": "reply to typed \"35,000호주달러로 생활비까지 될까요?\" · sites/atlas/js/atlas.js:808",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비는 학교와 도시마다 차이가 커요. 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요. 35,000호주달러에 생활비도 포함된 금액인가요?"
+  },
+  {
+    "slug": "atlas",
+    "quote": "일정이 빠듯해서 다른 시작 시기도 그렸어요. 아래 시간 축에 경로를 그렸어요.",
+    "location": "`#qReply` for the same budget follow-up (ignores 생활비; claims a redraw although nothing changed) · atlas.js:828, 830",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "생활비까지 포함하면 도시별 차이가 커요. 35,000호주달러에 생활비도 포함된 금액인가요? 담당 상담사가 학교 기준으로 함께 계산해 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "비자와 학업 중 일할 수 있는 범위는 이 데모가 답하지 않아요. 이민 담당 상담사가 확인할 질문으로 따로 남겼어요.",
+    "location": "reply on visa/work questions (script-only, not triggered in LIVE journeys) · sites/atlas/js/atlas.js:806",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비자와 학업 중 일할 수 있는 범위는 개인 상황에 따라 달라요. 이민 담당 상담사가 확인하도록 질문으로 남겨 둘게요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "비자 가능 여부나 조건은 이 데모가 판단하지 않아요. 질문을 기록해 두고, 상담을 요청하면 이민 담당 상담사가 직접 확인해요.",
+    "location": "memo node \"상담사가 확인할 질문\" (script-only) · shared/ey-engine.js:339",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비자 가능 여부와 조건은 개인 상황에 따라 달라요. 질문을 남겨 두시면 이민 담당 상담사가 직접 확인해 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "비자·취업 질문은 답하지 않고 왼쪽에 이민 담당 상담사 확인 항목으로 남겼어요.",
+    "location": "`#qReply` on visa questions (script-only) · sites/atlas/js/atlas.js:824",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "비자·취업 질문은 이민 담당 상담사가 확인하도록 남겨 두었어요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "상담사 연결을 원하면 오른쪽 위 버튼에서 보낼 내용을 고르면 돼요.",
+    "location": "reply on \"상담사\" intent (script-only; \"오른쪽 위\" is wrong on mobile) · atlas.js:807, 811, 825",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사와 바로 이야기하고 싶으시면 '상담사와 바로 이야기하기'를 눌러 함께 보낼 내용을 골라 주세요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "이렇게 이해했어요: 학부모, 중·고등학교, 골드코스트. 아래에서 하나만 더 골라 주세요.",
+    "location": "spot-check first reply (does not answer \"언제부터 준비하면 될까요?\") · atlas.js:805, 815",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "골드코스트 중·고등학교 진학을 알아보시는군요. 준비 시작 시기는 자녀가 학교를 시작할 때에 따라 달라져요. 시작 시기를 골라 주시면 거꾸로 준비 일정을 짜 드릴게요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "자녀가 지금 몇 학년이에요? 학년에 따라 학교 선택이 달라져요.",
+    "location": "ask node, spot-check turn 2 (parent already said 중학생) · sites/atlas/js/atlas.js:50",
+    "type": "unrelated-reply",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "자녀가 중학교 몇 학년인가요? 학년에 따라 호주에서 배정되는 학년과 학교 선택이 달라져요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "어떤 공부를 생각하고 있어요? / 마음에 둔 도시가 있어요? 없으면 오른쪽 도시들을 둘러보고 골라도 돼요. / 언제쯤 시작하고 싶어요?",
+    "location": "ask copy · sites/atlas/js/atlas.js:46-48",
+    "type": "register-mix",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "어떤 공부를 생각하고 계세요? / 마음에 두신 도시가 있으세요? 없으시면 도시 목록을 둘러보고 골라 주셔도 돼요. / 언제쯤 시작하고 싶으세요?"
+  },
+  {
+    "slug": "atlas",
+    "quote": "이렇게 이해했어요: 영어 점수 없음. 경로를 다시 그렸어요. 지도에 조건 4개, 경로 3개가 표시돼요.",
+    "location": "aria-live `#announcer` · sites/atlas/js/atlas.js:876",
+    "type": "a11y-label",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "영어 점수 없음으로 이해했어요. 새 조건으로 계획을 바꿨어요. 확인한 조건 4개, 선택지 3개가 있어요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "영어 과정 주당 A$4xx~5xx + 학사 연간 A$3x,xxx~4x,xxx · 샘플 수치 · 실제 학비 아님 (모든 선택지 동일 형식)",
+    "location": "list `.sample`, lane inspector, comparison table, print · shared/ey-engine.js:377, 394, 404, 414, 431, 441, 450, 457, 466, 481, 489",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비 확인 필요 (팀이 만든 범위이므로 숫자 삭제)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "샘플 비용 (항목명·비교표 열 제목)",
+    "location": "lane inspector `dt` · atlas.js:1054; table header · shared/ey-engine.js:600, 608",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비 (칸 내용: 학비 확인 필요)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "비용 안내 · 비용은 학교·과정·도시마다 차이가 커요. 여정표에는 비교용 샘플 수치만 보여 드리고, 실제 학비는 학교 확인 후 상담사가 알려 드려요.",
+    "location": "memo node `.n-note` + list 메모 · shared/ey-engine.js:341",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비는 학교·과정·도시마다 차이가 커요. 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "학비와 생활비: 여정표의 금액은 비교용 샘플이에요.",
+    "location": "\"확인이 필요한 것\" + unc node · shared/ey-engine.js:628",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비와 생활비 · 학비 확인 필요 (2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요.)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "홈스테이 주당 A$3xx~4xx · 샘플 수치 · 실제 학비 아님",
+    "location": "spot-check plan, living option · shared/ey-engine.js:497",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "홈스테이 비용 확인 필요"
+  },
+  {
+    "slug": "atlas",
+    "quote": "사립보다 학비 부담이 낮은 편(샘플 수치 · 실제 학비 아님) / 학비가 높은 편(샘플 수치 · 실제 학비 아님)",
+    "location": "spot-check plan pros/cons + table · shared/ey-engine.js:479, 488",
+    "type": "sample-data",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "사립보다 학비 부담이 낮은 편이에요(학교별 학비 확인 필요) / 학비가 높은 편이에요(학교별 학비 확인 필요)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모는 이 내용을 판단하지 않아요.",
+    "location": "uncertainty inspector `.fine` · sites/atlas/js/atlas.js:1025",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "이 항목은 담당 상담사가 학교 기준으로 확인해 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모 여정표예요. 금액은 샘플 수치이고, 입학·비자 요건은 학교와 상담사가 확인해요.",
+    "location": "goal inspector, list footer, print footer · shared/ey-engine.js:660 (atlas.js:1000, 1399)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "목표 · 브리즈번에서 간호 공부 · 2027년 7월 시작 희망",
+    "location": "goal plate + list 목표 · shared/ey-engine.js:588-592",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "나의 브리즈번 간호 유학 계획 · 2027년 7월 개강 여부 확인 중"
+  },
+  {
+    "slug": "atlas",
+    "quote": "2027.07 개강 / 2027년 7월 개강 (시작 노드·인스펙터 제목)",
+    "location": "start node `.pt`, inspector title · sites/atlas/js/atlas.js:549, 1007",
+    "type": "false-state",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "2027년 7월 개강 여부 확인 중"
+  },
+  {
+    "slug": "atlas",
+    "quote": "여정표 (개인 계획에 사용: \"지금 여정표의 도시예요\", \"여정표는 이 브라우저에 자동으로 저장돼요\", \"여정표 저장·인쇄\", \"여정표(선택지·비교·일정)\") ↔ 경로 / 길 / 계획 초안",
+    "location": "atlas.js:967, 974, 1343, 1392; shared/ey-engine.js:711; noscript",
+    "type": "inconsistent-term",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "유학 계획 (예: \"유학 계획은 이 기기에 자동으로 저장돼요.\", \"유학 계획 저장·인쇄\"); \"여정표 예시\"는 미리 만든 예시에만"
+  },
+  {
+    "slug": "atlas",
+    "quote": "· 그려진 경로 / 지금 지도에 그려진 경로예요. / 이 경로로 다시 그리기 / 골드코스트로 바꿔서 다시 그리기 / 이 시기로 다시 그리기",
+    "location": "lane label, inspectors, preview `dt` · atlas.js:556, 568, 968, 975, 1014, 1021, 1296",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "· 지금 보고 있는 길 / 지금 보고 있는 길이에요. / 이 길로 보기 / 골드코스트로 바꿔 보기 / 이 시기로 바꿔 보기"
+  },
+  {
+    "slug": "atlas",
+    "quote": "누가 확인 · 학교 확인",
+    "location": "uncertainty inspector `dl.kv` · sites/atlas/js/atlas.js:43, 1025",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "확인 · 담당 상담사가 학교 기준으로 확인"
+  },
+  {
+    "slug": "atlas",
+    "quote": "2026.11 · 이미 지난 시점 · 과정·학교 비교 / 일반적인 준비 순서로는 이미 지난 시점이에요. 지금 다른 준비와 함께 해야 해서 일정이 빠듯해요.",
+    "location": "milestone + inspector callout on a 7-month lead · atlas.js:1004, 1384",
+    "type": "false-state",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "지금 할 일 · 과정·학교 비교"
+  },
+  {
+    "slug": "atlas",
+    "quote": "개강 이후 축척 약 1/3 → / 선택지 · 같은 축척으로 비교",
+    "location": "axis labels `.axis-lab.is-scale` · sites/atlas/js/atlas.js:654, 558",
+    "type": "design-intent",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "개강 이후는 줄여서 보여 드려요 / 선택지 비교"
+  },
+  {
+    "slug": "atlas",
+    "quote": "바꾸면 선택지와 일정을 다시 그려요.",
+    "location": "condition inspector `.fine` · sites/atlas/js/atlas.js:983",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "바꾸시면 선택지와 일정도 새 조건에 맞게 바뀌어요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "해변이 생활권 안에 있는 도시, 아이의 등굣길이 짧은 동네",
+    "location": "Gold Coast city line inside an adult nursing plan + print · shared/ey-engine.js:682",
+    "type": "unrelated-reply",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "해변이 생활권 안에 있는 도시"
+  },
+  {
+    "slug": "atlas",
+    "quote": "분위기를 상상하기 위한 묘사예요. 실제 경험은 사람마다 달라요.",
+    "location": "\"그곳에서의 생활 (예시)\" note · shared/ey-engine.js:693; atlas.js:965",
+    "type": "design-intent",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "도시 분위기를 보여 드리는 예시예요. 실제 생활은 사람마다 달라요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "상담사에게 보낼 것 고르기 (패널 제목·목록 버튼) / 상담사에게 보낼 내용 고르기 / 상담 요청에 넣기",
+    "location": "panel title `#panelTitle` · atlas.js:1239, 1392, 997, 1026",
+    "type": "inconsistent-term",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "패널 제목: 상담사에게 보내기 전에 확인해 주세요 · 선택 묶음: 함께 보낼 내용 고르기"
+  },
+  {
+    "slug": "atlas",
+    "quote": "상담사와 이야기하기 · 무료",
+    "location": "header CTA `#adviserBtn` · sites/atlas/index.html:34",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사와 바로 이야기하기 · 무료"
+  },
+  {
+    "slug": "atlas",
+    "quote": "체크한 항목만 상담사가 볼 수 있어요. 아무것도 미리 체크해 두지 않았어요.",
+    "location": "panel intro · sites/atlas/js/atlas.js:1276",
+    "type": "translationese",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "고르신 항목만 상담사에게 보여요. 미리 골라 둔 항목은 없어요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모라서 어디에도 전송되지 않아요. 비워 둬도 돼요.",
+    "location": "contact field helper `#cReach + small` · sites/atlas/js/atlas.js:1285",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요. 비워 두셔도 돼요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "실제 서비스라면 보낸 뒤에는",
+    "location": "panel h3 · sites/atlas/js/atlas.js:1286",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "보내고 나면 이렇게 진행돼요"
+  },
+  {
+    "slug": "atlas",
+    "quote": "상담팀: Harry, Jane, Jimmy, Simon, Tevin. 데모에서는 누구에게도 전달되지 않아요.",
+    "location": "panel `.fine` · sites/atlas/js/atlas.js:1287",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "에듀영 상담팀: Harry, Jane, Jimmy, Simon, Tevin (이름은 기존 About 페이지 기준, 추가 정보 없음)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요.",
+    "location": "`.demo-box` before and after send, aria-live · shared/ey-engine.js:726 (atlas.js:1268, 1288, 1306)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(사이트에서 삭제, 비교 인덱스의 \"입력 내용은 전송되지 않아요\" 안내로 이동)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "상담 요청 보내기 (데모)",
+    "location": "primary button `[data-act=send]` · sites/atlas/js/atlas.js:1289",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "이 내용으로 상담 요청하기 (프로토타입은 이 확인 화면에서 끝내기)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "보내지 않았어요 (데모)",
+    "location": "panel title after send · sites/atlas/js/atlas.js:1306",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "delete",
+    "replacement": "(삭제: 흐름은 보내기 전 확인 화면에서 끝냄. 실제 전송 후에만 \"상담 요청을 보냈어요. 담당 상담사가 이 계획을 보고 연락드려요.\")"
+  },
+  {
+    "slug": "atlas",
+    "quote": "실제 서비스라면 다음은",
+    "location": "after-send h3 · sites/atlas/js/atlas.js:1269",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "delete",
+    "replacement": "(삭제)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "등록하고 포털 미리 보기 (데모)",
+    "location": "after-send primary button `[data-act=portal]` · sites/atlas/js/atlas.js:1271",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(사이트에서 삭제: 등록이 일어나지 않음. 포털 미리 보기는 비교 인덱스/검토용 링크로)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "포털 미리 보기 · 오늘 할 일 / 포털 미리 보기 닫기",
+    "location": "portal panel title + button · sites/atlas/js/atlas.js:1313, 1343",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "(비교 인덱스로 이동) 실제 서비스: 나의 학생 포털 · 오늘 할 일 / 포털 닫기"
+  },
+  {
+    "slug": "atlas",
+    "quote": "등록하면 이 지도가 학생 포털로 이어져요. 데모라 계정을 만들지 않아요.",
+    "location": "portal intro `.fine` · sites/atlas/js/atlas.js:1337",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "(데모 문장은 비교 인덱스로) 등록하시면 이 계획이 학생 포털로 이어져요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "상담사 메시지 예시 (데모) · 실제 서비스에서는 상담사가 여기에 첫 메시지를 남겨요.",
+    "location": "portal callout · sites/atlas/js/atlas.js:1338",
+    "type": "design-intent",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제, 비교 인덱스 설명으로 이동)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모 시간이에요. 실제 예약이 아니에요. / 골랐어요: … 데모라 예약되지 않았어요. / (토스트) 상담 시간을 골랐어요. 데모라 예약되지 않았어요.",
+    "location": "portal slot note, callout, toast · shared/ey-engine.js:760; atlas.js:1324, 1164",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "희망 시간을 골랐어요. 담당 상담사가 확인한 뒤 확정 연락을 드려요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "올렸어요 (데모) / (토스트) 서류를 올린 것으로 표시했어요(데모).",
+    "location": "portal doc button + toast · sites/atlas/js/atlas.js:1330, 1165",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "올린 서류로 표시하기 / 올린 서류로 표시했어요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "여권 사본 · 완료",
+    "location": "portal docs list (never uploaded) · shared/ey-engine.js:744",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "여권 사본 · 올려야 해요"
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모 · 실제 AI가 아닌 예시 응답",
+    "location": "mobile composer dock `.mdock-demo`, directly above the input · sites/atlas/index.html:114",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요. 상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "데모예요. 실제 AI가 아니고, 입력한 내용은 이 브라우저에만 저장돼요.",
+    "location": "list/mobile footer before a plan exists `.l-foot` · sites/atlas/js/atlas.js:1399",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "내 유학 여정표 (데모) / 2026. 12. 10. 기준 · 금액은 샘플 수치",
+    "location": "print header `.print-head` · sites/atlas/js/atlas.js:1350",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "에듀영 유학 계획 · 2026년 12월 10일 작성 (제목: 나의 골드코스트 간호 유학 계획)"
+  },
+  {
+    "slug": "atlas",
+    "quote": "EduYoung (Young Education Centre Pty Ltd) · 1998년 브리즈번에서 시작 · 상담과 학교 지원은 무료예요. + 데모 여정표 문장 (연락처 없음)",
+    "location": "print footer `.l-foot` · sites/atlas/js/atlas.js:1399",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요. 에듀영 브리즈번 본사 (+61) 07 3012 7200"
+  },
+  {
+    "slug": "dossier",
+    "quote": "EduYoung 유학 계획서 — 예시를 내 상황으로 바꿔 보기",
+    "location": "index `<title>`; sites/dossier/index.html:7",
+    "type": "meta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "유학 계획서 만들기 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "dossier",
+    "quote": "내 파일 — 학생 포털 미리보기 · EduYoung",
+    "location": "portal `<title>`; sites/dossier/portal.html:7",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "내 파일 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "dossier",
+    "quote": "상담 요청서 — 공유할 항목 고르기 · EduYoung",
+    "location": "handover `<title>`; sites/dossier/handover.html:7",
+    "type": "meta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담 요청 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "dossier",
+    "quote": "…고르지 않은 내용은 공유되지 않아요. 데모라서 실제로 전송되지 않아요.",
+    "location": "handover meta description; sites/dossier/handover.html:8",
+    "type": "meta",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "상담사에게 보낼 항목을 하나씩 고르는 상담 요청서예요. 고르지 않은 내용은 공유되지 않아요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "…남은 서류와 첫 상담 시간을 확인할 수 있어요. 데모예요.",
+    "location": "portal meta description; sites/dossier/portal.html:8",
+    "type": "meta",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "등록 후 계획서가 이어지는 학생 파일이에요. 서류마다 상태가 보이고, 남은 서류와 첫 상담 시간을 확인할 수 있어요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "본인에서 확인 · 아직 확인 전 / 상담에서 확인 · 아직 확인 전 / 이민에서 확인 · 아직 확인 전",
+    "location": "plan `.seal[title]` (hover/AT text, every section); sites/dossier/js/dossier-core.js:64",
+    "type": "a11y-label",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "본인이 확인 · 아직 확인 전 / 상담사가 확인 · 아직 확인 전 / 이민 담당 상담사가 확인 · 아직 확인 전"
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모 실제 AI가 아닌 예시 응답이에요. 적은 내용은 이 브라우저에만 저장되고 어디에도 보내지 않아요.",
+    "location": "home first viewport (desktop: bottom edge; 390px: fully visible above the sheet), `aside .rail__notice`; sites/dossier/index.html:88",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요. 상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "예시 문서 / 실제 학생 아님",
+    "location": "sample sheet stamp `.doc-head .stamp`; sites/dossier/js/dossier-core.js:235",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "계획서 예시"
+  },
+  {
+    "slug": "dossier",
+    "quote": "옆의 문서는 예시예요. 상황을 평소 말투로 적으면 이 문서가 한 절씩 내 상황으로 바뀌어요. 연락처는 묻지 않아요.",
+    "location": "hero lede `#introLede`; sites/dossier/index.html:51, js/dossier-home.js:146",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "옆의 계획서는 예시예요. 도시·전공·시작 시기·예산을 적으면 내 계획으로 바뀌어요. 연락처는 묻지 않아요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "이렇게 적어도 돼요 · 누르면 칸에 채워져요",
+    "location": "sample prompts label `.examples p`; sites/dossier/index.html:62",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이렇게 물어보셔도 돼요"
+  },
+  {
+    "slug": "dossier",
+    "quote": "[중2 딸 · 골드코스트] → 칸에 “경영학과 졸업했는데 멜버른에서 회계 공부하고 싶어요…”가 채워짐; [멜버른 회계 · 3월] → “중학교 2학년 딸이 골드코스트에서…”",
+    "location": "sample prompt buttons `[data-example=0|1]`; sites/dossier/index.html:64-65 vs shared/ey-engine.js:796-797 (scenario order)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "버튼 순서를 문장과 맞추기: [멜버른 회계 · 3월] (data-example=0) · [중2 딸 · 골드코스트] (data-example=1)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "상담사와 먼저 이야기하기 / 상담사와 이야기하기 / 상담 요청서 열기 / 상담 요청서",
+    "location": "nav CTA + rail button (index.html:38,85; handover.html:33; dossier-home.js:60), portal nav (portal.html:31), human callout (index.html:71; dossier-home.js:47), footer (index.html:166)",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사와 바로 이야기하기"
+  },
+  {
+    "slug": "dossier",
+    "quote": "사람과 먼저 이야기하고 싶다면",
+    "location": "rail `.person h2`; sites/dossier/index.html:77",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "계획서 없이 바로 상담하고 싶다면"
+  },
+  {
+    "slug": "dossier",
+    "quote": "간호 · 도시 미정 · 2027년 7월 (조건: 도시 미정)",
+    "location": "after typed nursing question: `#docTitle`, `.conditions`; sites/dossier/js/dossier-core.js:234",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "간호 · 브리즈번 또는 골드코스트 · 2027년 7월"
+  },
+  {
+    "slug": "dossier",
+    "quote": "도시 미정 간호 공부를 시작하는 계획이에요.",
+    "location": "§1 `.goal-line`; sites/dossier/js/dossier-core.js:257",
+    "type": "awkward-particle",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "브리즈번이나 골드코스트에서 간호 공부를 시작하는 계획이에요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "처음에 “브리즈번과 골드코스트 중 어디가 제 예산에 더 맞을까요? 내…”라고 적으셨어요. (스팟: “…어학연수부터 하는 게 나…”라고 적으셨어요.)",
+    "location": "margin question echo `.qnote__echo`; sites/dossier/js/dossier-core.js:118 (30-34자에서 단어 중간 절단)",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "적어 주신 내용: 간호 · 2027년 7월 시작 · 브리즈번과 골드코스트 비교 · 첫해 예산 35,000호주달러"
+  },
+  {
+    "slug": "dossier",
+    "quote": "골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 계획서를 만들까요? 나중에 바꿔서 비교할 수 있어요.",
+    "location": "first reply to the nursing question, `#qnote .qnote__q`; shared/ey-engine.js:303 (rendered via js/dossier-core.js:111)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "브리즈번과 골드코스트를 나란히 놓고 볼게요. 35,000호주달러에 생활비도 포함된 금액인가요?"
+  },
+  {
+    "slug": "dossier",
+    "quote": "비용을 물어보셨어요 — 학교·과정·도시마다 차이가 커서 이 문서는 범위만 보여 드려요. 실제 금액은 상담에서 학교 기준으로 확인해요.",
+    "location": "§3 margin note (the only reaction to “예산 35,000호주달러”); sites/dossier/js/dossier-core.js:319",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "첫해 예산 35,000호주달러를 적어 주셨어요. 35,000호주달러에 생활비도 포함된 금액인가요? 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "영어: 미정 · 영어 점수를 몰라 영어 과정 필요 여부가 불확실해요. · 영어 점수가 있으면 알려 주세요… 아직 없으면 ‘점수 없음’도 괜찮아요.",
+    "location": "`.conditions`, §5 본인, 2nd margin question — re-asks what the student already said (“영어 시험은 아직 안 봤어요”); shared/ey-engine.js:153 (regex misses “시험은 아직 안 봤어요”), :635; js/dossier-core.js:107",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요"
+  },
+  {
+    "slug": "dossier",
+    "quote": "영어 점수를 아직 몰라서 바로 입학보다 영어 과정을 거치는 길을 먼저 두었어요.",
+    "location": "§2 note “왜 1번인가요” (before the score question is answered); sites/dossier/js/dossier-core.js:406",
+    "type": "unrelated-reply",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "아직 영어 시험을 보지 않아서, 바로 입학보다 영어 과정을 거치는 길을 먼저 두었어요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "영어 점수 없음 기준으로는 바로 입학보다 영어 과정을 거치는 길을 먼저 두었어요.",
+    "location": "§2 note after “점수 없음”; sites/dossier/js/dossier-core.js:406 + shared/ey-engine.js:62 label",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "영어 점수가 아직 없어서, 바로 입학보다 영어 과정을 거치는 길을 먼저 두었어요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "영어: 영어 점수 없음",
+    "location": "§1 extra line; sites/dossier/js/dossier-core.js:260",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "영어: 영어 점수 없음 · 시험 일정부터 정해요"
+  },
+  {
+    "slug": "dossier",
+    "quote": "지금 점수로 시작할 수 있는 길",
+    "location": "§2 option 1 좋은 점 (student has no score); shared/ey-engine.js:392",
+    "type": "unrelated-reply",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "영어 점수가 없어도 시작할 수 있는 길"
+  },
+  {
+    "slug": "dossier",
+    "quote": "고민: 영어 과정 먼저 vs 바로 입학",
+    "location": "§1 extra line (spot-check); sites/dossier/js/dossier-core.js:261",
+    "type": "translationese",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "고민: 영어 과정을 먼저 할지, 바로 입학할지"
+  },
+  {
+    "slug": "dossier",
+    "quote": "시작 목표는 시작 시기 미정이에요.",
+    "location": "spot-check §1 `.goal-line` (start not given); sites/dossier/js/dossier-core.js:257 + :68",
+    "type": "awkward-particle",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "시작 시기는 아직 정하지 않았어요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "예산 35,000호주달러에 생활비도 포함이에요. 골드코스트도 비교하고 싶어요. → 결과: “방금 고친 조건: 도시: 브리즈번 → 골드코스트”",
+    "location": "“한 줄 더 적기” follow-up `#moreForm` → status + plan: budget ignored, Brisbane replaced instead of compared; js/dossier-home.js:184, shared/ey-engine.js parse",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "생활비까지 포함한 첫해 예산 35,000호주달러로 적어 두었어요. 브리즈번과 골드코스트를 나란히 비교할게요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "필요한 내용이 모였어요. 계획서가 완성 초안이 됐어요. 인쇄하거나 상담사에게 보낼 수 있어요.",
+    "location": "`#askStatus` (aria-live) — repeated verbatim after every condition edit; js/dossier-home.js:184",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "(첫 완성 때) 계획서 초안이 다 채워졌어요. 인쇄하거나 상담을 요청할 수 있어요. / (수정 때) 2·3·4절을 다시 썼어요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "도시 · 1절 옆에서 답하기 / 여백의 질문에 답하거나 조건을 고치면 해당 절이 다시 쓰여요.",
+    "location": "`.ask-pointer`, `#introLede` — at 390px the notes stack below, nothing is “옆/여백”; js/dossier-home.js:45, :146",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "남은 질문 1개 · 도시 답하기 / 질문에 답하거나 조건을 고치면 계획서가 다시 쓰여요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "내 계획서 · 완성 초안 / 데모",
+    "location": "plan head stamp `.doc-head .stamp` (screen + print p.1); sites/dossier/js/dossier-core.js:235",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "나의 브리즈번 간호학 유학 계획 · 초안 / 담당 상담사 확인 전"
+  },
+  {
+    "slug": "dossier",
+    "quote": "금액은 샘플 수치예요. 실제 학비가 아니에요. 입학 조건은 학교 확인 필요.",
+    "location": "§3 table `caption` (screen + print p.3); sites/dossier/js/dossier-core.js:302",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요. 입학 조건은 학교 확인 필요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "샘플 비용",
+    "location": "§3 row header (table) and card `dt`; js/dossier-core.js:301, shared/ey-engine.js:600,608",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비"
+  },
+  {
+    "slug": "dossier",
+    "quote": "영어 과정 주당 A$4xx~5xx + 학사 연간 A$3x,xxx~4x,xxx / 학사 연간 A$3x,xxx~4x,xxx / 디플로마 연간 A$1x,xxx~2x,xxx — 샘플 수치 · 실제 학비 아님",
+    "location": "§3 cells + `.cmp-card` (390px) + print; team-made ranges from shared/ey-engine.js:394,404,414 with label :377 (split by js/dossier-core.js:306,314)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비 확인 필요 (team-invented ranges: remove, no number)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "샘플 수치 — 금액은 비교용 샘플이에요. 실제 학비는 학교가 정하고, 상담사가 확인해서 알려 드려요.",
+    "location": "§3 pinned note 3; sites/dossier/js/dossier-core.js:318",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비 — 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "금액은 샘플 수치예요. 입학 조건은 학교 확인 필요.",
+    "location": "§3 card view note `.cmp-note` (mobile); sites/dossier/js/dossier-core.js:317",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요. 입학 조건은 학교 확인 필요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "학비와 생활비 — 계획서의 금액은 비교용 샘플이에요.",
+    "location": "§5 학교가 확인할 것 (also portal §5, print p.5); shared/ey-engine.js:628",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비와 생활비 — 학비 확인 필요. 35,000호주달러에 생활비도 포함된 금액인가요?"
+  },
+  {
+    "slug": "dossier",
+    "quote": "계획서는 상담의 출발점이에요. 금액은 샘플 수치이고, 입학과 비자 요건은 학교와 상담사가 확인해요.",
+    "location": "plan footer `#docFootText` (screen + print p.6); sites/dossier/index.html:114",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "계획서는 상담의 출발점이에요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모 실제 AI가 아닌 예시 응답 · 데모 계획서예요. 상담사가 이 내용을 받지 않았어요.",
+    "location": "plan footer `.doc-foot .demo-line`; sites/dossier/index.html:116",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 — 비교 인덱스/검토 레이어로 이동)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "비자·일할 수 있는 범위 같은 질문은 이 데모가 답하지 않아요. 상담을 요청할 때 공유하기로 고르면 이민 담당 상담사에게 전달돼요.",
+    "location": "§5 note, shown only after a visa/work question (source read, not triggered LIVE); sites/dossier/js/dossier-core.js:369",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비자·일할 수 있는 범위는 개인 상황에 따라 달라서 이민 담당 상담사가 확인해 드려요. 상담을 요청할 때 이 질문을 함께 보내면 전달돼요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "모르는 것을 지우지 않고, 누가 확인하는지 함께 적었어요. 도장 모양 표시는 아직 확인 전이라는 뜻이에요.",
+    "location": "§5 intro; sites/dossier/js/dossier-core.js:367",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "아직 확인되지 않은 것과 누가 확인하는지 함께 적었어요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "계획서에서 가장 중요한 칸이에요. 확인이 끝나면 포털의 같은 항목이 ‘확인됨’으로 바뀌어요.",
+    "location": "§5 note 6; sites/dossier/js/dossier-core.js:368",
+    "type": "design-intent",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "확인이 끝난 항목은 담당 상담사가 ‘확인됨’으로 바꿔 드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "해변이 생활권 안에 있는 도시, 아이의 등굣길이 짧은 동네",
+    "location": "§7 `.life-city` for an adult nursing student set to Gold Coast (also print p.6); shared/ey-engine.js:682",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "해변이 생활권 안에 있는 도시"
+  },
+  {
+    "slug": "dossier",
+    "quote": "상담사에게 이 계획서 보내기 (vs handover: 이 내용으로 상담 요청하기(데모))",
+    "location": "`.doc-actions`, plan footer; js/dossier-home.js:49, :61",
+    "type": "repetitive-cta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이 계획서로 상담 요청하기"
+  },
+  {
+    "slug": "dossier",
+    "quote": "이 브라우저에 저장됨 · 연락처 없이",
+    "location": "`.doc-actions .saved`; js/dossier-home.js:49",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "상담 요청서 / 보낼 항목을 하나씩 고르세요. 고르지 않은 내용은 공유되지 않고, 미리 골라 둔 항목도 없어요.",
+    "location": "handover `h1` + lede; sites/dossier/handover.html:45-46",
+    "type": "register-mix",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사에게 보내기 전에 확인해 주세요 / 보낼 항목을 하나씩 골라 주세요. 고르지 않은 내용은 공유되지 않아요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "1 공유할 항목",
+    "location": "handover section head `#f1`; sites/dossier/handover.html:53",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "함께 보낼 내용 고르기"
+  },
+  {
+    "slug": "dossier",
+    "quote": "적은 문장과 데모 응답 전체예요. 꼭 필요할 때만 고르세요.",
+    "location": "consent item “적은 문장과 응답 전체” detail; sites/dossier/js/dossier-handover.js:26",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "적은 문장과 답변 전체예요. 꼭 필요할 때만 골라 주세요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "…여정표에는 비교용 샘플 수치만 보여 드리고… / 비자 가능 여부나 조건은 이 데모가 판단하지 않아요… / 여정표를 열어 확인해 보세요.",
+    "location": "content of the shareable transcript (state.messages, “8개 메시지”) the adviser would receive; shared/ey-engine.js:303,339,341,366",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "계획서 용어로 통일 + “2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요.” / “비자 조건은 이민 담당 상담사가 확인해 드려요.”"
+  },
+  {
+    "slug": "dossier",
+    "quote": "계획서 항목 모두 고르기(대화 기록 제외)",
+    "location": "handover `#selectPlan` vs item label “적은 문장과 응답 전체”; handover.html:61, js/dossier-handover.js:15",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "계획서 항목 모두 고르기(적은 문장과 답변 제외)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모라서 아래 칸에 적은 내용은 저장하지도 보내지도 않아요. 비워 두어도 돼요.",
+    "location": "handover §3 연락처 lede; sites/dossier/handover.html:86",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "적은 연락처는 이 상담 요청에만 쓰여요. 비워 두어도 돼요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "이 내용으로 상담 요청하기(데모)",
+    "location": "submit `#sendBtn`; sites/dossier/handover.html:94",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "이 내용으로 상담 요청하기"
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모 데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요.",
+    "location": "`.demo-line #demoNotice` under the submit button; handover.html:97 ← shared/ey-engine.js:726 (DEMO_NOTICE)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 — “입력 내용은 전송되지 않아요”는 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "상담사가 보게 될 내용 · 체크할 때마다 바로 바뀌어요",
+    "location": "preview panel sub; sites/dossier/handover.html:103",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "delete",
+    "replacement": "상담사가 보게 될 내용"
+  },
+  {
+    "slug": "dossier",
+    "quote": "요청서가 만들어졌어요 … 이제 일어나는 일: 담당 상담사가 계획서를 먼저 읽고, 카카오톡으로 연락할 시간을 제안해요. / 첫 상담에서는 계획서의 확인 필요 항목부터 함께 정리해요.",
+    "location": "post-submit `#result` (nothing was sent); handover.html:112-116, js/dossier-handover.js:79-81 ← shared/ey-engine.js:717-724",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "프로토타입은 보내기 전 확인 화면에서 끝내기. 실제 전송 후에만: 상담 요청을 보냈어요. 담당 상담사가 이 계획을 보고 연락드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요. 적은 연락처도 저장하지 않았어요.",
+    "location": "`#resDemo` in the result box; sites/dossier/js/dossier-handover.js:80",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 — 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "포털 미리보기로 이어 가기 / 포털 미리보기",
+    "location": "result button (handover.html:118) and home footer link (index.html:167)",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "내 파일 보기"
+  },
+  {
+    "slug": "dossier",
+    "quote": "학생 포털 / 미리보기 · 데모",
+    "location": "portal letterhead `.brand__tag`; sites/dossier/portal.html:23",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "1998년 브리즈번에서 시작 / 상담·학교 지원 무료"
+  },
+  {
+    "slug": "dossier",
+    "quote": "등록한 뒤의 모습을 보여 주는 미리보기예요. 계획서가 그대로 이어지고, 서류와 일정마다 지금 상태가 붙어요. [stamp] 미리보기/예시 파일 · 데모",
+    "location": "portal `.file-head` + stamp; sites/dossier/js/dossier-portal.js:42",
+    "type": "design-intent",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "계획서가 그대로 이어져요. 서류와 일정마다 지금 상태가 보여요. (stamp 삭제)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "담당: 배정 전(데모)",
+    "location": "portal `.doc-meta`; sites/dossier/js/dossier-portal.js:43",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "담당 상담사: 배정 전"
+  },
+  {
+    "slug": "dossier",
+    "quote": "여권 사본 · 받음 / 최종 학교 성적·졸업 서류(영문) · 검토 중 · 상담사가 검토 중이에요 (요약: 받음 1 · 검토 중 1)",
+    "location": "portal 서류 list + `.file-tabs` — nothing was ever uploaded; shared/ey-engine.js:744-745",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "여권 사본 · 필요 / 최종 학교 성적·졸업 서류(영문) · 필요 · 학교 지원에 필요해요"
+  },
+  {
+    "slug": "dossier",
+    "quote": "서류마다 상태가 붙어 있어요. 이 데모는 파일을 올리지 않고 이름만 확인해요.",
+    "location": "portal 서류 lede; sites/dossier/js/dossier-portal.js:56",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "서류마다 지금 상태가 보여요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "선택한 파일: … · 실제로 올라가지 않았어요 / 검토 대기 · 데모",
+    "location": "portal doc row after “제출로 표시” (source read); js/dossier-portal.js:61, :27",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "올린 파일: … · 담당 상담사 확인 전 / 확인 대기"
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모 시간이에요. 실제 예약이 아니에요. 한국 시간 기준이에요.",
+    "location": "portal 첫 상담; shared/ey-engine.js:760 via js/dossier-portal.js:72",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "편한 시간을 고르면 담당 상담사가 확인한 뒤 확정해 드려요. 한국 시간 기준이에요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "실제 포털이라면 상담사가 확인한 뒤 ‘확정’으로 바뀌어요. / 이번 주 할 일을 모두 했어요. 실제 포털이라면 상담사가 확인한 뒤 다음 일을 알려 드려요.",
+    "location": "portal after choosing a slot / all tasks done; js/dossier-portal.js:73, :53",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "담당 상담사가 확인하면 ‘확정’으로 바뀌어요. / 이번 주 할 일을 모두 했어요. 담당 상담사가 확인한 뒤 다음 할 일을 알려 드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "비교 · 상담사 검토 전 · 데모 — 비교표는 계획서에서 볼 수 있어요. 금액은 샘플 수치예요.",
+    "location": "portal living plan §3; sites/dossier/js/dossier-portal.js:91",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비교 · 상담사 검토 전 — 비교표는 계획서에서 볼 수 있어요. 학비 확인 필요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모 메시지 · 실제 상담사가 보낸 것이 아니에요 / 공유해 주신 계획서 잘 봤어요. 확인 필요 항목부터 같이 정리해요.",
+    "location": "portal 메시지 (fake adviser message); js/dossier-portal.js:96 ← shared/ey-engine.js:762",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "아직 받은 메시지가 없어요. 담당 상담사가 배정되면 여기에서 연락드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모 데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요. 파일은 올라가지 않고, 예약도 잡히지 않아요.",
+    "location": "portal bottom `.demo-line`; sites/dossier/js/dossier-portal.js:98",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 — 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "오른쪽 계획서 2절에서 먼저 이야기하고 싶은 선택지를 골라요.",
+    "location": "portal 이번 주 할 일 — at 390px the plan is below, not right; sites/dossier/js/dossier-portal.js:52",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "계획서 2절에서 먼저 이야기하고 싶은 선택지를 골라 주세요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "계획서 · 살아 있는 파일",
+    "location": "portal plan panel `h2#pPlan`; sites/dossier/js/dossier-portal.js:85",
+    "type": "generic-slogan",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "계획서 진행 상황"
+  },
+  {
+    "slug": "dossier",
+    "quote": "이 사이트는 2027 콘셉트 데모예요. 입력한 내용은 전송되지 않아요.",
+    "location": "`.colophon__demo`; sites/dossier/index.html:168, handover.html:131",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate",
+    "replacement": "(삭제 — 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "포털 미리보기는 데모예요. 파일은 올라가지 않고, 예약도 실제로 잡히지 않아요.",
+    "location": "portal `.colophon__demo`; sites/dossier/portal.html:47",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate",
+    "replacement": "(삭제 — 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "이 페이지의 AI는 실제 AI인가요? / 아니에요. 이 페이지는 데모라서 정해진 규칙으로 예시 응답을 만들어요. 실제 상담이나 판단을 대신하지 않아요.",
+    "location": "FAQ `#faq details`; sites/dossier/index.html:152",
+    "type": "engine-description",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "유미는 누구인가요? / 유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "상담과 학교 지원은 무료예요. 계획서에 나오는 학비는 비교를 위한 샘플 수치이고, 실제 금액은 학교 기준으로 상담에서 확인해요.",
+    "location": "FAQ 비용; sites/dossier/index.html:151",
+    "type": "sample-data",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "상담과 학교 지원은 무료예요. 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "지금 쓰는 브라우저에만 저장돼요. 어디에도 보내지 않아요. ‘예시로 되돌리기’를 누르면 지워져요.",
+    "location": "FAQ 저장; sites/dossier/index.html:153",
+    "type": "internal-disclosure",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요. ‘예시로 되돌리기’를 누르면 지워져요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "유학 계획서 | 문서 EY-27-9WR3 | 작성 2026년 12월 10일 내 계획서 · 완성 초안 데모 (에듀영 이름·연락처 없음)",
+    "location": "PDF p.1 header — print CSS hides `.letterhead` and `.colophon`; css/dossier.css:637",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "머리말: 에듀영 유학 계획 · 2026년 12월 10일 작성 / 꼬리말: 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요. 에듀영 브리즈번 본사 (+61) 07 3012 7200"
+  },
+  {
+    "slug": "dossier",
+    "quote": "데모 실제 AI가 아닌 예시 응답 · 데모 계획서예요. 상담사가 이 내용을 받지 않았어요.",
+    "location": "PDF p.6 last line (what a parent reads on paper); index.html:116 not hidden in print",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 — 인쇄 꼬리말은 위 하우스 문구)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "방금 고친 조건: 도시: 브리즈번 → 골드코스트 / 방금 고친 곳 / 체크는 이 브라우저에만 저장돼요.",
+    "location": "PDF p.1, p.2, p.5 — screen-only edit state on paper; js/dossier-home.js:41, js/dossier-core.js:416, :378",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "delete",
+    "replacement": "(인쇄에서 숨기기)"
+  },
+  {
+    "slug": "guide",
+    "quote": "내 여정에서 상담사에게 보낼 항목을 하나씩 고르고 … 데모라서 실제로 전송되지 않아요.",
+    "location": "consult.html <meta description> + og:description — sites/guide/consult.html:7,14",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "내 여정에서 상담사에게 보낼 항목을 고르고, 보내기 전에 상담사가 볼 내용을 확인하세요. 상담과 학교 지원은 무료예요."
+  },
+  {
+    "slug": "guide",
+    "quote": "검색과 AI 답변(데모)으로 정리한 내 여정: 목표, 선택지, 비교표 …",
+    "location": "journey.html <meta description> + og:description — sites/guide/journey.html:7,14",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "유미 AI와 정리한 나의 유학 계획: 목표, 선택지, 비교표, 준비 일정, 확인할 것. 조건을 바꾸면 바로 다시 계산되고, 연락처 없이 저장·인쇄할 수 있어요."
+  },
+  {
+    "slug": "guide",
+    "quote": "등록한 뒤 내 여정이 이어지는 학생 포털 미리보기. … 데모 계정이에요.",
+    "location": "portal.html <meta description> + og:description — sites/guide/portal.html:7,14",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "등록한 뒤 나의 유학 계획이 이어지는 학생 포털. 학교 비교를 검토하고 서류와 상담 일정을 확인해요."
+  },
+  {
+    "slug": "guide",
+    "quote": "검색어를 바탕으로 한 AI 답변(데모)과 관련 가이드 결과. AI 답변은 실제 AI가 아닌 예시 응답이에요.",
+    "location": "search.html <meta description> + og:description — sites/guide/search.html:7,14",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "질문에 맞춘 유미 AI의 답변과 관련 가이드. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "EduYoung 호주 유학 안내 — 도시·공부·준비 단계 가이드와 검색 / 포털 미리보기 — 내 여정 계정 · EduYoung / “…” 검색 결과 — EduYoung 호주 유학 안내",
+    "location": "<title> on index.html:6, consult.html:6, journey.html:6, portal.html:6, search.html:6; script titles assets/js/answer.js:315, journey.js:216,263",
+    "type": "meta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "호주 유학 안내 | 에듀영 EduYoung · 상담사에게 보내기 전에 확인해 주세요 | 에듀영 EduYoung · 나의 유학 계획 | 에듀영 EduYoung · 학생 포털 | 에듀영 EduYoung · 검색 결과 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "guide",
+    "quote": "AI 답변은 데모예요 · 실제 AI가 아닌 예시 응답",
+    "location": "Homepage hero, directly under the search box, first viewport desktop + mobile — `#q-meta .demo-flag`, sites/guide/index.html:154 (LIVE d-01, m-01)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "입력한 내용은 이 기기 밖으로 전송되지 않아요",
+    "location": "Homepage hero under search box — `#q-meta`, sites/guide/index.html:154",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "guide",
+    "quote": "자주 찾는 질문",
+    "location": "Homepage hero sample prompts heading — `.popular h2`, sites/guide/index.html:157 (claims frequency that was never measured)",
+    "type": "false-state",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이렇게 물어보셔도 돼요"
+  },
+  {
+    "slug": "guide",
+    "quote": "사람과 먼저 이야기하고 싶다면 … [상담사 연결] / 사람과 확인하고 싶다면 … [상담사 연결] / [상담사에게 보내기] / [상담사에게 다음 단계 묻기] / [상담사 연결로 이동] / 사람과 확인하기",
+    "location": "Header CTA index.html:108 (all pages); home service sign index.html:167-169; search rail search.html:177-179; plan journey.js:221, journey.js:151; reply note answer.js:237; guide pages \"사람과 확인하기\" (e.g. guides/city/melbourne.html:255)",
+    "type": "inconsistent-term",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "직접 상담 경로는 어디서나 \"상담사와 바로 이야기하기\"; 계획에서 넘기는 버튼은 \"이 계획을 상담사에게 보내기\""
+  },
+  {
+    "slug": "guide",
+    "quote": "확인 필요 항목부터 정리해요 — 도착한 뒤에도 현지에서 도와요",
+    "location": "Home service steps, step 3 — `.service-steps li:nth-child(3)`, sites/guide/index.html:173 (sub-line does not explain the title)",
+    "type": "human-touch-assertion",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "확인 필요 항목부터 정리해요 — 학교 확인·상담사 확인 표시가 붙은 항목부터 첫 상담에서 함께 봐요"
+  },
+  {
+    "slug": "guide",
+    "quote": "샘플 수치 — 비교를 돕는 예시 금액이에요. 실제 학비가 아니에요.",
+    "location": "Home \"이 안내서를 읽는 법\" legend — sites/guide/index.html:229",
+    "type": "sample-data",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "학비 확인 필요 — 학비는 학교와 과정마다 달라요. 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "이 사이트의 AI 답변 — 데모 · 실제 AI가 아닌 예시 응답이에요",
+    "location": "Home \"EduYoung은 이런 곳이에요\" fact list — sites/guide/index.html:241",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "AI 상담사 — 유미 AI · 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요"
+  },
+  {
+    "slug": "guide",
+    "quote": "비자·법적 질문 — 이 사이트는 답하지 않고 상담사가 확인해요",
+    "location": "Mega menu \"준비 단계\" panel on every page — sites/guide/index.html:77 (same block in every page header)",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "비자·법적 질문 — 이민 담당 상담사가 확인해요"
+  },
+  {
+    "slug": "guide",
+    "quote": "포털 미리보기 — 등록 후 내 여정이 이어지는 계정 화면",
+    "location": "Mega menu \"상담\" panel index.html:93 + footer menu on all pages (e.g. index.html:256) + portal breadcrumb/h1 portal.html:6,141",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "학생 포털 — 등록하면 나의 유학 계획이 이어지는 계정"
+  },
+  {
+    "slug": "guide",
+    "quote": "예: 멜버른 회계 3월 (hero) / 예: 브리즈번 간호 영어 (header) / 궁금한 것을 그대로 적어 보세요 (mobile nav) · label \"호주 유학 질문 검색\" · button \"검색\"",
+    "location": "placeholders `#q` index.html:150, `#hsearch-q` index.html:104, `#mnav-q` index.html:115, `#rq` search.html:145; sr-only label index.html:147",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "Hero/refine box: placeholder \"유미에게 물어보세요. 도시·전공·시작 시기·예산을 함께 적으면 더 정확해요.\" · label \"유미에게 보낼 질문\" · button \"물어보기\". Header search stays \"가이드 검색\"."
+  },
+  {
+    "slug": "guide",
+    "quote": "AI 답변 | 데모 · 실제 AI가 아닌 예시 응답",
+    "location": "Search page reply header — `.answer__bar .demo-flag`, sites/guide/search.html:154-155 (LIVE d-30, every reply)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "헤더: \"유미 AI 답변\" (플래그 삭제; AI 고지는 입력창 옆 한 줄: \"유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요.\")"
+  },
+  {
+    "slug": "guide",
+    "quote": "이 답변은 이 기기에만 저장돼요. 전송되지 않아요.",
+    "location": "Search reply footer — `.answer__foot`, sites/guide/search.html:161",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "guide",
+    "quote": "비용은 학교·과정·도시마다 차이가 커요. 여정표에는 비교용 샘플 수치만 보여 드리고, 실제 학비는 학교 확인 후 상담사가 알려 드려요.",
+    "location": "shared/ey-engine.js:341 (rendered as the first note in the reply to the nursing/budget question, search.html; LIVE d-30)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "35,000호주달러에 생활비도 포함된 금액인가요? 브리즈번과 골드코스트의 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "(budget never acknowledged) 간호를 공부하려고 해요. … 시작은 2027년 7월이에요. … — no mention of 35,000호주달러 or which city fits it",
+    "location": "Reply \"이렇게 이해했어요\" sentence — assets/js/answer.js:93-105; budget not parsed by shared/ey-engine.js respond() :322-371 (LIVE d-05, d-31)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "…첫해 예산은 35,000호주달러예요. + 질문: \"35,000호주달러에 생활비도 포함된 금액인가요?\""
+  },
+  {
+    "slug": "guide",
+    "quote": "도시만 알려 주시면 여정 초안을 만들 수 있어요. … 도시는 아직 정하지 않았어요.",
+    "location": "Reply lead answer.js:122 + sentence answer.js:95 — shown although the user named 브리즈번 and 골드코스트 (LIVE d-30)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "도시는 브리즈번과 골드코스트 중에서 고민 중이에요. / 어느 도시로 먼저 계획을 만들어 볼까요? 다른 도시로 바꿔 비교할 수 있어요."
+  },
+  {
+    "slug": "guide",
+    "quote": "영어 점수는 아직 몰라요. → 더 정확하게: 지금 영어 점수가 있어요? … 없으면 \"점수 없음\"을 고르세요. → 영어 점수를 몰라서 영어 과정이 필요한 경우를 앞에 두었어요.",
+    "location": "answer.js:99 (sentence), answer.js:24 (re-asks), answer.js:268 (draft hint) — user had said \"영어 시험은 아직 안 봤어요\" (LIVE d-05, nurse-transcript)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요 / 영어 점수가 아직 없어서 영어 과정을 먼저 하는 길을 앞에 두었어요. 시험 점수가 나오면 순서가 바뀔 수 있어요."
+  },
+  {
+    "slug": "guide",
+    "quote": "간호를 공부하려고 해요. … 현재 상황은 아직 몰라요.",
+    "location": "Reply sentence — field label shared/ey-engine.js:43 (\"간호\"), answer.js:100 (user-voice sentence says the user does not know their own situation)",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "간호학을 공부하려고 해요. … 지금 상황(졸업·재학·직장)은 아직 적지 않았어요."
+  },
+  {
+    "slug": "guide",
+    "quote": "도시을(를) 골드코스트(으)로 바꿨어요. / …(으)로 반영했어요. / 방금 답에서 영어을(를) 찾지 못했어요.",
+    "location": "aria-live status answer.js:180, answer.js:213; visible hint answer.js:254 (LIVE d-06 status)",
+    "type": "awkward-particle",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "도시를 골드코스트로 바꿨어요. / 간호학·2027년 7월 시작을 반영했어요. / 방금 답에서 영어 점수를 찾지 못했어요. (use the existing G.josa helper)"
+  },
+  {
+    "slug": "guide",
+    "quote": "2027년 3월 시작은 빠듯해요. / 2027년 3월까지 약 3개월 남아 일정이 빠듯해요. 지원·서류·비자 준비 기간을 고려해 다음 입학 시기도 함께 비교할게요.",
+    "location": "Spot-check reply: answer.js:116 + shared/ey-engine.js:349, stacked in one box (LIVE d-18)",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "2027년 3월까지 약 3개월 남았어요. 지원·서류·비자 준비를 생각하면 빠듯해서 다음 입학 시기도 함께 보여 드릴게요."
+  },
+  {
+    "slug": "guide",
+    "quote": "여정 초안 · 금액은 샘플 수치",
+    "location": "Draft preview badge — `.preview__head .mark--sample`, assets/js/answer.js:265 (LIVE d-07)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "계획 초안 · 학비 확인 필요"
+  },
+  {
+    "slug": "guide",
+    "quote": "비자 가능 여부나 조건은 이 데모가 판단하지 않아요. 질문을 기록해 두고, 상담을 요청하면 이민 담당 상담사가 직접 확인해요.",
+    "location": "shared/ey-engine.js:339 (route note rendered in the reply when a visa question is typed; source read, not triggered in the LIVE journeys)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비자 가능 여부와 조건은 유미가 판단하지 않아요. 질문을 남겨 두면 이민 담당 상담사가 직접 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "궁금한 것을 검색하면 AI 답변(데모)이 여정 초안을 만들어요.",
+    "location": "Journey empty state — assets/js/journey.js:265 (LIVE d-22)",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "궁금한 것을 물어보면 유미 AI가 계획 초안을 만들어 드려요. 저장하면 여기에서 조건을 바꿔 보고 인쇄할 수 있어요."
+  },
+  {
+    "slug": "guide",
+    "quote": "데모 여정표",
+    "location": "Plan header kicker — `.jhead__kicker .demo-flag`, assets/js/journey.js:217 (LIVE d-08; also printed, PDF p.1)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "delete",
+    "replacement": "(삭제 — 개인 제목이 대신함: \"나의 골드코스트 간호학 유학 계획\")"
+  },
+  {
+    "slug": "guide",
+    "quote": "데모 여정표예요. 금액은 샘플 수치이고, 입학·비자 요건은 학교와 상담사가 확인해요.",
+    "location": "Plan closing note — shared/ey-engine.js:660 rendered by journey.js:224 (LIVE d-08; PDF p.5)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "골드코스트 간호 여정 / 멜버른 회계 여정",
+    "location": "Plan h1, portal h1, consult source line — assets/js/site.js:52 (journeyTitle)",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "나의 골드코스트 간호학 유학 계획 / 나의 멜버른 회계학 유학 계획"
+  },
+  {
+    "slug": "guide",
+    "quote": "샘플 비용: 영어 과정 주당 A$4xx~5xx + 학사 연간 A$3x,xxx~4x,xxx 샘플 수치 (also A$1x,xxx~2x,xxx, A$4x,xxx~5x,xxx, A$2x,xxx~3x,xxx, 홈스테이 주당 A$3xx~4xx)",
+    "location": "Option cards — assets/js/journey.js:96 ← shared/ey-engine.js:394-497; same strings in portal review portal.js:54 (LIVE d-08, d-15; PDF p.2)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비: 학교 확인 필요 (team-invented masked ranges — remove the number entirely)"
+  },
+  {
+    "slug": "guide",
+    "quote": "비교표 column \"샘플 비용\" · cell badge \"샘플 수치\" · note \"금액은 비교를 돕는 샘플 수치이고 실제 학비가 아니에요.\"",
+    "location": "Compare table — shared/ey-engine.js:600,608; assets/js/journey.js:114,118 (LIVE d-08; PDF p.2)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "Column \"학비\"; cell \"학교 확인 필요\"; note \"2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요. 기간과 입학 조건은 학교마다 달라요.\""
+  },
+  {
+    "slug": "guide",
+    "quote": "학비와 생활비 — 여정표의 금액은 비교용 샘플이에요.",
+    "location": "\"확인할 것\" list — shared/ey-engine.js:628 (LIVE d-08; PDF p.4)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비와 생활비 — 학비 확인 필요. 35,000호주달러에 생활비도 포함된 금액인가요? (예산을 적은 경우)"
+  },
+  {
+    "slug": "guide",
+    "quote": "사립보다 학비 부담이 낮은 편(샘플 수치 · 실제 학비 아님) / 학비가 높은 편(샘플 수치 · 실제 학비 아님)",
+    "location": "School-plan pros/cons — shared/ey-engine.js:479,488 (source; renders in the Gold Coast parent journey)",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "사립보다 학비 부담이 낮은 편(학비 확인 필요) / 학비가 높은 편(학비 확인 필요)"
+  },
+  {
+    "slug": "guide",
+    "quote": "좋은 점: 지금 점수로 시작할 수 있는 길",
+    "location": "Option 1 pros, shown while English = \"점수 없음\" — shared/ey-engine.js:392 (LIVE d-08, p2-journey-before)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없이 시작할 수 있는 길"
+  },
+  {
+    "slug": "guide",
+    "quote": "생활 상상하기: 해변이 생활권 안에 있는 도시, 아이의 등굣길이 짧은 동네",
+    "location": "Plan \"생활 상상하기\" for an adult nursing student — shared/ey-engine.js:682 → journey.js:158 (LIVE d-08; PDF p.4)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "해변이 생활권 안에 있는 도시 (아이 관련 문구는 조기유학 계획에서만)"
+  },
+  {
+    "slug": "guide",
+    "quote": "내가 정할 것: 영어 점수를 몰라 영어 과정 필요 여부가 불확실해요.",
+    "location": "\"확인할 것\" list — shared/ey-engine.js:636 (LIVE d-08; PDF p.4)",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요"
+  },
+  {
+    "slug": "guide",
+    "quote": "이 여정표가 기준으로 삼은 조건이에요. 비어 있는 칸은 조건 바꾸기에서 정할 수 있어요.",
+    "location": "Plan \"목표\" lede — assets/js/journey.js:90 (also printed on paper, PDF p.1)",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이 계획의 기준이 된 조건이에요."
+  },
+  {
+    "slug": "guide",
+    "quote": "내 여정 / 여정표 / 여정 초안 / 여정 요약 / 여정",
+    "location": "Site-wide: nav index.html:107, answer.js:265, journey.js:90, shared/ey-engine.js:303 (\"여정표를 만들까요\"), consult.html:151",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "One term: \"나의 유학 계획\" (nav \"내 유학 계획\"), draft = \"계획 초안\"; prewritten examples = \"여정표 예시\""
+  },
+  {
+    "slug": "guide",
+    "quote": "도시가 브리즈번에서 골드코스트(으)로 바뀌어 생활 묘사와 연결된 가이드가 바뀌었어요.",
+    "location": "\"바뀐 점\" box after recalculation — assets/js/journey.js:186 (LIVE p2-journey-recalc-city)",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "도시가 브리즈번에서 골드코스트로 바뀌어 생활 묘사와 연결된 가이드를 바꿨어요."
+  },
+  {
+    "slug": "guide",
+    "quote": "한꺼번에 챙길 일 1가지 · 일반적인 순서로는 이미 지난 단계예요. 지금 시작하면 돼요: 과정·학교 비교.",
+    "location": "Timeline overdue row — assets/js/journey.js:130 (LIVE d-08)",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "지금 바로 할 일: 과정·학교 비교"
+  },
+  {
+    "slug": "guide",
+    "quote": "상담사에게 보낼 내용을 직접 고르세요",
+    "location": "Consult h1 + title — sites/guide/consult.html:6,142 (also mega-menu \"보낼 내용은 직접 고르세요\" index.html:88)",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사에게 보내기 전에 확인해 주세요"
+  },
+  {
+    "slug": "guide",
+    "quote": "데모예요. 이 화면에서 보내기를 눌러도 실제로 전송되지 않고, 상담사가 내용을 받지 않아요. 연락처는 저장하지도 않아요.",
+    "location": "Consult header box — `.chead .demo-box`, sites/guide/consult.html:144 (LIVE d-11)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "guide",
+    "quote": "1. 공유할 항목",
+    "location": "Consult fieldset legend — sites/guide/consult.html:149",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "1. 함께 보낼 내용 고르기"
+  },
+  {
+    "slug": "guide",
+    "quote": "3. 연락처 (선택 · 데모 입력) / 비워 두어도 돼요. 적어도 이 기기에 저장되지 않고 어디에도 전송되지 않아요.",
+    "location": "Consult fieldset 3 — sites/guide/consult.html:166-167 (LIVE d-11)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "3. 연락처 (선택) / 비워 두어도 돼요. 적은 연락처는 상담 요청과 함께 담당 상담사에게 전달돼요."
+  },
+  {
+    "slug": "guide",
+    "quote": "데모로 보내 보기",
+    "location": "Consult submit button — `form[data-cform] button[type=submit]`, sites/guide/consult.html:174 (LIVE d-11)",
+    "type": "prototype-instruction",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "이 내용으로 상담 요청하기"
+  },
+  {
+    "slug": "guide",
+    "quote": "보낼 준비가 끝났어요 / 데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요. 입력한 연락처는 저장하지 않았어요.",
+    "location": "Post-submit panel — assets/js/consult.js:57-58 + shared/ey-engine.js:726 (DEMO_NOTICE) (LIVE d-13)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "End the prototype flow on the pre-submission screen; move the \"nothing is sent\" notice to the comparison index. Real service only: \"상담 요청을 보냈어요. 담당 상담사가 이 계획을 보고 연락드려요.\""
+  },
+  {
+    "slug": "guide",
+    "quote": "실제 서비스라면 다음에 일어나는 일",
+    "location": "Post-submit heading — assets/js/consult.js:60 (LIVE d-13)",
+    "type": "prototype-instruction",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "보낸 뒤에는"
+  },
+  {
+    "slug": "guide",
+    "quote": "등록했다고 보고 포털 미리보기로 이어가기",
+    "location": "Post-submit primary button — assets/js/consult.js:61 (LIVE d-13)",
+    "type": "prototype-instruction",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 — 검토용 링크는 비교 인덱스로) 실제 서비스: \"학생 포털 열기\""
+  },
+  {
+    "slug": "guide",
+    "quote": "상담과 학교 지원은 무료예요. (×4 on one screen: lede, \"보낸 뒤에는\" step 3, \"포털로 이어가기\", footer)",
+    "location": "sites/guide/consult.html:143,194,215; shared/ey-engine.js:722; ~50 occurrences site-wide",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "delete",
+    "replacement": "(lede에 한 번만 남기고 나머지 삭제)"
+  },
+  {
+    "slug": "guide",
+    "quote": "처음에는 아무것도 선택되어 있지 않아요.",
+    "location": "Consult lede — sites/guide/consult.html:143",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "delete",
+    "replacement": "(삭제 — 체크박스가 이미 보여 줌)"
+  },
+  {
+    "slug": "guide",
+    "quote": "데모 계정 · 실제 등록 아님 / 상담 요청 없이 미리보기",
+    "location": "Portal header meta — assets/js/portal.js:27 (LIVE d-14)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "delete",
+    "replacement": "(삭제) 대신: \"나의 유학 계획 · 학생 포털\""
+  },
+  {
+    "slug": "guide",
+    "quote": "여권 사본 — 완료 / 최종 학교 성적·졸업 서류(영문) — 상담사가 검토 중이에요 · 상담사 검토 중 / 서류 2개 남았어요 · 1개 완료 · 1개 검토 중",
+    "location": "Portal docs tab + overview card — shared/ey-engine.js:744-745 → portal.js:43,63 (LIVE d-14, d-15); nothing was uploaded and no adviser exists",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "여권 사본 — 아직 올리지 않았어요 / 서류 5개 · 아직 올린 서류가 없어요"
+  },
+  {
+    "slug": "guide",
+    "quote": "상태는 데모 예시예요. 실제 업로드는 하지 않아요.",
+    "location": "Portal docs intro — assets/js/portal.js:63 (LIVE d-15)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "계획에 맞춰 준비할 서류예요."
+  },
+  {
+    "slug": "guide",
+    "quote": "상담사 메시지 (데모 예시) — 공유해 주신 여정표 잘 봤어요. 확인 필요 항목부터 같이 정리해요. — 실제 상담사가 보낸 메시지가 아니에요.",
+    "location": "Portal overview message — assets/js/portal.js:45 + shared/ey-engine.js:762 (LIVE d-14)",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "상담사 메시지가 오면 여기에 보여요."
+  },
+  {
+    "slug": "guide",
+    "quote": "데모 시간이에요. 실제 예약이 아니에요.",
+    "location": "Portal \"첫 상담\" card + appointment tab — shared/ey-engine.js:760 → portal.js:44,69 (LIVE d-14, d-17)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "편한 시간을 고르면 상담사가 확인한 뒤 확정해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "12월 11일(금) 오전 10시 · 한국 시간 기준로 요청했다고 표시했어요. 데모라서 실제 예약은 되지 않아요.",
+    "location": "Portal appointment confirmation — assets/js/portal.js:72 (LIVE d-17; wrong particle \"기준로\")",
+    "type": "awkward-particle",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "12월 11일(금) 오전 10시(한국 시간)를 골랐어요. 상담사가 확인한 뒤 확정해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "영어 과정 → 간호학 학사(으)로 표시했어요. 실제 서비스라면 상담사가 첫 상담 전에 이 표시를 봐요. 데모라서 전송되지 않아요.",
+    "location": "Portal review confirmation — assets/js/portal.js:59 (LIVE d-16)",
+    "type": "prototype-instruction",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "‘영어 과정 → 간호학 학사’를 골랐어요. 상담사가 첫 상담 전에 참고해요."
+  },
+  {
+    "slug": "guide",
+    "quote": "질문을 그대로 검색하면 AI 답변(데모)이 내 여정 초안을 만들어요.",
+    "location": "Guide \"…로 물어보기\" box ×7 — guides/city/brisbane.html:249, gold-coast.html:250, melbourne.html:250, guides/steps.html:262, study/english.html:245, study/school.html:269, study/university.html:277 (LIVE d-21, m-07)",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "질문을 그대로 적으면 유미 AI가 계획 초안을 만들어 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "검색창에 원하는 시작 시기를 적으면 AI 답변(데모)이 이 순서대로 내 여정 초안을 만들어 줘요.",
+    "location": "guides/steps.html:201 (LIVE d-21)",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "원하는 시작 시기를 적으면 유미 AI가 이 순서대로 계획 초안을 만들어 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "…처럼 적으면 AI 답변(데모)이 과정 후보와 확인할 항목을 정리해 줘요.",
+    "location": "guides/study/index.html:170",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "…처럼 적으면 유미 AI가 과정 후보와 확인할 항목을 정리해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "샘플 수치 — 비교를 돕는 예시 금액이에요. 실제 학비가 아니고, 가이드 본문에는 되도록 쓰지 않아요.",
+    "location": "Guides index legend — guides/index.html:187 (LIVE d-21; editorial-policy note)",
+    "type": "design-intent",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "학비 확인 필요 — 학비는 학교와 과정마다 달라요. 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "데모 사이트예요. AI 답변은 실제 AI가 아닌 예시 응답이고, 입력한 내용은 이 기기 밖으로 전송되지 않아요. 금액은 비교용 샘플 수치이며 입학·비자 요건은 학교와 상담사가 확인해요.",
+    "location": "Footer on all 15 pages — index.html:259, consult.html:222, journey.html:157, portal.html:157, search.html:203, guides/index.html:209, guides/steps.html:284, guides/city/index.html:204, brisbane.html:271, gold-coast.html:272, melbourne.html:272, guides/study/index.html:186, english.html:267, school.html:291, university.html:300",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "…상담과 학교 지원은 무료이고, 도착한 뒤에도 현지에서 도와요.",
+    "location": "Footer brand line on all pages (e.g. index.html:252) — repeats the hero/service sign wording",
+    "type": "repeated-pattern",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "Young Education Centre Pty Ltd · 1998년 브리즈번에서 시작한 유학 상담 기관이에요. 에듀영 브리즈번 본사 (+61) 07 3012 7200"
+  },
+  {
+    "slug": "guide",
+    "quote": "EduYoung 호주 유학 안내 · 데모 여정표 · 인쇄일 12월 10일 · 금액은 샘플 수치이며 입학·비자 요건은 학교와 상담사가 확인해요.",
+    "location": "Print header `.print-only` — assets/js/journey.js:222 (LIVE print emulation; PDF p.1 d-10-journey-print.pdf)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "에듀영 유학 계획 · 2026년 12월 10일 작성"
+  },
+  {
+    "slug": "guide",
+    "quote": "데모 여정표예요. 금액은 샘플 수치이고, 입학·비자 요건은 학교와 상담사가 확인해요. (last line on paper; no office contact)",
+    "location": "Print footer — shared/ey-engine.js:660 (PDF p.5)",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요. 에듀영 브리즈번 본사 (+61) 07 3012 7200"
+  },
+  {
+    "slug": "guide",
+    "quote": "비어 있는 칸은 조건 바꾸기에서 정할 수 있어요 / 일정 거꾸로 계산하기 / (guides/city/gold-coast.html#overview) / 저장됨 · 12월 10일",
+    "location": "On paper: UI references and raw relative link paths — journey.js:90,135,163-172,217 (PDF p.1,4,5)",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "delete",
+    "replacement": "(인쇄에서는 화면 조작 안내와 상대 경로 삭제; 링크는 전체 주소로 또는 생략)"
+  },
+  {
+    "slug": "route",
+    "quote": "호주 유학 경로 플래너 · EduYoung (데모)",
+    "location": "<title> · sites/route/index.html:7",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "호주 유학 계획 세우기 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "route",
+    "quote": "상황을 적으면 호주 유학 경로표가 바로 계산되는 EduYoung 데모 플래너. 가정을 고치면 기간, 샘플 비용대, 확인할 질문이 다시 계산돼요. …",
+    "location": "meta description · sites/route/index.html:8",
+    "type": "meta",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "도시·전공·시작 시기를 적으면 유미가 호주 유학 계획을 정리해 드려요. 조건을 바꾸면 기간과 준비 일정, 확인할 질문이 바로 바뀌고, 연락처 없이 저장·인쇄할 수 있어요."
+  },
+  {
+    "slug": "route",
+    "quote": "이 페이지는 질문을 적으면 유학 계획 초안을 보여 주는 데모로, 자바스크립트가 필요해요.",
+    "location": "<noscript> · sites/route/index.html:127",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "이 페이지는 자바스크립트가 켜져 있어야 유학 계획을 보여 드릴 수 있어요. 상담사와 바로 이야기하기: 에듀영 브리즈번 본사 (+61) 07 3012 7200"
+  },
+  {
+    "slug": "route",
+    "quote": "데모 · 실제 AI가 아닌 예시 응답 (모바일: 데모 · 예시 응답)",
+    "location": "header p#demo-badge, first viewport desktop+mobile · sites/route/index.html:40",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "(헤더에서 삭제, 비교 인덱스로 이동) 컴포저 옆 1회: 유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요."
+  },
+  {
+    "slug": "route",
+    "quote": "유미 AI 실제 AI가 아닌 예시 응답",
+    "location": "chat head span.chat__demo, visible ≤479px (mobile first viewport) · sites/route/index.html:69, css/route.css:669",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "유미 AI (뒤 문구 삭제)"
+  },
+  {
+    "slug": "route",
+    "quote": "경로 A 아직 비어 있어요 / 상황을 적으면 경로가 계산돼요 / 계산 전 / 도시 ? · 분야 ? · 시작 ? / 오늘 2026.12 … 준비 — 시작 — 과정 — 그다음 —",
+    "location": "right pane empty slip article.slip--empty, first viewport desktop · sites/route/js/route.js:538,565,568-574,609-611",
+    "type": "describes-ui",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "(빈 표 대신) 상황을 알려 주시면 여기에 나의 유학 계획이 정리돼요. 도시·전공·시작 시기·예산을 함께 적으면 더 정확해요."
+  },
+  {
+    "slug": "route",
+    "quote": "상담사와 직접 상담 신청 / 상담 신청 (모바일) / 상담 요청 (탭) / 상담 (하단 탭)",
+    "location": "header a.btn--human, nav .views__tab, nav.tabs, reply actions · sites/route/index.html:43,55-57,106; js/route.js:318,330",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사와 바로 이야기하기 (모든 위치 동일)"
+  },
+  {
+    "slug": "route",
+    "quote": "대화와 경로표를 모두 지우고 처음부터 시작할까요? 이 기기에 저장된 데모 기록도 지워져요.",
+    "location": "confirm() on 처음부터 · sites/route/js/route.js:1069",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "대화와 계획을 모두 지우고 처음부터 시작할까요? 이 기기에 저장된 기록도 함께 지워져요."
+  },
+  {
+    "slug": "route",
+    "quote": "어디서, 무엇을, 언제 시작하고 싶은지 한두 문장으로 적어 주세요.",
+    "location": "first Yumi message li.msg--intro (no greeting, no AI identity) · sites/route/js/route.js:254",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "안녕하세요! 에듀영 AI 상담사 유미예요. 어느 도시에서, 무엇을, 언제 시작하고 싶은지 편하게 적어 주세요."
+  },
+  {
+    "slug": "route",
+    "quote": "기간, 샘플 비용, 확인할 질문이 담긴 경로표가 바로 나와요. 연락처 없이 저장·인쇄할 수 있고, 계산에 쓴 가정은 언제든 눌러서 고칠 수 있어요.",
+    "location": "first Yumi message, 2nd paragraph · sites/route/js/route.js:255",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "알려 주시면 기간과 준비 일정, 확인할 질문을 바로 정리해 드려요. 연락처 없이 저장·인쇄할 수 있어요."
+  },
+  {
+    "slug": "route",
+    "quote": "예시로 시작",
+    "location": "p.starters__k · sites/route/js/route.js:430",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이렇게 물어보셔도 돼요"
+  },
+  {
+    "slug": "route",
+    "quote": "placeholder \"예: 경영학을 졸업했고, 내년 3월쯤 멜버른에서 회계를 공부하고 싶어요\" · label \"상황이나 질문 입력\" · send aria-label \"보내기\"",
+    "location": "textarea#composer-input, label.sr-only, button.composer__send · sites/route/index.html:74-78",
+    "type": "a11y-label",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "placeholder: 유미에게 물어보세요. 도시·전공·시작 시기·예산을 함께 적으면 더 정확해요. · aria-label: 유미에게 보낼 질문 · 버튼: 물어보기"
+  },
+  {
+    "slug": "route",
+    "quote": "입력한 내용은 이 기기에만 저장돼요. 어디에도 전송되지 않아요.",
+    "location": "p#composer-hint (desktop only; hidden on mobile by css/route.css:606) · sites/route/index.html:83",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate+replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요. (모바일에서도 표시)"
+  },
+  {
+    "slug": "route",
+    "quote": "골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 경로표를 만들까요? 나중에 바꿔서 비교할 수 있어요.",
+    "location": "reply to mandatory nursing question (LIVE, desktop+mobile) · shared/ey-engine.js:303 via js/route.js:243",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "브리즈번과 골드코스트를 둘 다 놓고 볼게요. 간호학, 2027년 7월 개강 여부 확인 중, 첫해 예산 35,000호주달러로 적어 두었어요. 35,000호주달러에 생활비도 포함된 금액인가요?"
+  },
+  {
+    "slug": "route",
+    "quote": "(입력: \"영어 시험은 아직 안 봤어요\") → 칩 \"영어 정하기\", 질문 \"지금 영어 점수가 있어요? 없으면 ‘점수 없음’을 골라도 돼요.\" 3회 반복",
+    "location": "reply ask + #chips [data-key=english] (LIVE) · js/route.js:40; parser shared/ey-engine.js:259",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요 (칩에 바로 반영하고 같은 질문은 다시 묻지 않기)"
+  },
+  {
+    "slug": "route",
+    "quote": "[샘플 수치] 학비는 학교·과정·도시마다 차이가 커요. 경로표 금액은 비교용 샘플 수치이고, 실제 금액은 학교 확인 후 상담사가 알려 드려요.",
+    "location": "reply note.note--info (label 샘플 수치), first block after the nursing question (LIVE) · js/route.js:327,428",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "[학비 확인 필요] 학비는 학교·과정·도시마다 차이가 커요. 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "route",
+    "quote": "가정에 적음",
+    "location": "reply p.tokens__k + ul aria-label · js/route.js:427",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이렇게 이해했어요"
+  },
+  {
+    "slug": "route",
+    "quote": "(입력: \"생활비까지 포함하면 어느 쪽이 나아요?\") → 같은 샘플 수치 안내를 그대로 반복 + 영어 점수 질문",
+    "location": "follow-up reply (LIVE) · js/route.js:327,353-354",
+    "type": "repeated-pattern",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "생활비는 도시와 숙소 형태에 따라 차이가 커서 담당 상담사가 함께 확인해 드려요. 35,000호주달러에 생활비도 포함된 금액인가요?"
+  },
+  {
+    "slug": "route",
+    "quote": "이 문장에서는 도시·분야·시기를 찾지 못했어요. ‘멜버른에서 회계, 내년 3월’처럼 적어 주시면 바로 경로표에 넣을게요.",
+    "location": "reply to \"그럼 집값은요?\" (LIVE) · js/route.js:314",
+    "type": "engine-description",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "집값 같은 생활비는 지역과 숙소 형태에 따라 달라서 담당 상담사가 확인해 드려요. 상담사에게 물을 질문으로 적어 둘게요."
+  },
+  {
+    "slug": "route",
+    "quote": "이 데모는 아직 알아듣는 표현이 많지 않아요. 아래에서 골라 주셔도 돼요.",
+    "location": "reply to \"기숙사도 있나요?\" (LIVE) · js/route.js:315",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "제가 정확히 이해하지 못했어요. 아래에서 골라 주시거나 ‘상담사와 바로 이야기하기’를 눌러 주세요."
+  },
+  {
+    "slug": "route",
+    "quote": "글로 설명하기 어렵다면 상담을 신청해 보세요. 지금까지 적은 내용 중 보낼 것만 고르면 돼요. [상담사와 직접 상담 신청]",
+    "location": "3rd no-match reply · js/route.js:317-318",
+    "type": "repetitive-cta",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "글로 설명하기 어려우면 상담사와 이야기해 보세요. 보낼 내용은 직접 고를 수 있어요. [상담사와 바로 이야기하기]"
+  },
+  {
+    "slug": "route",
+    "quote": "비자 조건은 이 데모가 판단하지 않아요. / 학업 중 일할 수 있는 범위는 … 이 데모가 답하지 않아요.",
+    "location": "reply note.note--route (visa/work intent; source, not triggered live) · js/route.js:325; also shared/ey-engine.js:339",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비자 조건은 개인 상황에 따라 달라서 이민 담당 상담사가 직접 확인해 드려요. 질문은 ‘상담사에게 물을 것’에 적어 두었어요."
+  },
+  {
+    "slug": "route",
+    "quote": "데모 기준 가장 이른 시작은 …이에요.",
+    "location": "plan \"왜 이 경로인가요\" when start = 가능한 빨리 · js/route.js:231",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "‘가능한 빨리’로 적어 주셔서 …을 기준으로 계산했어요(학교 확인 필요)."
+  },
+  {
+    "slug": "route",
+    "quote": "…빠듯해요. 경로표의 빗금 친 줄에서 다른 시작 시기로 다시 계산할 수 있어요.",
+    "location": "reply note.note--warn (spot-check, LIVE) · js/route.js:343",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "…빠듯해요. 아래에서 다른 시작 시기를 고르면 준비 일정을 다시 짜 드려요."
+  },
+  {
+    "slug": "route",
+    "quote": "그 줄은 비워 둘게요. 나중에 가정을 눌러 채워도 돼요.",
+    "location": "reply after 건너뛰기 · js/route.js:307",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "이 항목은 비워 둘게요. 나중에 언제든 채울 수 있어요."
+  },
+  {
+    "slug": "route",
+    "quote": "빗금 친 달은 이 데모의 준비 기간보다 가까워서 빠듯해요.",
+    "location": "chip editor p#editor-note (start), desktop popover + mobile sheet (LIVE) · js/route.js:904",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "빗금 친 달은 준비 기간이 빠듯한 시기예요. 학교별 마감은 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "route",
+    "quote": "직접 수정 · 도시 없음 → 골드코스트 / 경로표를 다시 계산했어요",
+    "location": "sys message li.msg--sys after edit (LIVE) · js/route.js:386,392",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "도시를 골드코스트로 바꿨어요 · 계획을 다시 정리했어요"
+  },
+  {
+    "slug": "route",
+    "quote": "계산에 쓴 가정  ● 대화에서  ○ 직접 수정",
+    "location": "h2#assume-title + CSS ::after legend · index.html:90; css/route.css:246",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "계획에 반영한 내 상황"
+  },
+  {
+    "slug": "route",
+    "quote": "새 계산",
+    "location": "mobile tab badge #tab-badge · js/route.js:891",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "새로 정리됨"
+  },
+  {
+    "slug": "route",
+    "quote": "EduYoung 경로표 / 계산 1회 · 08:59",
+    "location": "slip header p.slip__brand + p.slip__no (LIVE) · js/route.js:558,560",
+    "type": "engine-description",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "나의 골드코스트 간호학 유학 계획 · 2026년 12월 10일 08:59 기준"
+  },
+  {
+    "slug": "route",
+    "quote": "도시 ? · 간호 · 2027년 7월 시작",
+    "location": "slip p.slip__goal, compare caption, print subtitle (LIVE) · js/route.js:609-611",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "도시 미정 · 간호학 · 2027년 7월 개강 여부 확인 중"
+  },
+  {
+    "slug": "route",
+    "quote": "경로 B 영어 먼저 … 간호학 학사 바로 입학  36개월",
+    "location": "slip stage row [data-k=course] inside route B (LIVE, also print) · js/route.js:164-167,176",
+    "type": "inconsistent-term",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "간호학 학사 과정 · 36개월"
+  },
+  {
+    "slug": "route",
+    "quote": "비용 범위 [샘플 수치] 영어 과정 주당 A$4xx–5xx + 학사 연간 A$3x,xxx–4x,xxx",
+    "location": "slip dl.totals [data-k=cost] (LIVE) · js/route.js:187; ranges team-made in shared/ey-engine.js:394,404,414,481,489",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비용 범위 · 학비 확인 필요 (숫자 삭제: 팀이 만든 범위)"
+  },
+  {
+    "slug": "route",
+    "quote": "데모 경로표예요. 금액은 샘플 수치이고, 입학·비자 요건은 학교와 상담사가 확인해요.",
+    "location": "slip footer p (LIVE, every plan) · shared/ey-engine.js:660 via js/route.js:589",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요."
+  },
+  {
+    "slug": "route",
+    "quote": "학비와 생활비 · 경로표의 금액은 비교용 샘플이에요.",
+    "location": "details.qs \"확인할 질문\" first row (LIVE, also print) · shared/ey-engine.js:628",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "35,000호주달러에 생활비도 포함된 금액인가요? (학비 확인 필요)"
+  },
+  {
+    "slug": "route",
+    "quote": "영어 점수를 몰라 영어 과정 필요 여부가 불확실해요.",
+    "location": "details.qs [내가 정할 것] (LIVE, also print) · shared/ey-engine.js:636",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요"
+  },
+  {
+    "slug": "route",
+    "quote": "간호 공부 → 지금 점수로 시작할 수 있는 길 · 현지 수업 방식에 먼저 적응.",
+    "location": "\"왜 경로 B인가요\" ul.why (LIVE, also print) · js/route.js:233; shared/ey-engine.js:392",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 → 점수가 없어도 시작할 수 있는 경로예요. 연계 영어 과정 수료 기준은 학교마다 달라요."
+  },
+  {
+    "slug": "route",
+    "quote": "점수를 알면 영어 과정이 필요한지 바로 알 수 있어요. ‘영어’ 가정을 눌러 넣어 보세요.",
+    "location": "compare \"고른 이유\" for routes A/C (LIVE) · js/route.js:225",
+    "type": "prototype-instruction",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "영어 점수 없음 · 시험 일정부터 정해요. 입학 점수 기준은 학교 확인이 필요해요."
+  },
+  {
+    "slug": "route",
+    "quote": "비용 범위 … 샘플 수치 (×3) / * … 같은 기준 비교는 학교 확인 후 상담에서 해요. 데모 경로표예요. 금액은 샘플 수치이고…",
+    "location": "compare table row + p.compare__note (LIVE) · js/route.js:640,650",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비 확인 필요 (각 칸) · 노트: 2027년 학비는 학교 공지 기준으로 담당 상담사가 확인해 드려요."
+  },
+  {
+    "slug": "route",
+    "quote": "학비 부담이 사립보다 낮은 편이에요(샘플 수치 기준). / 학비는 높은 편이에요(샘플 수치 기준).",
+    "location": "\"왜 경로 A인가요\" (spot-check, LIVE) · js/route.js:204-205",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비 부담이 사립보다 낮은 편이에요(학비 확인 필요). / 학비는 높은 편이에요(학비 확인 필요)."
+  },
+  {
+    "slug": "route",
+    "quote": "학비가 높은 편(샘플 수치 · 실제 학비 아님)",
+    "location": "compare \"주의할 점\" for 사립 + print (spot-check, LIVE print) · shared/ey-engine.js:377,488",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비가 높은 편이에요(학비 확인 필요)"
+  },
+  {
+    "slug": "route",
+    "quote": "2027년 7월 시작까지 7개월 · 데모 기준 준비 기간 약 6개월 안에 들어와요. / 남은 기간 1개월 · 데모 기준 준비 기간 약 5개월",
+    "location": "card \"준비 일정\" p.sched__ok / .sched__warn (LIVE) · js/route.js:672-673",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "2027년 7월 시작까지 7개월 남았어요. 학교별 지원 마감은 담당 상담사가 확인해 드려요. (팀이 정한 준비 기간 숫자 삭제)"
+  },
+  {
+    "slug": "route",
+    "quote": "벌써 시작했어야 할 준비는 지금 한꺼번에 해야 해요. / 벌써 시작했어야 할 준비 5단계",
+    "location": "card \"준비 일정\" (spot-check, LIVE) · js/route.js:672,677",
+    "type": "false-state",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "2027년 1월 입학은 준비 기간이 빠듯해요. 지나간 준비 단계는 담당 상담사와 먼저 확인해 보세요."
+  },
+  {
+    "slug": "route",
+    "quote": "등록 단위 · 학기 단위 등록, 기간은 가족 계획에 맞춤 / (단계) 텀 단위",
+    "location": "slip totals + stage row (spot-check, LIVE) · js/route.js:172,181; shared/ey-engine.js:476",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "학기(텀) 단위 등록 · 기간은 가족 계획에 맞춰 정해요"
+  },
+  {
+    "slug": "route",
+    "quote": "상담사에게 보낼 줄 고르기 / 켠 줄만 상담사가 볼 수 있어요. 처음에는 모두 꺼져 있어요. / 0 / 6줄 공유 / 대화 기록 빼고 모두 켜기",
+    "location": "handover h2#ho-t, p.slip__goal, .share__bar (LIVE) · js/route.js:746,754",
+    "type": "awkward-particle",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "상담사에게 보내기 전에 확인해 주세요 / 함께 보낼 내용 고르기 · 고른 내용만 상담 요청에 담겨요. / 6개 중 0개 선택 / 대화 기록 빼고 모두 고르기"
+  },
+  {
+    "slug": "route",
+    "quote": "EduYoung 상담 신청서 · 작성 중 / [신청서 미리보기] / 요청서를 미리 만들었어요",
+    "location": "handover slip brand, submit button, announcer (LIVE) · js/route.js:746,765,1119",
+    "type": "inconsistent-term",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "버튼: 이 내용으로 상담 요청하기 (흐름은 이 확인 화면에서 끝내기)"
+  },
+  {
+    "slug": "route",
+    "quote": "데모라서 입력해도 저장하거나 보내지 않아요. 비워 둬도 돼요.",
+    "location": "p#ho-reach-help under contact field (LIVE) · js/route.js:764",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate+replace",
+    "replacement": "상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요."
+  },
+  {
+    "slug": "route",
+    "quote": "데모라서 실제로 전송되지 않아요. 상담사가 이 내용을 받지 않았어요.",
+    "location": "p.demo-note (pre-submission) + p.demo-note--strong (after) (LIVE) · shared/ey-engine.js:726 via js/route.js:766,775",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(사이트 안에서 삭제 · 비교 인덱스로 이동)"
+  },
+  {
+    "slug": "route",
+    "quote": "신청서 미리보기 · 전송되지 않음",
+    "location": "section#ho-done h3 after submit (LIVE) · js/route.js:770",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "relocate",
+    "replacement": "(삭제 · 흐름은 \"상담사에게 보내기 전에 확인해 주세요\" 화면에서 끝내기)"
+  },
+  {
+    "slug": "route",
+    "quote": "이름 · 연락처  입력함 · 데모라 표시하지 않아요 / 비워 둠 · 실제 신청이라면 연락처가 필요해요",
+    "location": "section#ho-done list (LIVE) · js/route.js:773",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "delete",
+    "replacement": "(삭제)"
+  },
+  {
+    "slug": "route",
+    "quote": "요청서를 미리 만들었어요. 데모라서 실제로 전송되지 않았어요.",
+    "location": "aria-live #announcer after submit (LIVE) · js/route.js:1119",
+    "type": "a11y-label",
+    "severity": "major",
+    "action": "relocate",
+    "replacement": "(삭제 · 실제 전송 후에만: 상담 요청을 보냈어요. 담당 상담사가 이 계획을 보고 연락드려요.)"
+  },
+  {
+    "slug": "route",
+    "quote": "상담사는 공유를 켠 줄만 볼 수 있어요. 끈 줄은 공유되지 않아요.",
+    "location": "\"다음에 일어날 일\" first item (LIVE) · js/route.js:33 rewriting shared/ey-engine.js:720",
+    "type": "awkward-particle",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담사는 고른 내용만 볼 수 있어요. 고르지 않은 내용은 보내지 않아요."
+  },
+  {
+    "slug": "route",
+    "quote": "EduYoung 학생 포털 · 미리보기 / 포털 미리보기 / 등록 후 포털 미리보기",
+    "location": "portal slip brand, nav tag #portal-tag, CTA (LIVE) · js/route.js:776,786,809; index.html:44",
+    "type": "internal-disclosure",
+    "severity": "major",
+    "action": "relocate",
+    "replacement": "(포털은 리뷰어 레이어로 이동) 사이트 안에서는: 학생 포털"
+  },
+  {
+    "slug": "route",
+    "quote": "상담 신청  완료",
+    "location": "portal ol.live first stage (LIVE; nothing was sent) · js/route.js:801,816",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "상담 요청 전"
+  },
+  {
+    "slug": "route",
+    "quote": "여권 사본 완료 / 최종 학교 성적·졸업 서류(영문) 검토 중",
+    "location": "portal ul.docs (LIVE; no file was ever uploaded) · shared/ey-engine.js:744-745",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "여권 사본 준비 필요 / 최종 학교 성적·졸업 서류(영문) 준비 필요"
+  },
+  {
+    "slug": "route",
+    "quote": "데모 시간이에요. 실제 예약이 아니에요.",
+    "location": "portal task 1 p.help under slots (LIVE) · shared/ey-engine.js:760 via js/route.js:827",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "상담 시간은 담당 상담사가 연락드릴 때 함께 정해요."
+  },
+  {
+    "slug": "route",
+    "quote": "첫 상담 시간 확인 · 완료 · 12월 11일(금) 오전 10시 / (aria-live) 첫 상담 시간을 확인했어요(데모).",
+    "location": "portal after \"이 시간으로 확인\" (LIVE) · js/route.js:813,821,1080",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "(예약 확정처럼 보이지 않게) 희망 시간: 12월 11일(금) 오전 10시 · 담당 상담사가 확인 후 연락드려요"
+  },
+  {
+    "slug": "route",
+    "quote": "영어 성적표 완료 / 서류 준비 완료 · 필요한 서류를 준비했어요 / 이제 입학 지원을 시작할 수 있어요",
+    "location": "portal after \"이렇게 정하기\" (test option) (LIVE) · js/route.js:814,838,840,843,1078",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "영어 성적표 · 시험 일정 정하는 중 (다른 서류가 남아 있으면 입학 지원 단계를 열지 않기)"
+  },
+  {
+    "slug": "route",
+    "quote": "데모라서 파일은 올리지 않아요. 표시만 바뀌어요.",
+    "location": "portal task 2 p.help (non-blocked doc; source) · js/route.js:835",
+    "type": "prototype-instruction",
+    "severity": "blocker",
+    "action": "delete",
+    "replacement": "(삭제)"
+  },
+  {
+    "slug": "route",
+    "quote": "상담사 메시지 · 데모 / 공유해 주신 경로표 잘 봤어요. 확인 필요 항목부터 같이 정리해요. / 예시 메시지예요. 실제 상담사가 보낸 것이 아니에요.",
+    "location": "portal section.msgcard (LIVE) · js/route.js:845; shared/ey-engine.js:762",
+    "type": "false-state",
+    "severity": "blocker",
+    "action": "delete",
+    "replacement": "(삭제 · 실제 상담사 메시지가 생기기 전에는 카드 자체를 보이지 않기)"
+  },
+  {
+    "slug": "route",
+    "quote": "경로표  아직 비어 있어요 · 연락처 없이 저장할 수 있어요",
+    "location": "mobile sticky a#sumbar, first viewport (LIVE) · js/route.js:854",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "아직 계획이 없어요 · 질문을 적으면 여기에 정리돼요"
+  },
+  {
+    "slug": "route",
+    "quote": "자녀가 언제 학교를 시작하면 좋을까요? 호주 학년은 보통 1월 말~2월 초에 시작해요(학교 확인 필요).",
+    "location": "reply to Gold Coast parent \"언제부터 준비하면 될까요?\" (LIVE) · js/route.js:39",
+    "type": "unrelated-reply",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "준비는 입학 시기에서 거꾸로 계산해요. 고등학교 입학은 언제쯤 생각하세요? 호주 학년은 보통 1월 말~2월 초에 시작해요(학교 확인 필요)."
+  },
+  {
+    "slug": "route",
+    "quote": "(빠른 답) 2027년 1~2월 → 칩 2027.01 → \"2027년 1월 시작까지 약 1개월이라 빠듯해요.\"",
+    "location": "quick reply + chip + warn note (LIVE) · shared/ey-engine.js:258; js/route.js:343",
+    "type": "inconsistent-term",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "2027년 1~2월 입학은 준비 기간이 빠듯해요. 2027년 7월처럼 준비할 시간이 있는 시기도 함께 볼까요?"
+  },
+  {
+    "slug": "route",
+    "quote": "내 경로표 / 2026.12.10 08:59 발행 · 데모 · 금액은 샘플 수치",
+    "location": "print header .pr-head (LIVE print/PDF) · js/route.js:996",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "에듀영 유학 계획 · 2026년 12월 10일 작성 / 나의 골드코스트 간호학 유학 계획"
+  },
+  {
+    "slug": "route",
+    "quote": "비용 범위 영어 과정 주당 A$4xx–5xx + 학사 연간 A$3x,xxx–4x,xxx (샘플 수치) / 비용 범위 (샘플 수치)",
+    "location": "print table .pr-t + compare .pr-cmp (LIVE print/PDF) · js/route.js:1002,1006",
+    "type": "sample-data",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "비용 범위 · 학비 확인 필요"
+  },
+  {
+    "slug": "route",
+    "quote": "데모 경로표예요. 금액은 샘플 수치이고, … 이 문서는 데모로 만든 것이며 실제 상담 기록이 아니에요.",
+    "location": "print footer .pr-foot (LIVE print/PDF) · js/route.js:1019",
+    "type": "internal-disclosure",
+    "severity": "blocker",
+    "action": "replace",
+    "replacement": "학비·입학·비자 조건은 담당 상담사가 학교 기준으로 확인해 드려요. 에듀영 브리즈번 본사 (+61) 07 3012 7200"
+  },
+  {
+    "slug": "route",
+    "quote": "계산에 쓴 가정 · 영어 모름 · 상황 모름",
+    "location": "print .pr-chips (LIVE print/PDF) · js/route.js:997",
+    "type": "unrelated-reply",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "내 상황 · 영어 점수 없음 · 시험 일정부터 정해요 · 상황 미정"
+  },
+  {
+    "slug": "ahead",
+    "quote": "무엇을, 어디서, 언제부터 공부하고 싶어요?",
+    "location": "homepage h1 `#hero-q`; sites/ahead/index.html:64",
+    "type": "generic-slogan",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "무엇을, 어디서, 언제부터 공부하고 싶으세요? (Keep the question form: it is the strongest opening line of the five concepts. Only the honorific -으세요 is added so the line matches the 해요체 used with parents.)"
+  },
+  {
+    "slug": "ahead",
+    "quote": "오늘부터 첫 학기까지, 달마다 보는 호주 유학",
+    "location": "<title> body (the \"(데모)\" suffix is already row-listed); sites/ahead/index.html:7",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "출국 준비부터 첫 학기까지, 달마다 정리하는 호주 유학 | 에듀영 EduYoung"
+  },
+  {
+    "slug": "atlas",
+    "quote": "호주 유학의 도시, 과정, 분야, 일정을 한 장의 지도에 펼쳐 놓고 질문하는 EduYoung 상담…",
+    "location": "meta description (the 데모 clause is already row-listed); sites/atlas/index.html:8",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "도시·과정·분야·일정을 한 화면에 놓고 비교하며 상담받는 에듀영 호주 유학 상담. 1998년 브리즈번에서 시작했고, 상담과 입학 수속은 무료예요."
+  },
+  {
+    "slug": "atlas",
+    "quote": "(no greeting; the AI speaks first as \"Atlas\" and is never introduced as 유미)",
+    "location": "first reply card + list view speaker label; sites/atlas/js/atlas.js (speaker strings)",
+    "type": "inconsistent-term",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "안녕하세요! 에듀영 AI 상담사 유미예요. (Speaker label everywhere: \"유미 AI\".)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "받게 될 유학 계획서를 먼저 보여 드려요.",
+    "location": "homepage h1 `#pageTitle`; sites/dossier/index.html:50",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "상담 전에, 내 유학 계획서부터 받아 보세요."
+  },
+  {
+    "slug": "dossier",
+    "quote": "계획서를 함께 읽는 사람들 / 상담을 요청하면 EduYoung 상담팀이 공유하기로 고른 항목을 먼저 읽고 연락해요. … Harry Jane Jimmy Simon Tevin",
+    "location": "people section `#peopleTitle`; sites/dossier/index.html:124-133",
+    "type": "human-touch-assertion",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "이 계획서를 읽을 상담팀 / 상담사는 고르신 항목을 먼저 읽고, 이런 질문부터 드려요: \"35,000호주달러에 생활비도 포함된 금액인가요?\" \"영어 시험은 언제쯤 볼 계획이세요?\" (Keep the first names only with each person's real role from the About page; invent no roles or credentials.)"
+  },
+  {
+    "slug": "dossier",
+    "quote": "상담은 이렇게 진행돼요 → 계획서 만들기 / 공유할 항목 고르기 / 상담사가 먼저 읽고 연락 / 같은 파일이 포털로",
+    "location": "process section `#howTitle`; sites/dossier/index.html:137-145",
+    "type": "generic-slogan",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "Keep the four steps, but name them in EduYoung's own process words from eduyoung.com: 철저한 사전조사 → 심도 있는 상담 → 투명한 진행 → 진심 어린 케어, each with one concrete line, for example \"투명한 진행: 서류마다 누가, 언제까지 확인하는지 내 파일에 보여요.\""
+  },
+  {
+    "slug": "guide",
+    "quote": "EduYoung은 이런 곳이에요 / 한국어로 호주 유학과 생활을 알아보는 학생과 가족을 돕고 있어요.",
+    "location": "homepage about section `#about-title`; sites/guide/index.html:236",
+    "type": "generic-slogan",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "1998년 브리즈번에서 시작한 호주 전문 유학원 / 호주 유학, 그 다음까지 함께 생각합니다. 상담과 입학 수속은 무료이고, 도착한 뒤에도 현지에서 이어서 도와 드려요."
+  },
+  {
+    "slug": "guide",
+    "quote": "이 안내서를 읽는 법",
+    "location": "homepage h2 `#legend-title` + footer link; sites/guide/index.html:221,256",
+    "type": "describes-ui",
+    "severity": "minor",
+    "action": "relocate+replace",
+    "replacement": "Move the reading legend to the guides index only. On the homepage use one line beside the first marked item: \"‘학교 확인’ 표시는 학교 공지로 다시 확인할 내용이에요.\""
+  },
+  {
+    "slug": "route",
+    "quote": "호주 유학 경로 플래너",
+    "location": "header h1 `.bar__title`; sites/route/index.html:39",
+    "type": "generic-slogan",
+    "severity": "minor",
+    "action": "replace",
+    "replacement": "나에게 맞는 호주 유학 경로 찾기 (A software category name reads as a tool, not as EduYoung. The header logo carries the brand.)"
+  },
+  {
+    "slug": "route",
+    "quote": "경로 A 아직 비어 있어요 · 계산 전 · 도시 ? · 분야 ? · 시작 ?",
+    "location": "right pane empty slip, first viewport; sites/route/js/route.js (slip empty state)",
+    "type": "describes-ui",
+    "severity": "major",
+    "action": "replace",
+    "replacement": "상황을 알려 주시면 여기에 나의 유학 계획이 정리돼요."
+  }
+]

@@ -1,0 +1,269 @@
+{
+  "captured": "2026-12-09T22:51:15.361Z",
+  "label": "LIVE",
+  "probe": {
+    "home": {
+      "title": "에듀영 | EduYoung | 호주 전문 유학원",
+      "h1": {
+        "sel": "h1",
+        "text": "Your Australia Starts Here",
+        "font": "\"Noto Serif KR\", Georgia, \"Times New Roman\", serif",
+        "size": "41px",
+        "weight": "700",
+        "lh": "41px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "h2": null,
+      "h3": {
+        "sel": "h3",
+        "text": "Study & Migration",
+        "font": "\"Noto Serif KR\", Georgia, \"Times New Roman\", serif",
+        "size": "24px",
+        "weight": "300",
+        "lh": "24px",
+        "color": "rgb(36, 36, 37)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "p": {
+        "sel": "p",
+        "text": "호주 유학, 그 다음까지 함께 생각합니다.",
+        "font": "\"Noto Sans KR\"",
+        "size": "18px",
+        "weight": "400",
+        "lh": "normal",
+        "color": "rgb(111, 111, 115)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "nav": {
+        "sel": "#top-menu a, nav a",
+        "text": "EDUYOUNG",
+        "font": "\"Noto Sans\", Helvetica, Arial, Lucida, sans-serif",
+        "size": "14px",
+        "weight": "500",
+        "lh": "14px",
+        "color": "rgb(252, 252, 252)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "footer": {
+        "sel": "footer, #main-footer",
+        "text": "EDUYOUNG\n유학과정\n디렉토리\n스토리\n문의하기\n\n© 2026 Young Education Centre P",
+        "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+        "size": "14px",
+        "weight": "500",
+        "lh": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "header": {
+        "sel": "#main-header, header",
+        "text": "EDUYOUNG\n유학과정\n디렉토리\n스토리\n문의하기",
+        "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+        "size": "14px",
+        "weight": "500",
+        "lh": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "btns": [
+        {
+          "text": "더보기",
+          "bg": "rgb(45, 184, 188)",
+          "color": "rgb(252, 252, 252)",
+          "radius": "30px",
+          "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+          "size": "16px",
+          "weight": "700",
+          "pad": "5px 30px"
+        },
+        {
+          "text": "더보기",
+          "bg": "rgb(45, 184, 188)",
+          "color": "rgb(252, 252, 252)",
+          "radius": "30px",
+          "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+          "size": "16px",
+          "weight": "700",
+          "pad": "5px 30px"
+        },
+        {
+          "text": "더보기",
+          "bg": "rgb(45, 184, 188)",
+          "color": "rgb(252, 252, 252)",
+          "radius": "30px",
+          "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+          "size": "16px",
+          "weight": "700",
+          "pad": "5px 30px"
+        },
+        {
+          "text": "더보기",
+          "bg": "rgb(45, 184, 188)",
+          "color": "rgb(255, 255, 255)",
+          "radius": "30px",
+          "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+          "size": "16px",
+          "weight": "700",
+          "pad": "5px 30px"
+        }
+      ],
+      "logos": [
+        "https://eduyoung.com/wp-content/uploads/2021/02/Light_300.png",
+        "https://eduyoung.com/wp-content/uploads/2021/02/Light_300.png",
+        "https://eduyoung.com/wp-content/uploads/2021/02/Light_300.png",
+        "https://eduyoung.com/wp-content/uploads/2021/02/Light_300.png"
+      ],
+      "fonts": [
+        "\"Noto Sans KR\"",
+        "\"Noto Sans\"",
+        "Helvetica",
+        "\"Noto Serif KR\""
+      ],
+      "loadedFonts": [
+        "Noto Sans KR 400",
+        "Noto Sans KR 500",
+        "Noto Sans KR 700",
+        "Noto Serif KR 300",
+        "Noto Serif KR 500",
+        "Noto Serif KR 700",
+        "ETmodules 400",
+        "ETmodules 400"
+      ]
+    },
+    "study-migration": {
+      "title": "유학 후 이민 | 에듀영 | EduYoung",
+      "h1": {
+        "sel": "h1",
+        "text": "호주 유학 후 이민",
+        "font": "\"Noto Serif KR\", Georgia, \"Times New Roman\", serif",
+        "size": "41px",
+        "weight": "700",
+        "lh": "41px",
+        "color": "rgb(252, 252, 252)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "h2": {
+        "sel": "h2",
+        "text": "World Class Study",
+        "font": "\"Noto Serif KR\", Georgia, \"Times New Roman\", serif",
+        "size": "35px",
+        "weight": "700",
+        "lh": "35px",
+        "color": "rgb(51, 51, 51)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "h3": {
+        "sel": "h3",
+        "text": "Study & Migration",
+        "font": "\"Noto Serif KR\", Georgia, \"Times New Roman\", serif",
+        "size": "24px",
+        "weight": "700",
+        "lh": "24px",
+        "color": "rgb(252, 252, 252)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "p": {
+        "sel": "p",
+        "text": "좋은 교육은 더 넓은 가능성의 시작이 됩니다.",
+        "font": "\"Noto Sans KR\"",
+        "size": "18px",
+        "weight": "400",
+        "lh": "normal",
+        "color": "rgb(102, 102, 102)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "nav": {
+        "sel": "#top-menu a, nav a",
+        "text": "EDUYOUNG",
+        "font": "\"Noto Sans\", Helvetica, Arial, Lucida, sans-serif",
+        "size": "14px",
+        "weight": "500",
+        "lh": "14px",
+        "color": "rgb(252, 252, 252)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "footer": {
+        "sel": "footer, #main-footer",
+        "text": "EDUYOUNG\n유학과정\n디렉토리\n스토리\n문의하기\n\n© 2026 Young Education Centre P",
+        "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+        "size": "14px",
+        "weight": "500",
+        "lh": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "header": {
+        "sel": "#main-header, header",
+        "text": "EDUYOUNG\n유학과정\n디렉토리\n스토리\n문의하기",
+        "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+        "size": "14px",
+        "weight": "500",
+        "lh": "23.8px",
+        "color": "rgb(102, 102, 102)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "btns": [
+        {
+          "text": "문의하기",
+          "bg": "rgb(0, 137, 114)",
+          "color": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "font": "\"Noto Sans KR\", Helvetica, Arial, Lucida, sans-serif",
+          "size": "16px",
+          "weight": "600",
+          "pad": "10px 30px"
+        },
+        {
+          "text": "Read More",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(36, 36, 37)",
+          "radius": "0px",
+          "font": "Hanna, sans-serif",
+          "size": "13px",
+          "weight": "700",
+          "pad": "3.9px 0px"
+        },
+        {
+          "text": "Read More",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(36, 36, 37)",
+          "radius": "0px",
+          "font": "Hanna, sans-serif",
+          "size": "13px",
+          "weight": "700",
+          "pad": "3.9px 0px"
+        },
+        {
+          "text": "Read More",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(36, 36, 37)",
+          "radius": "0px",
+          "font": "Hanna, sans-serif",
+          "size": "13px",
+          "weight": "700",
+          "pad": "3.9px 0px"
+        }
+      ],
+      "logos": [
+        "https://eduyoung.com/wp-content/uploads/2021/02/Dark_300.png",
+        "https://eduyoung.com/wp-content/uploads/2021/02/Light_300.png",
+        "https://eduyoung.com/wp-content/uploads/2021/02/Light_300.png"
+      ],
+      "fonts": [
+        "\"Noto Sans KR\"",
+        "\"Noto Sans\"",
+        "\"Noto Serif KR\"",
+        "Hanna"
+      ],
+      "loadedFonts": [
+        "Noto Sans KR 400",
+        "Noto Sans KR 500",
+        "Noto Sans KR 700",
+        "Noto Serif KR 300",
+        "Noto Serif KR 700",
+        "ETmodules 400",
+        "ETmodules 400"
+      ]
+    }
+  }
+}

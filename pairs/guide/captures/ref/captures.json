@@ -1,0 +1,227 @@
+[
+  {
+    "file": "ref-d-open-6s.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:50:17.201Z",
+    "viewport": "1440x900",
+    "action": "desktop load, ~6s after DOMContentLoaded (first stable viewport candidate)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-open-0.7s.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:13.037Z",
+    "viewport": "1440x900",
+    "action": "reload after cookie Deny; ~0.7s after DOMContentLoaded (opening sequence frame)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-open-2s.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:14.926Z",
+    "viewport": "1440x900",
+    "action": "~2s after DOMContentLoaded (opening sequence frame)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-01-open.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:19.539Z",
+    "viewport": "1440x900",
+    "action": "first stable desktop viewport, ~6s after DOMContentLoaded, cookies denied",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-midscroll-450.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:21.169Z",
+    "viewport": "1440x900",
+    "action": "paused halfway through first scroll (wheel 450px)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-02-below.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:23.699Z",
+    "viewport": "1440x900",
+    "action": "exactly one viewport below opening (wheel 900px total)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-03-regions.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:26.518Z",
+    "viewport": "1440x900",
+    "action": "scrolled to \"One country, five experiences\" region map (destination discovery)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-03b-region-hover.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:30.201Z",
+    "viewport": "1440x900",
+    "action": "hover on a region of the map (Highlands/Aukstaitija area)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-04-season.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:35.699Z",
+    "viewport": "1440x900",
+    "action": "scrolled to \"Winter in Lithuania\" seasonal story block",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-05-cards.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:38.522Z",
+    "viewport": "1440x900",
+    "action": "\"Your own Lithuania\" card rail",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-06-card-hover.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:42.560Z",
+    "viewport": "1440x900",
+    "action": "hover on first \"More than a visit\" story card",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-07-search-open.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:55:47.419Z",
+    "viewport": "1440x900",
+    "action": "click header Search",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-08-aiguide.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:56:06.191Z",
+    "viewport": "1440x900",
+    "action": "click footer \"AI guide\" button (not typed into)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-fullpage.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:56:07.674Z",
+    "viewport": "1440x900",
+    "action": "full-page screenshot (lazy content may be incomplete)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-rm-open.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:58:33.849Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion:reduce, first viewport",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-rm-regions.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:58:36.071Z",
+    "viewport": "1440x900",
+    "action": "reducedMotion:reduce, region map section (jump scroll)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-m-01-open.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:58:50.869Z",
+    "viewport": "390x844",
+    "action": "mobile opening, Chromium device emulation (390x844, touch), cookies denied",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-m-02-below.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T22:58:53.378Z",
+    "viewport": "390x844",
+    "action": "mobile, one viewport below (844px)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "hist-20261130-d-open.png",
+    "url": "https://web.archive.org/web/20261130161320if_/https://lithuania.travel/en",
+    "date": "2026-12-09T23:00:59.380Z",
+    "viewport": "1440x900",
+    "action": "HISTORICAL web.archive.org snapshot 20261130161320, first viewport (cookie dialog removed from DOM)",
+    "source": "HISTORICAL web.archive.org",
+    "note": ""
+  },
+  {
+    "file": "hist-20260718-d-open.png",
+    "url": "https://web.archive.org/web/20260718201700if_/https://lithuania.travel/en",
+    "date": "2026-12-09T23:02:31.447Z",
+    "viewport": "1440x900",
+    "action": "HISTORICAL web.archive.org snapshot 20260718201700, first viewport (cookie dialog removed from DOM)",
+    "source": "HISTORICAL web.archive.org",
+    "note": ""
+  },
+  {
+    "file": "hist-20260310-d-open.png",
+    "url": "https://web.archive.org/web/20260310105034if_/https://lithuania.travel/en",
+    "date": "2026-12-09T23:03:58.053Z",
+    "viewport": "1440x900",
+    "action": "HISTORICAL web.archive.org snapshot 20260310105034, first viewport (cookie dialog removed from DOM)",
+    "source": "HISTORICAL web.archive.org",
+    "note": ""
+  },
+  {
+    "file": "ref-d-07b-search-typed.png",
+    "url": "https://lithuania.travel/en/search",
+    "date": "2026-12-09T23:19:54.191Z",
+    "viewport": "1440x900",
+    "action": "Search page: typed \"Vilnius old town\" into search field",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-07c-search-results.png",
+    "url": "https://lithuania.travel/en/search?Search=Vilnius%20old%20town&ObjectSelect_3=&ObjectSelect_4=&ObjectSelect_5=&IsSustainable=0&IsAccesible=0&Categories_208=0&Categories_423=0&Categories_645=0",
+    "date": "2026-12-09T23:19:59.421Z",
+    "viewport": "1440x900",
+    "action": "Enter: search results for \"Vilnius old town\"",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-d-07d-search-results-scrolled.png",
+    "url": "https://lithuania.travel/en/search?Search=Vilnius%20old%20town&ObjectSelect_3=&ObjectSelect_4=&ObjectSelect_5=&IsSustainable=0&IsAccesible=0&Categories_208=0&Categories_423=0&Categories_645=0",
+    "date": "2026-12-09T23:20:01.302Z",
+    "viewport": "1440x900",
+    "action": "search results scrolled 600px",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "ref-m-03-regions.png",
+    "url": "https://lithuania.travel/en",
+    "date": "2026-12-09T23:20:18.662Z",
+    "viewport": "390x844",
+    "action": "mobile, scrolled (stepwise) to region map section",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  }
+]

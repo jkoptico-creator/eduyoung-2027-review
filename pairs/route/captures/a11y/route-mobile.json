@@ -1,0 +1,719 @@
+{
+  "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+  "date": "2026-12-09T23:26:02.039Z",
+  "env": "Chromium device emulation (390x844, touch), headless Playwright; CDP Input.dispatchTouchEvent",
+  "g": {
+    "afterSend": {
+      "focus": {
+        "tag": "textarea",
+        "id": "composer-input",
+        "cls": "",
+        "act": "",
+        "key": "",
+        "role": "",
+        "name": "",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "chat",
+        "hash": "",
+        "outline": "",
+        "boxOutline": "2px solid rgb(46, 71, 209)",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          27,
+          704,
+          296,
+          64
+        ],
+        "inViewport": true
+      },
+      "msgs": [
+        "msg msg--ai :: 유미 09:26 가정에 적음 분야 간호 시작 2027.07 샘플 수치학비는 학교·과정·도시마다 차이가 커요. 경로표 금액은 비교용 샘플 수치이고, 실제 금액은 학교 확인 후 상담사가 알려 드려요. 골드코스트와 브리즈번 중에 고민 중이군요. 어느 도시로 먼저 경로표를 만들까요? 나중에 바꿔서 비교할 수 있어요. 골드코스트 브리즈번 건너뛰기"
+      ],
+      "sumbar": "경로 B영어 먼저46–51개월질문 7개, 눌러서 경로표 보기",
+      "badge": "새 계산"
+    },
+    "simKeyboardChat": {
+      "innerH": 500,
+      "kbOpenClass": false,
+      "composer": [
+        360,
+        424
+      ],
+      "composerTopEl": "composer-input",
+      "tabs": [
+        443,
+        500
+      ],
+      "sumbar": [
+        52,
+        96
+      ],
+      "header": [
+        0,
+        52
+      ],
+      "log": [
+        134,
+        344
+      ],
+      "lastMsg": [
+        328,
+        605
+      ],
+      "focusStill": "composer-input"
+    },
+    "routeView": {
+      "state": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "focus": {
+        "tag": "h2",
+        "id": "slip-title",
+        "cls": "slip__title",
+        "act": "",
+        "key": "",
+        "role": "",
+        "name": "영어 과정 → 간호학 학사",
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "#route",
+        "outline": "",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": false,
+        "rect": [
+          33,
+          294,
+          324,
+          26
+        ],
+        "inViewport": true
+      }
+    },
+    "vSwipe": {
+      "before": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "after": {
+        "work": 335,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      }
+    },
+    "vSwipeEnd": {
+      "swipes": 4,
+      "state": {
+        "work": 1749,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "lastVisible": {
+        "lastText": "상담사",
+        "lastBottom": 755,
+        "tabsTop": 787,
+        "clearOfTabs": true
+      }
+    },
+    "overscrollEnd": {
+      "work": 1749,
+      "workMax": 1749,
+      "chipsLeft": 0,
+      "chipsMax": 245,
+      "winY": 0,
+      "vv": 1,
+      "hash": "#route",
+      "view": "route",
+      "editorHidden": true,
+      "active": "nursing:pathway",
+      "cmp": false
+    },
+    "hSwipeSlip": {
+      "before": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "after": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      }
+    },
+    "diagSwipeSlip": {
+      "work": 235,
+      "workMax": 1749,
+      "chipsLeft": 0,
+      "chipsMax": 245,
+      "winY": 0,
+      "vv": 1,
+      "hash": "#route",
+      "view": "route",
+      "editorHidden": true,
+      "active": "nursing:pathway",
+      "cmp": false
+    },
+    "chipsSwipe": {
+      "chipY": 82,
+      "before": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "after": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 245,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      }
+    },
+    "chipsReverse": {
+      "samples": [
+        {
+          "finger": -20,
+          "left": 5
+        },
+        {
+          "finger": -40,
+          "left": 5
+        },
+        {
+          "finger": -60,
+          "left": 45
+        },
+        {
+          "finger": -80,
+          "left": 65
+        },
+        {
+          "finger": -100,
+          "left": 65
+        },
+        {
+          "finger": -120,
+          "left": 105
+        },
+        {
+          "finger": -140,
+          "left": 105
+        },
+        {
+          "finger": -160,
+          "left": 145
+        },
+        {
+          "finger": -180,
+          "left": 145
+        },
+        {
+          "finger": -200,
+          "left": 185
+        },
+        {
+          "finger": -180,
+          "left": 165
+        },
+        {
+          "finger": -160,
+          "left": 145
+        },
+        {
+          "finger": -140,
+          "left": 125
+        },
+        {
+          "finger": -120,
+          "left": 125
+        },
+        {
+          "finger": -100,
+          "left": 85
+        },
+        {
+          "finger": -80,
+          "left": 65
+        },
+        {
+          "finger": -60,
+          "left": 45
+        },
+        {
+          "finger": -40,
+          "left": 45
+        },
+        {
+          "finger": -20,
+          "left": 5
+        },
+        {
+          "finger": 0,
+          "left": 0
+        }
+      ],
+      "endLeft": 0,
+      "editorHidden": true
+    },
+    "doubleTapSlip": {
+      "before": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "after": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      }
+    },
+    "doubleTapChip": {
+      "after": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 245,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "editor": {
+        "hidden": true,
+        "modal": "false",
+        "sheet": true,
+        "title": "도시 고치기"
+      }
+    },
+    "pinchOut": {
+      "work": 0,
+      "workMax": 2285,
+      "chipsLeft": 0,
+      "chipsMax": 245,
+      "winY": 0,
+      "vv": 3.37,
+      "hash": "#route",
+      "view": "route",
+      "editorHidden": true,
+      "active": "nursing:pathway",
+      "cmp": false
+    },
+    "pinchIn": {
+      "work": 0,
+      "workMax": 1749,
+      "chipsLeft": 0,
+      "chipsMax": 245,
+      "winY": 0,
+      "vv": 1,
+      "hash": "#route",
+      "view": "route",
+      "editorHidden": true,
+      "active": "nursing:pathway",
+      "cmp": false
+    },
+    "sheet": {
+      "state": {
+        "hidden": false,
+        "modal": "true",
+        "sheet": true,
+        "title": "도시 고치기"
+      },
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "opt",
+        "act": "pick",
+        "key": "",
+        "role": "option",
+        "name": "멜버른",
+        "expanded": null,
+        "selected": "false",
+        "pressed": null,
+        "inEditor": true,
+        "view": "route",
+        "hash": "#route",
+        "outline": "",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": false,
+        "rect": [
+          18,
+          584,
+          114,
+          44
+        ],
+        "inViewport": true
+      },
+      "inert": [
+        ".bar=true",
+        ".app=true",
+        ".tabs=true",
+        ".sumbar=true"
+      ],
+      "closeSize": [
+        36,
+        36
+      ],
+      "optSize": [
+        114,
+        44
+      ],
+      "rect": [
+        500,
+        844,
+        344
+      ]
+    },
+    "sheetDrag": {
+      "topSamples": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "after": {
+        "hidden": false,
+        "modal": "true",
+        "sheet": true,
+        "title": "도시 고치기"
+      }
+    },
+    "sheetListSwipe": {
+      "editor": {
+        "hidden": false,
+        "modal": "true",
+        "sheet": true,
+        "title": "도시 고치기"
+      },
+      "workBefore": 0,
+      "workAfter": 0
+    },
+    "backdropTap": {
+      "editor": {
+        "hidden": true,
+        "modal": "false",
+        "sheet": true,
+        "title": "도시 고치기"
+      },
+      "focus": {
+        "tag": "body"
+      }
+    },
+    "sheetEscape": {
+      "editor": {
+        "hidden": true,
+        "modal": "false",
+        "sheet": true,
+        "title": "도시 고치기"
+      },
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "chip chip--empty",
+        "act": "edit",
+        "key": "city",
+        "role": "",
+        "name": "도시: 아직 모름, 눌러서 정하기",
+        "expanded": "false",
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "#route",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          18,
+          62,
+          107,
+          40
+        ],
+        "inViewport": true
+      },
+      "inertAfter": false
+    },
+    "tapPick": {
+      "chips": [
+        "city=골드코스트",
+        "field=간호",
+        "start=2027.07",
+        "english=정하기",
+        "applicant=정하기"
+      ],
+      "msgs": [
+        "msg msg--sys :: 09:26직접 수정 · 도시 없음 → 골드코스트경로표를 다시 계산했어요"
+      ],
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "chip chip--edited",
+        "act": "edit",
+        "key": "city",
+        "role": "",
+        "name": "도시: 골드코스트, 직접 수정. 눌러서 고치기",
+        "expanded": "false",
+        "selected": null,
+        "pressed": null,
+        "inEditor": false,
+        "view": "route",
+        "hash": "#route",
+        "outline": "",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": false,
+        "rect": [
+          18,
+          62,
+          143,
+          40
+        ],
+        "inViewport": true
+      },
+      "state": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 281,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      }
+    },
+    "compare": {
+      "wrap": {
+        "sw": 712,
+        "cw": 358,
+        "top": 218,
+        "h": 721
+      },
+      "hSwipe": 235,
+      "vSwipeOnTable": {
+        "workBefore": 0,
+        "workAfter": 235
+      }
+    },
+    "targets": [
+      {
+        "el": "a.bar__brand",
+        "name": "EduYoung 경로 플래너 처음 화면",
+        "w": 92,
+        "h": 19
+      },
+      {
+        "el": "button.btn",
+        "name": "저장·인쇄",
+        "w": 40,
+        "h": 40
+      },
+      {
+        "el": "a.btn",
+        "name": "상담 신청",
+        "w": 70,
+        "h": 36
+      },
+      {
+        "el": "button.chip",
+        "name": "도시: 골드코스트, 직접 수정. 눌러서 고치",
+        "w": 143,
+        "h": 40
+      },
+      {
+        "el": "button.chip",
+        "name": "분야: 간호, 대화에서. 눌러서 고치기",
+        "w": 107,
+        "h": 40
+      },
+      {
+        "el": "button.chip",
+        "name": "시작: 2027.07, 대화에서. 눌러서 고",
+        "w": 141,
+        "h": 40
+      },
+      {
+        "el": "button.chip",
+        "name": "영어: 아직 모름, 눌러서 정하기",
+        "w": 107,
+        "h": 40
+      },
+      {
+        "el": "button.chip",
+        "name": "상황: 아직 모름, 눌러서 정하기",
+        "w": 107,
+        "h": 40
+      },
+      {
+        "el": "button.rtab",
+        "name": "A 바로 입학",
+        "w": 87,
+        "h": 40
+      },
+      {
+        "el": "button.rtab",
+        "name": "B 영어 먼저 먼저",
+        "w": 122,
+        "h": 40
+      },
+      {
+        "el": "button.rtab",
+        "name": "C 디플로마 연계",
+        "w": 111,
+        "h": 40
+      },
+      {
+        "el": "button.rtab",
+        "name": "나란히 비교",
+        "w": 103,
+        "h": 39
+      },
+      {
+        "el": "summary.",
+        "name": "확인할 질문 6개 보기",
+        "w": 324,
+        "h": 32
+      }
+    ],
+    "back": {
+      "start": {
+        "work": 0,
+        "workMax": 1749,
+        "chipsLeft": 0,
+        "chipsMax": 281,
+        "winY": 0,
+        "vv": 1,
+        "hash": "#route",
+        "view": "route",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "first": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+        "work": 0,
+        "workMax": 0,
+        "chipsLeft": 0,
+        "chipsMax": 0,
+        "winY": 0,
+        "vv": 1,
+        "hash": "",
+        "view": "chat",
+        "editorHidden": true,
+        "active": "nursing:pathway",
+        "cmp": false
+      },
+      "second": {
+        "url": "about:blank"
+      },
+      "forward": {
+        "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+        "msgs": 4,
+        "chips": [
+          "city=골드코스트",
+          "field=간호",
+          "start=2027.07",
+          "english=정하기",
+          "applicant=정하기"
+        ]
+      }
+    }
+  }
+}

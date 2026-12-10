@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-09T23:36:06.894Z",
+  "steps": [
+    {
+      "k": "rm-after-chip",
+      "anims": [
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "answer__trail"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "running",
+          "target": "reply"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "running",
+          "target": "DIV"
+        },
+        {
+          "name": "token-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "token is-new"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "running",
+          "target": "notes"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "preview"
+        }
+      ],
+      "animCount": 7,
+      "animsAfterRender": [
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "answer__trail"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "reply"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "DIV"
+        },
+        {
+          "name": "token-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "token is-new"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "running",
+          "target": "notes"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "preview"
+        },
+        {
+          "name": "result-in",
+          "dur": 1,
+          "state": "finished",
+          "target": "refine-more"
+        }
+      ],
+      "animsAfterRenderCount": 7,
+      "probeAfter": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      },
+      "preview": true,
+      "answerTextLen": 853
+    },
+    {
+      "k": "rm-after-cond-change",
+      "anims": [],
+      "animCount": 0,
+      "probeAfter": {
+        "runningAnimations": 0,
+        "infinite": 0,
+        "list": [],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      },
+      "changedOutline": "solid rgb(235, 214, 143)",
+      "h1": "골드코스트 간호 여정"
+    },
+    {
+      "k": "nm-after-chip",
+      "anims": [
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "answer__trail"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "reply"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "DIV"
+        },
+        {
+          "name": "token-in",
+          "dur": 900,
+          "state": "running",
+          "target": "token is-new"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "notes"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "preview"
+        }
+      ],
+      "animCount": 7,
+      "animsAfterRender": [
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "answer__trail"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "reply"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "DIV"
+        },
+        {
+          "name": "token-in",
+          "dur": 900,
+          "state": "running",
+          "target": "token is-new"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "notes"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "preview"
+        },
+        {
+          "name": "result-in",
+          "dur": 360,
+          "state": "running",
+          "target": "refine-more"
+        }
+      ],
+      "animsAfterRenderCount": 7,
+      "probeAfter": {
+        "runningAnimations": 7,
+        "infinite": 0,
+        "list": [
+          {
+            "kind": "CSSAnimation",
+            "name": "result-in",
+            "target": "ol.answer__trail",
+            "iterations": 1,
+            "duration": 360
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "result-in",
+            "target": "div.reply",
+            "iterations": 1,
+            "duration": 360
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "result-in",
+            "target": "div",
+            "iterations": 1,
+            "duration": 360
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "token-in",
+            "target": "button.token",
+            "iterations": 1,
+            "duration": 900
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "result-in",
+            "target": "div.notes",
+            "iterations": 1,
+            "duration": 360
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "result-in",
+            "target": "div.preview",
+            "iterations": 1,
+            "duration": 360
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "result-in",
+            "target": "div.refine-more",
+            "iterations": 1,
+            "duration": 360
+          }
+        ],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      },
+      "preview": true,
+      "answerTextLen": 853
+    },
+    {
+      "k": "nm-after-cond-change",
+      "anims": [
+        {
+          "name": "border-bottom-color",
+          "dur": 140,
+          "iter": 1,
+          "state": "running",
+          "target": "select"
+        },
+        {
+          "name": "border-left-color",
+          "dur": 140,
+          "iter": 1,
+          "state": "running",
+          "target": "select"
+        },
+        {
+          "name": "border-right-color",
+          "dur": 140,
+          "iter": 1,
+          "state": "running",
+          "target": "select"
+        },
+        {
+          "name": "border-top-color",
+          "dur": 140,
+          "iter": 1,
+          "state": "running",
+          "target": "select"
+        },
+        {
+          "name": "changed",
+          "dur": 1600,
+          "iter": 1,
+          "state": "running",
+          "target": "jsec is-changed"
+        },
+        {
+          "name": "changed",
+          "dur": 1600,
+          "iter": 1,
+          "state": "running",
+          "target": "jsec is-changed"
+        },
+        {
+          "name": "changed",
+          "dur": 1600,
+          "iter": 1,
+          "state": "running",
+          "target": "jsec is-changed"
+        },
+        {
+          "name": "changed",
+          "dur": 1600,
+          "iter": 1,
+          "state": "running",
+          "target": "jsec is-changed"
+        }
+      ],
+      "animCount": 8,
+      "probeAfter": {
+        "runningAnimations": 8,
+        "infinite": 0,
+        "list": [
+          {
+            "kind": "CSSTransition",
+            "name": "border-bottom-color",
+            "target": "select#c-city.select",
+            "iterations": 1,
+            "duration": 140
+          },
+          {
+            "kind": "CSSTransition",
+            "name": "border-left-color",
+            "target": "select#c-city.select",
+            "iterations": 1,
+            "duration": 140
+          },
+          {
+            "kind": "CSSTransition",
+            "name": "border-right-color",
+            "target": "select#c-city.select",
+            "iterations": 1,
+            "duration": 140
+          },
+          {
+            "kind": "CSSTransition",
+            "name": "border-top-color",
+            "target": "select#c-city.select",
+            "iterations": 1,
+            "duration": 140
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "changed",
+            "target": "section#goal.jsec",
+            "iterations": 1,
+            "duration": 1600
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "changed",
+            "target": "section#next.jsec",
+            "iterations": 1,
+            "duration": 1600
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "changed",
+            "target": "section#life.jsec",
+            "iterations": 1,
+            "duration": 1600
+          },
+          {
+            "kind": "CSSAnimation",
+            "name": "changed",
+            "target": "section#guides.jsec",
+            "iterations": 1,
+            "duration": 1600
+          }
+        ],
+        "styleMutations": 0,
+        "mutatedTargets": [],
+        "canvases": 0,
+        "smoothScroll": "auto"
+      },
+      "changedOutline": "none rgb(20, 32, 28)",
+      "h1": "골드코스트 간호 여정"
+    }
+  ]
+}

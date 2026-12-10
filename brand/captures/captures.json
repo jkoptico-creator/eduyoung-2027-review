@@ -1,0 +1,101 @@
+[
+  {
+    "file": "live-home-1440-top.png",
+    "url": "https://eduyoung.com/",
+    "date": "2026-12-09T22:49:56.701Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport after load + 3.5 s",
+    "source": "LIVE: headless Chromium via Playwright",
+    "note": "brand owner baseline"
+  },
+  {
+    "file": "live-footer-1440.png",
+    "url": "https://eduyoung.com/",
+    "date": "2026-12-09T22:50:08.322Z",
+    "viewport": "1440x900",
+    "action": "scrolled to page end (footer)",
+    "source": "LIVE: headless Chromium via Playwright",
+    "note": ""
+  },
+  {
+    "file": "live-home-1440-full.png",
+    "url": "https://eduyoung.com/",
+    "date": "2026-12-09T22:50:12.616Z",
+    "viewport": "1440x900",
+    "action": "full page after slow scroll-through",
+    "source": "LIVE: headless Chromium via Playwright",
+    "note": ""
+  },
+  {
+    "file": "live-study-migration-1440-top.png",
+    "url": "https://eduyoung.com/study-migration/",
+    "date": "2026-12-09T22:50:25.495Z",
+    "viewport": "1440x900",
+    "action": "first stable viewport after load + 3.5 s",
+    "source": "LIVE: headless Chromium via Playwright",
+    "note": "brand owner baseline"
+  },
+  {
+    "file": "live-study-migration-1440-full.png",
+    "url": "https://eduyoung.com/study-migration/",
+    "date": "2026-12-09T22:50:33.464Z",
+    "viewport": "1440x900",
+    "action": "full page after slow scroll-through",
+    "source": "LIVE: headless Chromium via Playwright",
+    "note": ""
+  },
+  {
+    "file": "live-home-390-top.png",
+    "url": "https://eduyoung.com/",
+    "date": "2026-12-09T22:50:50.799Z",
+    "viewport": "390x844",
+    "action": "first stable viewport after load + 3.5 s",
+    "source": "LIVE: headless Chromium via Playwright; Chromium device emulation (390x844, touch)",
+    "note": "brand owner baseline"
+  },
+  {
+    "file": "live-footer-390.png",
+    "url": "https://eduyoung.com/",
+    "date": "2026-12-09T22:50:53.775Z",
+    "viewport": "390x844",
+    "action": "scrolled to page end (footer)",
+    "source": "LIVE: headless Chromium via Playwright; Chromium device emulation (390x844, touch)",
+    "note": ""
+  },
+  {
+    "file": "live-home-390-full.png",
+    "url": "https://eduyoung.com/",
+    "date": "2026-12-09T22:50:55.964Z",
+    "viewport": "390x844",
+    "action": "full page after slow scroll-through",
+    "source": "LIVE: headless Chromium via Playwright; Chromium device emulation (390x844, touch)",
+    "note": ""
+  },
+  {
+    "file": "live-study-migration-390-top.png",
+    "url": "https://eduyoung.com/study-migration/",
+    "date": "2026-12-09T22:51:04.255Z",
+    "viewport": "390x844",
+    "action": "first stable viewport after load + 3.5 s",
+    "source": "LIVE: headless Chromium via Playwright; Chromium device emulation (390x844, touch)",
+    "note": "brand owner baseline"
+  },
+  {
+    "file": "live-study-migration-390-full.png",
+    "url": "https://eduyoung.com/study-migration/",
+    "date": "2026-12-09T22:51:15.228Z",
+    "viewport": "390x844",
+    "action": "full page after slow scroll-through",
+    "source": "LIVE: headless Chromium via Playwright; Chromium device emulation (390x844, touch)",
+    "note": ""
+  },
+  {
+    "file": "live-study-migration-1440-top-12s.png",
+    "url": "https://eduyoung.com/study-migration/",
+    "date": "2026-12-09T22:59:59.970Z",
+    "viewport": "1440x900",
+    "action": "first viewport after load + 12 s (re-check of black hero)",
+    "source": "LIVE: headless Chromium via Playwright",
+    "note": ""
+  }
+]

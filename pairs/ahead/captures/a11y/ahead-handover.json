@@ -1,0 +1,544 @@
+{
+  "turns": [
+    "city",
+    "english",
+    null
+  ],
+  "reached": true,
+  "state": {
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/share",
+    "mode": "share",
+    "focus": {
+      "tag": "h2",
+      "id": "share-h",
+      "cls": "sec-h",
+      "role": "",
+      "name": "상담사에게 보낼 내용 고르기",
+      "rect": [
+        109,
+        145,
+        1299,
+        32
+      ],
+      "inView": true,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "focusVisible": true,
+      "boxFocusWithin": null
+    }
+  },
+  "axeHandover": {
+    "version": "4.14.1",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 3,
+        "targets": [
+          "#human-top",
+          ".alt > .ln-name",
+          ".alt > .ln-fit"
+        ],
+        "sample": "Fix any of the following:\n  Element has insufficient color contrast of 4.42 (foreground color: #0b7376, background color: #d8e7e5, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "help": "All page content should be contained by landmarks",
+        "tags": [],
+        "count": 1,
+        "targets": [
+          "#goal-label"
+        ],
+        "sample": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "tags": [
+          "wcag2aa",
+          "wcag143"
+        ],
+        "count": 30,
+        "targets": [
+          "select[name=\"city\"]",
+          "select[name=\"field\"]",
+          "select[name=\"start\"]",
+          "select[name=\"english\"]"
+        ],
+        "sample": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+      }
+    ]
+  },
+  "walk": [
+    {
+      "i": 1,
+      "path": "div.checks > label.check > input",
+      "name": "목표 브리즈번에서 간호 공부 · 2027년 7월 시작 희망",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        285,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 2,
+      "path": "div.checks > label.check > input",
+      "name": "분야 간호",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        355,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 3,
+      "path": "div.checks > label.check > input",
+      "name": "도시 브리즈번",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        425,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 4,
+      "path": "div.checks > label.check > input",
+      "name": "시작 희망 시기 2027년 7월",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        495,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 5,
+      "path": "div.checks > label.check > input",
+      "name": "영어 영어 점수 없음",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        565,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 6,
+      "path": "div.checks > label.check > input",
+      "name": "여정표(선택지·비교·일정) 3개 선택지",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        694,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 7,
+      "path": "div.checks > label.check > input",
+      "name": "달마다 할 일 할 일 8개 · 2026년 12월~2027년 12월",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        763,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 8,
+      "path": "div.checks > label.check > input",
+      "name": "확인 필요 표시 5개",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        833,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 9,
+      "path": "div.checks > label.check > input",
+      "name": "대화 기록 전체 6개 메시지",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        109,
+        440,
+        20,
+        20
+      ]
+    },
+    {
+      "i": 10,
+      "path": "div > p.check-count > button.text-link",
+      "name": "모두 해제",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        202,
+        519,
+        48,
+        21
+      ]
+    },
+    {
+      "i": 11,
+      "path": "div > p.check-count > button.text-link",
+      "name": "모두 선택",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        262,
+        519,
+        48,
+        21
+      ]
+    },
+    {
+      "i": 12,
+      "path": "div.radios > label.radio > input",
+      "name": "카카오톡",
+      "role": "",
+      "ind": true,
+      "vis": false,
+      "obs": false,
+      "rect": [
+        620,
+        269,
+        82,
+        40
+      ]
+    },
+    {
+      "i": 13,
+      "path": "div > div.field > input#c-name",
+      "name": "이름(선택)",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        620,
+        354,
+        370,
+        44
+      ]
+    },
+    {
+      "i": 14,
+      "path": "div > div.field > input#c-contact",
+      "name": "연락처(선택)",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        620,
+        442,
+        370,
+        44
+      ]
+    },
+    {
+      "i": 15,
+      "path": "div > div.share-actions > button.btn",
+      "name": "데모로 보내기",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        1038,
+        573,
+        126,
+        44
+      ]
+    },
+    {
+      "i": 16,
+      "path": "div > div.share-actions > a.btn",
+      "name": "돌아가기",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        1172,
+        573,
+        82,
+        44
+      ]
+    },
+    {
+      "i": 17,
+      "path": "div.ctl-group > div.seg-ctl > button",
+      "name": "첫 학기까지",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        814,
+        433,
+        83,
+        34
+      ]
+    },
+    {
+      "i": 18,
+      "path": "div.ctl-group > div.seg-ctl > button",
+      "name": "과정 끝까지",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        899,
+        433,
+        83,
+        34
+      ]
+    },
+    {
+      "i": 19,
+      "path": "section#band > div#ruler-wrap > div#scrub",
+      "name": "보고 있는 달",
+      "role": "slider",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        821,
+        727,
+        44,
+        28
+      ]
+    },
+    {
+      "i": 20,
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "name": "12 오늘 2026년 12월 오늘: 과정·학교 비교, 할 일 2개, 확인 필요 2개",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        84,
+        669,
+        101,
+        54
+      ]
+    },
+    {
+      "i": 21,
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "name": "01 2027 2027년 1월: 서류 준비",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        185,
+        669,
+        101,
+        54
+      ]
+    },
+    {
+      "i": 22,
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "name": "02 2027년 2월: 입학 지원, 확인 필요 1개",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        286,
+        669,
+        101,
+        54
+      ]
+    },
+    {
+      "i": 23,
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "name": "03 2027년 3월: 비어 있는 달",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        388,
+        669,
+        101,
+        54
+      ]
+    },
+    {
+      "i": 24,
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "name": "04 2027년 4월: 오퍼 수락·등록 확인서(CoE)",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        489,
+        669,
+        101,
+        54
+      ]
+    },
+    {
+      "i": 25,
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "name": "05 2027년 5월: 학생비자 신청, 확인 필요 1개",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        590,
+        669,
+        101,
+        54
+      ]
+    },
+    {
+      "i": 26,
+      "path": "div#ruler > div.mo > button.mo-tick",
+      "name": "06 2027년 6월: 출국 준비, 장면 1개",
+      "role": "",
+      "ind": true,
+      "vis": true,
+      "obs": false,
+      "rect": [
+        691,
+        669,
+        101,
+        54
+      ]
+    }
+  ],
+  "checkbox": {
+    "reached": true,
+    "before": false,
+    "after": true,
+    "focus": {
+      "tag": "input",
+      "id": "",
+      "cls": "",
+      "role": "",
+      "name": "on",
+      "rect": [
+        109,
+        285,
+        20,
+        20
+      ],
+      "inView": true,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "focusVisible": true,
+      "boxFocusWithin": null
+    },
+    "indicator": {
+      "el": "SPAN.",
+      "outline": "none 3px",
+      "shadow": "none"
+    },
+    "count": "9개 중 1개 선택모두 해제모두 선택"
+  },
+  "radio": {
+    "reached": true,
+    "from": "kakao",
+    "to": "phone",
+    "checked": true
+  },
+  "afterEscape": {
+    "mode": "share"
+  },
+  "afterBack": {
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-ahead/#/plan?m=2027-07",
+    "mode": "plan",
+    "focus": {
+      "tag": "div",
+      "id": "scrub",
+      "cls": "scrub",
+      "role": "slider",
+      "name": "보고 있는 달",
+      "rect": [
+        821,
+        847,
+        44,
+        28
+      ],
+      "inView": true,
+      "outline": "2px solid rgb(11, 115, 118)",
+      "focusVisible": true,
+      "boxFocusWithin": null
+    },
+    "share": {
+      "goal": true,
+      "field": false,
+      "city": false,
+      "start": false,
+      "english": false,
+      "plan": false,
+      "timeline": false,
+      "flags": false,
+      "chat": false
+    }
+  },
+  "afterBack2": {
+    "url": "about:blank"
+  }
+}

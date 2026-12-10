@@ -1,0 +1,177 @@
+/* =====================================================================
+   eduyoung-study.css  ·  EduYoung 2027 review · study tokens (v1, 2026-12-10)
+   Owner: brand owner, R/brand/. Baseline: R/brand/BRAND-BASELINE.md
+   ---------------------------------------------------------------------
+   Every token carries one label:
+     [VERIFIED]  approved asset or documented decision (the 2019 master logo
+                 file colours; the 2026-12-09 decision that the stacked
+                 gradient-O logo is primary).
+     [OBSERVED]  in use on eduyoung.com today (Divi palette + computed styles,
+                 P/07_brand-current-eduyoung-com/brand-tokens.css). There is no
+                 evidence that these are mandatory brand rules.
+     [PROPOSED]  this review's recommendation for the new digital experience.
+                 Not an official EduYoung rule. Change it if a study shows why.
+   EduYoung has no written font, spacing or motion guideline. Do not describe
+   any token here as "official" in a study or caption.
+   ===================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap");
+
+:root {
+  /* ---------- 1. Logo colours (live INSIDE the logo files only) ---------- */
+  --ey-logo-black:    #1D1D1B; /* [VERIFIED] master 2019, CMYK 0/0/0/100 */
+  --ey-logo-teal:     #3CB8BB; /* [VERIFIED] master 2019, Ü dots, CMYK 68.5/0/30.7/0 */
+  --ey-logo-green:    #6CBC88; /* [VERIFIED] master 2019, gradient O start */
+  --ey-logo-gradient: linear-gradient(90deg, #6CBC88, #3DB8BB); /* [VERIFIED] gradient O, left→right.
+                         [PROPOSED] Do not reuse it as a UI fill, background, border or button.
+                         The live site has no gradients [OBSERVED]. */
+
+  /* ---------- 2. Core palette ---------- */
+  --ey-teal:          #2DB8BC; /* [OBSERVED] Divi palette slot 3; every button, active nav, hover */
+  --ey-teal-dark:     #208A8D; /* [OBSERVED] Divi palette slot 4; hover / pressed */
+  --ey-charcoal:      #242425; /* [OBSERVED] Divi slot 1; sticky header, footer, headings, dark buttons */
+  --ey-off-white:     #FCFCFC; /* [OBSERVED] Divi slot 2; text on dark, light surfaces */
+  --ey-white:         #FFFFFF; /* [OBSERVED] page background */
+  --ey-text-strong:   #333333; /* [OBSERVED] some headings (12.6:1 on white) */
+  --ey-text:          #666666; /* [OBSERVED] body copy (5.7:1 on white) */
+  --ey-text-muted:    #6F6F73; /* [OBSERVED] lead paragraphs, Divi slot 8 (5.0:1 on white) */
+  --ey-border:        #DDDDDD; /* [OBSERVED] dividers (decorative only: 1.4:1) */
+  --ey-surface-alt:   #EEEEEE; /* [OBSERVED] light bands */
+  --ey-teal-ink:      #17696C; /* [PROPOSED] darker step of the observed teal for the rare case where
+                                   teal must carry white text or sit as text on white (6.4:1).
+                                   Not an EduYoung colour; derived for accessibility only. */
+  --ey-on-dark-muted: #BDBDBF; /* [PROPOSED] secondary text on charcoal (8.3:1) */
+
+  /* ---------- 3. Semantic roles (PROPOSED) ----------
+     Rule: teal is spent ONLY on the one primary action per view (and the
+     focus ring). Everything else is charcoal, white and greys. [OBSERVED pattern,
+     PROPOSED as a rule] */
+  --ey-color-page:        var(--ey-white);
+  --ey-color-band-dark:   var(--ey-charcoal);
+  --ey-color-heading:     var(--ey-charcoal);
+  --ey-color-body:        var(--ey-text);
+  --ey-color-cta-bg:      var(--ey-teal);
+  --ey-color-cta-bg-hover:var(--ey-teal-dark);
+  --ey-color-cta-fg:      var(--ey-charcoal);   /* [PROPOSED] the live site uses #FCFCFC on #2DB8BC
+                                                    = 2.35:1 (fails WCAG AA). Charcoal on teal = 6.4:1. */
+  --ey-color-cta-fg-hover:var(--ey-off-white);  /* [PROPOSED] #FCFCFC on #208A8D = 4.0:1; label is 16px/700,
+                                                    so prefer keeping charcoal if a study needs AA at hover. */
+  --ey-color-link:        var(--ey-charcoal);   /* [PROPOSED] links are charcoal + underline, not teal */
+  --ey-color-focus:       var(--ey-charcoal);   /* [PROPOSED] 2px ring + 2px offset; on dark bands use teal */
+  --ey-color-focus-on-dark: var(--ey-teal);     /* [PROPOSED] teal on charcoal = 6.4:1 */
+  --ey-color-status-confirmed: var(--ey-charcoal); /* [PROPOSED] status is shape + Korean text, never colour alone */
+  --ey-color-status-pending:   var(--ey-text-muted);
+
+  /* ---------- 4. Typography ---------- */
+  --ey-font-heading: "Noto Serif KR", "Nanum Myeongjo", Georgia, serif;          /* [OBSERVED] H1–H5 */
+  --ey-font-body:    "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; /* [OBSERVED] */
+  /* Observed live sizes (desktop): H1 41/700 · H2 ~32/500–700 · H3 English eyebrow 24/300 ·
+     H5 tagline 16/500 · lead 18/400 #6F6F73 · body 14/500 lh 1.7 · nav 16/500 · button 16/700 */
+  --ey-h1:        clamp(30px, 2.2vw + 18px, 48px); /* [PROPOSED] fluid; observed fixed 41px sits inside the range */
+  --ey-h2:        clamp(24px, 1.2vw + 17px, 34px); /* [PROPOSED] around observed ~32px */
+  --ey-eyebrow-en:clamp(18px, 0.8vw + 12px, 24px); /* [PROPOSED] around observed 24px/300; floor 18px because weight 300 thins out below it (better-typography) */
+  --ey-tagline:   16px;                            /* [OBSERVED] */
+  --ey-lead:      18px;                            /* [OBSERVED] */
+  --ey-body:      16px;                            /* [PROPOSED] observed is 14px/500; 16px for long Korean reading,
+                                                      forms and the AI conversation. 14px allowed for meta text. */
+  --ey-small:     14px;                            /* [OBSERVED] = old body size */
+  --ey-lh-body:   1.7;                             /* [OBSERVED] */
+  --ey-lh-heading:1.3;                             /* [PROPOSED] observed H1 lh 1.0 clips Hangul on 2-line titles */
+  --ey-w-title:   700;                             /* [OBSERVED] */
+  --ey-w-eyebrow: 300;                             /* [OBSERVED] the light serif English subtitle */
+  --ey-tracking-ko: 0;                             /* [PROPOSED] never letter-space Hangul */
+
+  /* ---------- 5. Shape, layout, spacing ---------- */
+  --ey-radius-pill:  30px;   /* [OBSERVED] buttons, search pill, filter chips */
+  --ey-radius-card:  5px;    /* [OBSERVED] listing cards */
+  --ey-btn-padding:  5px 30px; /* [OBSERVED] — gives a ~37px tall button */
+  --ey-btn-min-h:    44px;   /* [PROPOSED] touch target; pad vertically to reach it */
+  --ey-content-w:    1080px; /* [OBSERVED] Divi content width */
+  --ey-space-1: 4px;  --ey-space-2: 8px;  --ey-space-3: 12px; --ey-space-4: 16px;
+  --ey-space-5: 24px; --ey-space-6: 32px; --ey-space-7: 48px; --ey-space-8: 64px;
+  --ey-space-9: 96px; --ey-space-10: 128px;        /* [PROPOSED] 4px-based scale; no spacing rule exists */
+
+  /* ---------- 6. Motion (PROPOSED UI feedback only — EduYoung has NO brand animation) ---------- */
+  --ey-ease-out:   cubic-bezier(0.2, 0, 0, 1);     /* [PROPOSED] */
+  --ey-dur-feedback: 160ms;                        /* [PROPOSED] press / hover / toggle */
+  --ey-dur-reveal:   280ms;                        /* [PROPOSED] panel or result change */
+  /* The Ü mascot states (P/08_ai-agent-mascot) are a project asset made 2026-12-09 for 유미 AI,
+     not an approved brand animation. Use only for the AI adviser, never as decoration. */
+
+  /* ---------- 7. Logo sizing (PROPOSED rules; see README-STUDY-KIT.md) ---------- */
+  --ey-logo-stacked-min-w: 96px;   /* [PROPOSED] below this use the inline logo or the Ü symbol */
+  --ey-logo-inline-min-w:  120px;  /* [PROPOSED] gradient-O inline; below this use inline-*-solid-o */
+  --ey-logo-inline-solid-min-w: 88px; /* [PROPOSED] */
+  --ey-symbol-min:         16px;   /* [PROPOSED] favicon floor */
+}
+
+/* ---------------- Base (PROPOSED defaults for studies) ---------------- */
+.ey-study, .ey-study * { box-sizing: border-box; }
+.ey-study {
+  margin: 0; background: var(--ey-color-page); color: var(--ey-color-body);
+  font: 500 var(--ey-body)/var(--ey-lh-body) var(--ey-font-body);
+  word-break: keep-all; overflow-wrap: anywhere;   /* [PROPOSED] Korean line breaking by word */
+  -webkit-font-smoothing: antialiased;
+}
+.ey-study h1, .ey-study h2, .ey-study h3, .ey-h1, .ey-h2 {
+  font-family: var(--ey-font-heading); color: var(--ey-color-heading);
+  line-height: var(--ey-lh-heading); letter-spacing: var(--ey-tracking-ko); margin: 0; text-wrap: balance;
+}
+/* Inputs and the AI composer stay at 16px so iOS does not zoom [PROPOSED] */
+.ey-study input, .ey-study textarea, .ey-study select { font: 500 16px/1.5 var(--ey-font-body); color: var(--ey-charcoal); }
+.ey-h1 { font-size: var(--ey-h1); font-weight: 700; }
+.ey-h2 { font-size: var(--ey-h2); font-weight: 700; }
+
+/* The signature pairing [OBSERVED on every service section]:
+   bold Korean serif title → light serif English subtitle → muted sans lead. */
+.ey-pair__ko   { font: 700 var(--ey-h1)/var(--ey-lh-heading) var(--ey-font-heading); color: var(--ey-color-heading); margin: 0; }
+.ey-pair__en   { font: 300 var(--ey-eyebrow-en)/1.3 var(--ey-font-heading); color: var(--ey-color-heading); margin: 6px 0 0; }
+.ey-pair__lead { font: 400 var(--ey-lead)/1.6 var(--ey-font-body); color: var(--ey-text-muted); margin: 16px 0 0; }
+.ey-tagline    { font: 500 var(--ey-tagline)/1.5 var(--ey-font-heading); color: var(--ey-color-heading); }
+
+/* Buttons: pill [OBSERVED]; teal = the one primary action [OBSERVED pattern]; label colour [PROPOSED] */
+.ey-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: var(--ey-btn-min-h); padding: 0 30px; border: 0; border-radius: var(--ey-radius-pill);
+  font: 700 16px/1 var(--ey-font-body); text-decoration: none; cursor: pointer;
+  background: var(--ey-color-cta-bg); color: var(--ey-color-cta-fg);
+  transition: background-color var(--ey-dur-feedback) var(--ey-ease-out);
+}
+.ey-btn:hover { background: var(--ey-color-cta-bg-hover); color: var(--ey-color-cta-fg-hover); }
+.ey-btn--dark  { background: var(--ey-charcoal); color: var(--ey-off-white); }              /* [OBSERVED] "더보기" */
+.ey-btn--dark:hover { background: #000; }
+.ey-btn--ghost { background: transparent; color: var(--ey-charcoal); box-shadow: inset 0 0 0 1.5px var(--ey-charcoal); } /* [PROPOSED] */
+.ey-band-dark .ey-btn--ghost { color: var(--ey-off-white); box-shadow: inset 0 0 0 1.5px var(--ey-off-white); }
+.ey-study :focus-visible { outline: 2px solid var(--ey-color-focus); outline-offset: 2px; }
+.ey-band-dark :focus-visible { outline-color: var(--ey-color-focus-on-dark); }
+
+/* Dark band [OBSERVED: sticky header, footer, full-bleed dark photo bands] */
+.ey-band-dark { background: var(--ey-color-band-dark); color: var(--ey-off-white); }
+.ey-band-dark h1, .ey-band-dark h2, .ey-band-dark h3, .ey-band-dark .ey-pair__ko, .ey-band-dark .ey-pair__en { color: var(--ey-off-white); }
+.ey-band-dark .ey-pair__lead { color: var(--ey-on-dark-muted); }
+
+.ey-container { width: min(100% - 40px, var(--ey-content-w)); margin-inline: auto; }
+.ey-card { border-radius: var(--ey-radius-card); background: var(--ey-white); }              /* [OBSERVED] radius */
+
+/* Photography [OBSERVED: black-and-white on the home page and services; colour elsewhere].
+   [PROPOSED] Atmosphere and people = monochrome; colour only for factual place/school content,
+   never mixed in one band. Prefer pre-treated files; the filter is a study convenience. */
+.ey-photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ey-photo--mono { filter: grayscale(1) contrast(1.04); }
+.ey-photo-band { position: relative; color: var(--ey-off-white); }
+.ey-photo-band::after { content: ""; position: absolute; inset: 0; background: rgba(36,36,37,.55); } /* [OBSERVED] dark overlay on inner heroes; opacity PROPOSED */
+.ey-photo-band > * { position: relative; z-index: 1; }
+
+/* Logo helpers [PROPOSED clear space + minimum size]. The SVG viewBoxes already include padding:
+   stacked 12.75 units/side (≈ 22% of cap height), inline 10 units/side (≈ 17%). Clear space target =
+   half the cap height of the letters on all sides; these paddings top up the built-in margin. */
+/* Usage: <img class="ey-logo ey-logo--stacked" style="--ey-logo-w:160px" src="logos/eduyoung-stacked-core-color.svg" alt="EduYoung 에듀영">
+   Maths: stacked cap height = 57.87/332.641 = 0.174W → half = 0.087W; built-in 0.038W → add 0.05W.
+          inline  cap height = 57.87/500.026 = 0.116W → half = 0.058W; built-in 0.020W → add 0.04W. */
+.ey-logo { display: block; height: auto; }
+.ey-logo--stacked { --ey-logo-w: 160px; width: max(var(--ey-logo-w), var(--ey-logo-stacked-min-w)); margin: calc(var(--ey-logo-w) * 0.05); }
+.ey-logo--inline  { --ey-logo-w: 160px; width: max(var(--ey-logo-w), var(--ey-logo-inline-min-w));  margin: calc(var(--ey-logo-w) * 0.04); }
+
+@media (prefers-reduced-motion: reduce) {
+  .ey-study *, .ey-study *::before, .ey-study *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}

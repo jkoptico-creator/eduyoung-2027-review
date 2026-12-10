@@ -1,0 +1,133 @@
+{
+  "desktop": {
+    "tabs": 4,
+    "trigger": {
+      "tag": "button",
+      "id": "",
+      "cls": "token",
+      "act": "edit",
+      "key": "start",
+      "role": "",
+      "name": "시작 2027.07, 고치기",
+      "expanded": null,
+      "selected": null,
+      "pressed": null,
+      "inEditor": false,
+      "view": "route",
+      "hash": "",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        92,
+        473,
+        92,
+        28
+      ],
+      "inViewport": true
+    },
+    "open": {
+      "ed": {
+        "hidden": false,
+        "modal": "false",
+        "sheet": false,
+        "title": "시작 고치기"
+      },
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "opt is-on",
+        "act": "pick",
+        "key": "",
+        "role": "option",
+        "name": "7월",
+        "expanded": null,
+        "selected": "true",
+        "pressed": null,
+        "inEditor": true,
+        "view": "route",
+        "hash": "",
+        "outline": "2px solid rgb(46, 71, 209)",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": true,
+        "rect": [
+          697,
+          294,
+          49,
+          40
+        ],
+        "inViewport": true
+      }
+    },
+    "afterEscape": {
+      "tag": "button",
+      "id": "",
+      "cls": "chip",
+      "act": "edit",
+      "key": "start",
+      "role": "",
+      "name": "시작: 2027.07, 대화에서. 눌러서 고치기",
+      "expanded": "false",
+      "selected": null,
+      "pressed": null,
+      "inEditor": false,
+      "view": "route",
+      "hash": "",
+      "outline": "2px solid rgb(46, 71, 209)",
+      "boxOutline": "",
+      "switchUiOutline": null,
+      "focusVisible": true,
+      "rect": [
+        678,
+        93,
+        141,
+        34
+      ],
+      "inViewport": true
+    }
+  },
+  "mobile": {
+    "open": {
+      "ed": {
+        "hidden": false,
+        "modal": "true",
+        "sheet": true,
+        "title": "시작 고치기"
+      },
+      "focus": {
+        "tag": "button",
+        "id": "",
+        "cls": "opt is-on",
+        "act": "pick",
+        "key": "",
+        "role": "option",
+        "name": "7월",
+        "expanded": null,
+        "selected": "true",
+        "pressed": null,
+        "inEditor": true,
+        "view": "chat",
+        "hash": "",
+        "outline": "",
+        "boxOutline": "",
+        "switchUiOutline": null,
+        "focusVisible": false,
+        "rect": [
+          198,
+          506,
+          84,
+          44
+        ],
+        "inViewport": true
+      }
+    },
+    "afterEscape": {
+      "tag": "body"
+    },
+    "afterCloseTap": {
+      "tag": "body"
+    }
+  }
+}

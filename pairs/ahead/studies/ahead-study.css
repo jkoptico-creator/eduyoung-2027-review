@@ -1,0 +1,59 @@
+/* Ahead corrective studies (PROPOSED). Builds on R/brand/eduyoung-study.css tokens. */
+.a-frame { position: relative; overflow: hidden; background: #fff; }
+.a-head { position: absolute; inset: 0 0 auto 0; height: 64px; display: flex; align-items: center; padding: 0 40px; gap: 28px; border-bottom: 1px solid var(--ey-border); background: #fff; z-index: 6; }
+.a-head .ey-logo--inline { --ey-logo-w: 128px; margin: 0; }
+.a-head nav { margin-left: auto; display: flex; align-items: center; gap: 24px; font: 500 15px/1 var(--ey-font-body); color: var(--ey-charcoal); }
+.a-head nav a { color: var(--ey-charcoal); text-decoration: none; }
+.a-head .ey-btn { min-height: 40px; padding: 0 20px; font-size: 15px; }
+
+/* Title pairing */
+.a-title { position: absolute; left: 0; right: 0; text-align: center; z-index: 3; }
+.a-title h1 { font: 700 40px/1.25 var(--ey-font-heading); color: var(--ey-charcoal); margin: 0; }
+.a-title .en { font: 300 20px/1.3 var(--ey-font-heading); color: var(--ey-charcoal); margin: 6px 0 0; }
+
+/* The anchored subject: one week */
+.week { position: absolute; background: #fff; border: 1px solid #D6D6D6; border-radius: 5px; box-shadow: 0 1px 2px rgba(36,36,37,.06), 0 18px 40px -18px rgba(36,36,37,.28); z-index: 4; }
+.week-top { display: flex; justify-content: space-between; align-items: baseline; font: 500 13px/1.4 var(--ey-font-body); color: var(--ey-text-muted); }
+.week-top b { font-weight: 700; color: var(--ey-charcoal); }
+.week h2 { font: 700 30px/1.25 var(--ey-font-heading); color: var(--ey-charcoal); margin: 10px 0 2px; }
+.week .place { font: 300 17px/1.4 var(--ey-font-heading); color: var(--ey-charcoal); margin: 0 0 14px; }
+.days { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ey-border); }
+.days li { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid #EEEEEE; font: 500 15px/1.45 var(--ey-font-body); color: var(--ey-text-strong); }
+.days li .d { font: 700 14px/1.45 var(--ey-font-body); color: var(--ey-charcoal); }
+.days li .q { font: 500 12.5px/1.4 var(--ey-font-body); color: var(--ey-text-muted); white-space: nowrap; }
+.days li .q::before { content: "○ "; }
+.days li .ok { font: 500 12.5px/1.4 var(--ey-font-body); color: var(--ey-charcoal); white-space: nowrap; }
+.example-tag { display: inline-block; font: 700 12px/1 var(--ey-font-body); color: var(--ey-charcoal); border: 1px solid var(--ey-charcoal); border-radius: 30px; padding: 5px 9px; }
+
+/* One sentence under the subject (Getty's caption rhythm) */
+.sentence { position: absolute; left: 0; right: 0; text-align: center; font: 500 21px/1.55 var(--ey-font-heading); color: var(--ey-charcoal); z-index: 3; }
+
+/* Floating context photographs pinned to months */
+.ctx { position: absolute; margin: 0; z-index: 2; }
+.ctx img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ctx figcaption { font: 500 12px/1.3 var(--ey-font-body); color: var(--ey-text-muted); margin-top: 6px; }
+.ctx.dim { opacity: .38; }
+.ctx.now figcaption { color: var(--ey-charcoal); font-weight: 700; }
+
+/* Composer */
+.composer { position: absolute; z-index: 5; display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 30px; box-shadow: inset 0 0 0 1.5px var(--ey-charcoal); padding: 6px 6px 6px 14px; }
+.composer img { width: 30px; height: 30px; flex: none; }
+.composer .ph { flex: 1; font: 500 16px/1.4 var(--ey-font-body); color: #6F6F73; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.composer .ey-btn { min-height: 44px; padding: 0 22px; }
+.disclose { position: absolute; z-index: 5; font: 500 13px/1.5 var(--ey-font-body); color: var(--ey-text-muted); text-align: center; }
+.human { position: absolute; z-index: 5; font: 500 14px/1.5 var(--ey-font-body); color: var(--ey-text); text-align: center; }
+.human a { color: var(--ey-charcoal); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Time ticker (Getty's year line) */
+.ticker { position: absolute; left: 40px; right: 40px; height: 84px; z-index: 5; }
+.ticker .line { position: absolute; left: 0; right: 0; top: 40px; height: 1px; background: #BDBDBF; }
+.ticker .line.after { background: repeating-linear-gradient(90deg, #BDBDBF 0 4px, transparent 4px 9px); }
+.ticker .m { position: absolute; top: 18px; transform: translateX(-50%); font: 500 12px/1 var(--ey-font-body); color: var(--ey-text-muted); text-align: center; white-space: nowrap; }
+.ticker .m::after { content: ""; position: absolute; left: 50%; top: 17px; width: 1px; height: 9px; background: #BDBDBF; }
+.ticker .m.key { color: var(--ey-charcoal); font-weight: 700; }
+.ticker .lab { position: absolute; top: 54px; transform: translateX(-50%); font: 500 12px/1.3 var(--ey-font-body); color: var(--ey-text-muted); white-space: nowrap; }
+.ticker .head { position: absolute; top: 0; transform: translateX(-50%); width: 2px; height: 66px; background: var(--ey-charcoal); }
+.ticker .head span { position: absolute; top: -2px; left: 8px; font: 700 13px/1 var(--ey-font-body); color: var(--ey-charcoal); white-space: nowrap; }
+.ticker .head::after { content: ""; position: absolute; left: -6px; top: 34px; width: 14px; height: 14px; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 2px var(--ey-charcoal); }
+.ticker .u { position: absolute; top: 34px; width: 12px; height: 14px; transform: translateX(-50%); }
+.ticker .after-lab { position: absolute; top: 54px; font: 500 12px/1.3 var(--ey-font-heading); color: var(--ey-charcoal); white-space: nowrap; }

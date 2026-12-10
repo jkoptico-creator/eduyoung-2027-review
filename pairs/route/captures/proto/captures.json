@@ -1,0 +1,146 @@
+[
+  {
+    "file": "proto-d-open-1s.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:26:50.054Z",
+    "viewport": "1440x900",
+    "action": "desktop load ~1s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-01-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:26:53.118Z",
+    "viewport": "1440x900",
+    "action": "desktop first stable viewport (~4s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-02-scroll1.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:26:56.114Z",
+    "viewport": "1440x900",
+    "action": "one viewport below the opening (wheel 900px, settled 1.5s)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-01-first.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:27:01.008Z",
+    "viewport": "390x844",
+    "action": "mobile opening, Chromium device emulation (390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-m-02-scroll1.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:27:02.581Z",
+    "viewport": "390x844",
+    "action": "mobile one viewport below, Chromium device emulation (390x844, touch)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-03a-reply-1200ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:23.945Z",
+    "viewport": "1440x900",
+    "action": "typed mandatory nursing question into composer, Enter; +1.2s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-03-midchat.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:27.017Z",
+    "viewport": "1440x900",
+    "action": "nursing question answered; +4.2s after send",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-03b-midchat-top.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:27.091Z",
+    "viewport": "1440x900",
+    "action": "chat log scrolled to top after nursing answer",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-04-editor-city.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:27.734Z",
+    "viewport": "1440x900",
+    "action": "clicked 도시 assumption chip: editor popover open",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-05a-recalc-300ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:28.186Z",
+    "viewport": "1440x900",
+    "action": "picked city goldcoast; +300ms (previous value struck, highlight)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-05b-recalc-1500ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:29.491Z",
+    "viewport": "1440x900",
+    "action": "picked city goldcoast; +1.5s",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-05c-recalc-3100ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:31.195Z",
+    "viewport": "1440x900",
+    "action": "picked city goldcoast; +3.1s (after 2.6s highlight removal)",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-06a-double-edit-300ms.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:32.592Z",
+    "viewport": "1440x900",
+    "action": "two start-date edits ~0.6s apart (2027-08 then 2028-02); +300ms after second",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-06b-edit-mid-highlight.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:33.938Z",
+    "viewport": "1440x900",
+    "action": "English edited to IELTS 6.5 while previous start-date highlight still showing; +300ms",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-06c-settled.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:37.022Z",
+    "viewport": "1440x900",
+    "action": "settled 3.3s after last edit",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  },
+  {
+    "file": "proto-d-07-itinerary.png",
+    "url": "https://jkoptico-creator.github.io/eduyoung-2027-route/",
+    "date": "2026-12-10T00:31:41.074Z",
+    "viewport": "1440x900",
+    "action": "completed route slip (nursing, 2027-07, no English score) after restoring edits",
+    "source": "live capture (headless Chromium, Playwright)",
+    "note": ""
+  }
+]
